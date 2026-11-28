@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "382c5bc726",
+      "title": "Les prix des produits alimentaires vont augmenter, avertit Papin",
+      "summary": "Les prix des produits alimentaires vont augmenter, avertit Papin TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKazFYUm5hX0ZOZC1Jakc3TndKS1ZZR1B1bVJiZUN5OWZkOUdkWHVHdy0zZHdSRGZ5NHJQZGRDVzBNdXpmWDZLMlN5VnVIQzdFN0hRRFFROFJ5UTEta2ZHbGNR?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T21:30:12.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Pouvoir d'achat, refusé par l'éditeur."
+    },
+    {
       "id": "de9bc04be2",
       "title": "Israël-En difficulté, Netanyahu tend la main à Eisenkot",
       "summary": "Israël-En difficulté, Netanyahu tend la main à Eisenkot Zonebourse Suisse",
@@ -16,6 +33,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Politique étrangère pure."
+    },
+    {
+      "id": "e07fc4894b",
+      "title": "La France et sept pays appellent l'Autorité palestinienne à organiser des élections",
+      "summary": "La France et sept pays appellent l'Autorité palestinienne à organiser des élections TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhRFFHalNoMlhSV0dTalVoTTVjSWNGVklxUWNfbGxSWXdUZGZqQTNIaC02cXd3MkJhb0pGaVowRUFmMHBUandOV2s3NWV4cW9PakstMkd4bWNOVU1reUZwYTNVYlJBZVY3dFZGOWRCWkxZMUFRbXRn?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T17:49:48.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Politique étrangère sans lien avec l'argent."
     },
     {
       "id": "6d686f575b",
@@ -52,6 +86,23 @@
       "reason": "Social et politique, hors ligne éditoriale."
     },
     {
+      "id": "d2d4d2edeb",
+      "title": "USA-Record des ventes en ligne lors du \"Black Friday\" à $13,1 mds",
+      "summary": "USA-Record des ventes en ligne lors du \"Black Friday\" à $13,1 mds TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41UlR0b3gwMTFSSFdBenA0X0Rpbjg5cmp1NkhqQUJsOHQ5cTN0TXBsU01kQWl0OGs2TUstQnBJeTJUNUpVeVNtWlgxSGRQQThlZmRhQThoWVFDNE5wSFFZM0FHZWloX2ZDRTFTb0puV0hNbjRoeFlB?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T16:26:42.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 4,
+      "reason": "Record de ventes US, mais trop américain et conso."
+    },
+    {
       "id": "ce19112c55",
       "title": "L’Ukraine a frappé trois installations pétrolières russes, selon Kyiv",
       "summary": "L’Ukraine a frappé trois installations pétrolières russes, selon Kyiv Zonebourse Suisse",
@@ -83,6 +134,23 @@
       "status": "ignored",
       "aiScore": 2,
       "reason": "Budget de l'État et politique, refusés par l'éditeur."
+    },
+    {
+      "id": "15b009270d",
+      "title": "Google suscite une vague de critiques après avoir modifié les conditions d'accès des agents à Gmail et à d'autres applications - The Information",
+      "summary": "Google suscite une vague de critiques après avoir modifié les conditions d'accès des agents à Gmail et à d'autres applications - The Information TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tSXRueWZxeFgwOGxYZWVaUDJ6dUh4RXhaem9MZnJBS0V4cjhXVUdNc2Z5dzZnekM3Mi1iY0dEcWVMeFVGVTNsRjdvek9XeEMwSGgtMDRtSThKZVV5U1diVUtpM0xDOVNtb256UjN2Unh3dTJ6Qms0?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T15:05:15.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 3,
+      "reason": "Actu tech de niche sur les agents IA."
     },
     {
       "id": "a2b8ab2f8e",
@@ -268,6 +336,23 @@
       "international": true,
       "aiScore": 1,
       "reason": "Politique étrangère pure."
+    },
+    {
+      "id": "e192157445",
+      "title": "Deux syndicats d'Aéroports de Paris menacent d'une grève pour les vacances de Noël",
+      "summary": "Deux syndicats d'Aéroports de Paris menacent d'une grève pour les vacances de Noël TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YMFYxMDZoMlVyWGVCUG9NemNvbWJrTEdjMTJLRlNWRlI4T2N1TU0zVENLaHpEZkoxTkR0ZDBoNThmWklQR190dDNGV2I1UmdKaTU0WTEtQ3l4aHRZY2NLNEpn?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T11:13:33.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Social, menace de grève sans enjeu financier fort."
     },
     {
       "id": "c5a0160ead",
@@ -633,7 +718,7 @@
       "score": 2,
       "status": "new",
       "aiScore": 6,
-      "reason": "Menace de dégradation de la note française, impact taux et Bourse, mais proche du budget et de la politique.",
+      "reason": "Menace de dégradation de la note française, impact sur taux et dette.",
       "hook": "S&P menace de dégrader la France : ce que ça change",
       "notifiedAt": "2026-11-27T23:22:20.633Z"
     },
@@ -758,6 +843,23 @@
       "reason": "Pétrole en repli, sujet refusé."
     },
     {
+      "id": "207020df35",
+      "title": "Le pétrole recule, les perspectives de surabondance continuent de primer sur les risques géopolitiques",
+      "summary": "Le pétrole recule, les perspectives de surabondance continuent de primer sur les risques géopolitiques TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWYzZ0dW5paFBROGMyaGJUUzF2V2llbGV5YndaRzlqeV9SdldFMkhSbUNxQkpQNHMxVG1yZzQwallHS0hhc2JCeGRCSTVjdWNqdkFWaGY4aHBxdmpFZ1hBQWN3?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T20:05:23.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Point de marché pétrole, refusé par l'éditeur."
+    },
+    {
       "id": "9db765e63f",
       "title": "Puig va acquérir 75 % de la maison mère des Parfums de Marly pour 1,2 milliard d'euros",
       "summary": "Puig va acquérir 75 % de la maison mère des Parfums de Marly pour 1,2 milliard d'euros TradingView",
@@ -808,6 +910,23 @@
       "aiScore": 5,
       "reason": "Faillite bancaire US marquante, peut inquiéter.",
       "hook": "Plus grosse faillite bancaire américaine depuis deux ans"
+    },
+    {
+      "id": "13d8b1550b",
+      "title": "Hausse du chômage au Chili sur fond de recul de l'économie",
+      "summary": "Hausse du chômage au Chili sur fond de recul de l'économie TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jQVpNR2pMdEp5U3hhUlhTNFlmSmRId2VXc2pSclM1NG5PUzdiY2dsUXBtV0hBaTJMNVBGY3JHQm04M2ZhOUdQZS1QQnV0MG9ZZ0NiUlc0SFlOLUtQdG1xcFpB?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T19:51:36.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Marché local étranger sans intérêt."
     },
     {
       "id": "2b09629f15",
@@ -1031,7 +1150,7 @@
       "status": "new",
       "international": true,
       "aiScore": 7,
-      "reason": "Bataille judiciaire entre deux géants connus, scandale de secrets volés qui fait parler.",
+      "reason": "Guerre judiciaire entre deux géants connus, histoire qui fait parler.",
       "hook": "OpenAI accuse Apple de lui avoir volé ses secrets",
       "notifiedAt": "2026-11-28T11:07:46.619Z"
     },
@@ -1460,6 +1579,23 @@
       "international": true,
       "aiScore": 3,
       "reason": "Suppression de postes, refusé."
+    },
+    {
+      "id": "c6332c4058",
+      "title": "European shares log strong weekly gains; markets await Spanish election",
+      "summary": "European shares log strong weekly gains; markets await Spanish election TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbmlYblRIMW1Ya0ZlR1pRcGdJdkwwTERlSWxPUnZuSXBQcFFIXzItZlVud0xQREJGM0FZUVFHaTlxbFRmZGtXWFFmSkVJb2ZOeVNxX3lPX1VaVnBoRG41cml1Vm0xQWxKdDNXbHBub2gyMy1HRC1VM05vWEczTlhLazhmZ3BRUV9nOUp2NmlFYXJ0djBGaTVXTktkRndLODRVejVFTm9tTXVySjFjbFJLUC14aURGeG9yTmN0OC1IZmM0OTMzdGRxN3ZVdmJZODBUUDZsXzBjTXdSMDNTM3NEMEpZQjB1eklJV0YybmlmOA?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T17:22:56.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Point de marché hebdo européen."
     },
     {
       "id": "f052eed96b",
@@ -4022,6 +4158,23 @@
       "reason": "Point de marché du jour, refusé par l'éditeur."
     },
     {
+      "id": "e47e7d2bf1",
+      "title": "Véhicules de combat : le groupe suédois BAE Hagglunds décroche une commande auprès de cinq pays européens",
+      "summary": "Véhicules de combat : le groupe suédois BAE Hagglunds décroche une commande auprès de cinq pays européens TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTY1ZvU05RNHpNRDhENHZydU01eUh4VUNCUUItYjZwYUhtdXhQcVhwTlpDZDZlTUljTDZGbkJsQnh6SXJTb2F3RmU1NWplNUxjQmlOUUJyeTR6bTlMekpmTmJn?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T13:18:29.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 3,
+      "reason": "Contrat d'un groupe étranger, peu parlant en France."
+    },
+    {
       "id": "112d17b5b5",
       "title": "La chambre basse tchèque approuve une taxe exceptionnelle sur les raffineries",
       "summary": "La chambre basse tchèque approuve une taxe exceptionnelle sur les raffineries Zonebourse Suisse",
@@ -4137,8 +4290,8 @@
       "score": 5,
       "status": "new",
       "aiScore": 7,
-      "reason": "Changement fiscal concret et chiffré pour les investisseurs locatifs dans le neuf.",
-      "hook": "TVA à 5,5 % au lieu de 20 % pour investir dans le neuf",
+      "reason": "Changement fiscal concret pour les investisseurs locatifs dans le neuf.",
+      "hook": "Neuf locatif : la TVA pourrait passer de 20 % à 5,5 %",
       "notifiedAt": "2026-11-27T13:07:33.246Z"
     },
     {
@@ -4312,6 +4465,23 @@
       "reason": "Litige secondaire autour de SFR."
     },
     {
+      "id": "fdb02a7b55",
+      "title": "Véhicules de combat: le suédois BAE Hagglunds décroche une commande auprès de cinq pays",
+      "summary": "Véhicules de combat: le suédois BAE Hagglunds décroche une commande auprès de cinq pays TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6U002OE1HWWM4dnptYzUwUm9yTS1lVHpvM1FTOGdJSFptcU05N2FtYjYwODdfOEFzUmpPdlh2WHdiVTVwOUs1QkxHSFpIaHhPeVBEX0U3QjFnSkFIUnVMNHlB?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T12:54:19.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Doublon de la commande BAE Hagglunds."
+    },
+    {
       "id": "8857c64e7f",
       "title": "Classement : les voitures les moins chères et les plus chères à assurer aux États-Unis",
       "summary": "A BMW M8 Gran Coupe costs $6,744 a year to insure, nearly triple the Subaru Crosstrek’s $2,299.",
@@ -4362,6 +4532,23 @@
       "international": true,
       "aiScore": 2,
       "reason": "Énergie industrielle de niche."
+    },
+    {
+      "id": "1ded0e1174",
+      "title": "La convention citoyenne chargée \"d'élaborer des scénarios\" sur les finances publiques démarre",
+      "summary": "La convention citoyenne chargée \"d'élaborer des scénarios\" sur les finances publiques démarre TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50M3BUM011b09oQ0UtU2xXMllKcjNwYjFMamRISjkzVkJ1MDF2VkdZYWtLRGFGQ3pSenJUbWJOanEwX3Q2NGplUjU0Yk9TOHh4cGF6U1ZNcmU3WUFBbWp0djJn?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T12:45:11.000Z",
+      "collectedAt": "2026-11-28T22:06:17.334Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Finances publiques et politique, refusé."
     },
     {
       "id": "0c80dd0a16",
@@ -56235,25 +56422,6 @@
       "international": true,
       "aiScore": 0,
       "reason": "Contenu sans titre exploitable."
-    },
-    {
-      "id": "f322168081",
-      "title": "Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia (médias)",
-      "summary": "Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia (médias) TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBROWo2eVd6cmo1R0doSVJaZXJkVUtwRmtnTUNBNV9wWWMtSXpEU0g3UXh0Wnk0RVZsNmhlWk5oY0l1Wk03UzRXSmUwZkFZd2VpWjFYYUtkRWJGYlkwZldrQUV3?oc=5",
-      "image": null,
-      "source": "TradingView News",
-      "via": "google news",
-      "publishedAt": "2026-11-21T22:00:46.000Z",
-      "collectedAt": "2026-11-22T17:07:32.745Z",
-      "brand": "investisseur",
-      "score": 3,
-      "status": "new",
-      "international": true,
-      "aiScore": 8,
-      "reason": "Enquête de la SEC sur la comptabilité de Nvidia, grosse histoire sur un géant.",
-      "hook": "Nvidia dans le viseur du gendarme de la Bourse américain",
-      "notifiedAt": "2026-11-22T17:07:32.745Z"
     },
     {
       "id": "ea312c9960",
@@ -173317,5 +173485,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-28T21:07:44.366Z"
+  "updatedAt": "2026-11-28T22:06:32.727Z"
 }
