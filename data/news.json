@@ -480,10 +480,10 @@
       "collectedAt": "2026-11-28T07:07:30.579Z",
       "brand": "21m2",
       "score": 5,
-      "status": "new",
-      "aiScore": 6,
-      "reason": "Règles concrètes pour bailleurs et locataires, utile et enregistrable.",
-      "hook": "Encadrement des loyers : les plafonds à ne pas dépasser"
+      "status": "ignored",
+      "aiScore": 5,
+      "reason": "Règle concrète pour bailleurs et locataires, mais sujet récurrent et peu surprenant.",
+      "hook": "Encadrement prolongé : voici les loyers maximum dans votre quartier"
     },
     {
       "id": "d93c86d341",
@@ -633,8 +633,8 @@
       "score": 2,
       "status": "new",
       "aiScore": 6,
-      "reason": "Menace de dégradation de la note France, sujet qui fait débat mais proche du budget.",
-      "hook": "S&P menace de dégrader la note de la France",
+      "reason": "Menace de dégradation de la note française, impact taux et Bourse, mais proche du budget et de la politique.",
+      "hook": "S&P menace de dégrader la France : ce que ça change",
       "notifiedAt": "2026-11-27T23:22:20.633Z"
     },
     {
@@ -1031,7 +1031,7 @@
       "status": "new",
       "international": true,
       "aiScore": 7,
-      "reason": "Bataille judiciaire entre deux géants connus, histoire qui fait parler.",
+      "reason": "Bataille judiciaire entre deux géants connus, scandale de secrets volés qui fait parler.",
       "hook": "OpenAI accuse Apple de lui avoir volé ses secrets",
       "notifiedAt": "2026-11-28T11:07:46.619Z"
     },
@@ -3175,6 +3175,23 @@
       "reason": "Rachat d'actions d'une société inconnue."
     },
     {
+      "id": "2f83bfdb48",
+      "title": "Broach Lifecare Hospital Says Jaykumar Narendra Vyas Resigns As MD",
+      "summary": "Broach Lifecare Hospital Says Jaykumar Narendra Vyas Resigns As MD TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZEFQUFNsQTVnbFBlWXZTb29JR1BGNlZscFFQTk5hQlU4T2VJaHRXSG4yWDk3Y0lSTGtWTnpWbHNfaE9RQTJCS2xQM19HSWtCb0UydmNfa0FmMUhIZEE2NzIyRkxlZ2FRV2wyRnhlcW02bnFXLXlja01hNjU2TFRBYjVOdUFnMG1PQjZWWS1qem5BRkFhUWdwNEhzd2ktVGxYb1lOZGpPdklxbVppa1JTQy1hQ05BVkNJamRUSXE1ZHh4Y0VtcTk5VGZCZFNoNE1i?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T14:20:48.000Z",
+      "collectedAt": "2026-11-28T21:07:35.203Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Petite société indienne inconnue, démission sans intérêt."
+    },
+    {
       "id": "a2c4bad70a",
       "title": "Nordea Fonder porte sa participation dans NCC à 5 %",
       "summary": "Nordea Fonder porte sa participation dans NCC à 5 % Zonebourse Suisse",
@@ -4120,8 +4137,8 @@
       "score": 5,
       "status": "new",
       "aiScore": 7,
-      "reason": "Changement fiscal concret et chiffré pour investisseurs locatifs dans le neuf.",
-      "hook": "Neuf : la TVA passe de 20 % à 5,5 % pour les investisseurs ?",
+      "reason": "Changement fiscal concret et chiffré pour les investisseurs locatifs dans le neuf.",
+      "hook": "TVA à 5,5 % au lieu de 20 % pour investir dans le neuf",
       "notifiedAt": "2026-11-27T13:07:33.246Z"
     },
     {
@@ -173300,5 +173317,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-28T19:07:54.789Z"
+  "updatedAt": "2026-11-28T21:07:44.366Z"
 }
