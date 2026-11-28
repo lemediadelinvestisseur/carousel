@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "869c6f6c99",
+      "title": "Budget 2027 : le Sénat vote un amendement pour taxer les détenus à hauteur de cinq euros par jour",
+      "summary": "Le Sénat a voté samedi pour instaurer une contribution journalière de cinq euros pour les détenus qui travaillent ou en ont les moyens, une...",
+      "link": "https://www.moneyvox.fr/votre-argent/actualites/111475/budget-2027-le-senat-vote-un-amendement-pour-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour",
+      "image": "https://assets.moneyvox.fr/image/upload/f_auto,q_auto,c_auto,w_1280,h_720/illustrations/20171213_004411_1.jpg",
+      "source": "Moneyvox",
+      "via": "découverte",
+      "publishedAt": "2026-11-28T15:35:23.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "21m2",
+      "score": 2,
+      "status": "ignored",
+      "aiScore": 2,
+      "reason": "Budget de l'État et politique, refusés par l'éditeur."
+    },
+    {
       "id": "a2b8ab2f8e",
       "title": "Trêve hivernale : les locataires doivent-ils continuer à payer leur loyer ?",
       "summary": "La trêve hivernale, qui s’étend du 1er novembre 2026 au 31 mars 2027, suspend en principe les expulsions locatives, mais elle ne dispense pas les locataires de payer leur loyer. Les loyers et les charges resten…",
@@ -116,6 +132,23 @@
       "aiScore": 4,
       "reason": "Commentaire institutionnel sur la dette sans fait nouveau, proche du budget/politique que l'éditeur refuse.",
       "hook": "La France peut-elle finir comme la Grèce ? La BCE répond"
+    },
+    {
+      "id": "57bbb053db",
+      "title": "Crypto : Vitalik Buterin alerte contre un risque majeur avant Ethereum Glamsterdam",
+      "summary": "Crypto : Vitalik Buterin alerte contre un risque majeur avant Ethereum Glamsterdam TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hckl0akFYd3BkTjZKUVFCV0wzc2tVT0hkbzdwUnFZdjMxb1JKVHp0T0F2dVlSM3BueENQNGdIc1poaFhEZTRKalByT3N3RGc3Qm1CRWZFUWFTWHhnM1k1VDNuT2pqVUQ0RFRWcDdn?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T12:00:00.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 3,
+      "reason": "Sujet crypto technique, peu parlant pour le grand public."
     },
     {
       "id": "16680eef82",
@@ -364,8 +397,8 @@
       "score": 5,
       "status": "new",
       "aiScore": 6,
-      "reason": "Règle concrète et chiffrée pour les bailleurs des grandes villes.",
-      "hook": "Encadrement des loyers : le plafond à respecter dans votre quartier"
+      "reason": "Règle concrète pour bailleurs et locataires, mais l'éditeur a refusé des sujets proches sur l'encadrement.",
+      "hook": "Encadrement prolongé : les loyers maximum quartier par quartier"
     },
     {
       "id": "d93c86d341",
@@ -515,8 +548,8 @@
       "score": 2,
       "status": "new",
       "aiScore": 7,
-      "reason": "La menace d'une dégradation de la note française inquiète et fait réagir.",
-      "hook": "S&P menace de dégrader la France : ce que ça change pour vous",
+      "reason": "Menace de dégradation de la note de la France, sujet fort qui inquiète épargnants et marchés.",
+      "hook": "S&P menace de dégrader la France : ce que ça change",
       "notifiedAt": "2026-11-27T23:22:20.633Z"
     },
     {
@@ -895,8 +928,8 @@
       "score": 5,
       "status": "new",
       "international": true,
-      "aiScore": 7,
-      "reason": "Un affrontement judiciaire entre deux géants connus de tous.",
+      "aiScore": 8,
+      "reason": "Bataille judiciaire entre deux géants très connus, OpenAI contre Apple, sur fond d'espionnage industriel.",
       "hook": "OpenAI accuse Apple de lui avoir volé ses secrets",
       "notifiedAt": "2026-11-28T11:07:46.619Z"
     },
@@ -1460,6 +1493,23 @@
       "international": true,
       "aiScore": 1,
       "reason": "Simple déclaration réglementaire de dirigeants."
+    },
+    {
+      "id": "e3642a95a2",
+      "title": "Voyageurs du Monde : DeclarationDirigeants",
+      "summary": "Voyageurs du Monde : DeclarationDirigeants Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdzUxQmRTMXVhTzJQaXhOZnRvclhWcUtrY0toTE5RZ0htNjEtNVVBa045SHdERzkzcXJvNnJTc3FmdE5BNnhIVGZKdDlJQWlfY2FOcWVxZG5VRmRiWVpFVmszbDJ5MmYtb0V0OUFzM0wxTF84UmlfenBzUXgxVTdZVWlpR2l3Q2hrRG9lMFRMNm12Y3MtZ1RVSmgzSXpUQ21pa2c?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-27T17:09:19.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Déclaration réglementaire sans contenu."
     },
     {
       "id": "033b6ed972",
@@ -2838,6 +2888,23 @@
       "reason": "Panne d'une banque britannique, peu d'impact en France."
     },
     {
+      "id": "880df93d9f",
+      "title": "Activos argentinos mejoran apoyados por cuestiones políticas locales",
+      "summary": "Activos argentinos mejoran apoyados por cuestiones políticas locales TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1paHlrN0o5Z2hWaEdqTFlLSndMazJKbFMtWXVvajBrTU1HaWhKSFctY1RiMlVOZXd2X2p3RGtaVG9LTFZZYjEtOWdWaGdVU0g3WFBoX2VELWdoVG1fYkEwZlJURy1CNlhOeWphTjQ1SGJVWThyZExz?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T14:38:15.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Marché argentin local."
+    },
+    {
       "id": "4f2daeb54c",
       "title": "Les startups françaises ont levé 27 millions d'euros cette semaine",
       "summary": "L’article Les startups françaises ont levé 27 millions d'euros cette semaine est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
@@ -3649,6 +3716,23 @@
       "reason": "Statistique macro US."
     },
     {
+      "id": "4a89feda10",
+      "title": "Les marchés boursiers mondiaux profitent d'un rebond de la tech",
+      "summary": "Les marchés boursiers mondiaux profitent d'un rebond de la tech TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56WHlfV3pQNEJLZ3VHMVZBb1pVM0twcTBGNE5RaFVDNElaeTBxQmhQYmZBSm5aSm1mWlB4UlpBdE94UVFaRlNkTHRCeUJzSlpaMk02bmRXVHI2YUI4cDRZQ2pkdw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T13:41:04.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Simple point de marché du jour."
+    },
+    {
       "id": "960510bb7b",
       "title": "Le solde primaire du Brésil dépasse les attentes en octobre",
       "summary": "Le solde primaire du Brésil dépasse les attentes en octobre Zonebourse Suisse",
@@ -3853,6 +3937,40 @@
       "reason": "Point de marché du jour, refusé par l'éditeur."
     },
     {
+      "id": "6d05b82f43",
+      "title": "US stock selloffs trigger a new kind of dollar bounce",
+      "summary": "US stock selloffs trigger a new kind of dollar bounce TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUExEalBCMHVjNDF1U2Y3RThmSWc1TmVmZVBmUFlGem0tREFyWHVMWVV6aFJlWEZIZGVjcDI2bkdHUFpab05xS19NV1NBR215WXYzdUxiYnFDc3pkZEF6QVp0dU9ic1pzdHlhTGdMNFM5MTVvM2pQYTlWUmQ2T2RnYWZ3b0ZYZnFFRVItOTVPMGFVNWtiTzdtZThtaTJXelNqYWlyRzZPUXVFSXg4VHhyNkUyUFc3WG9wZTBDdkxfVQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T13:14:32.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Sujet de change technique."
+    },
+    {
+      "id": "11ee5108b8",
+      "title": "Pourquoi le récent rebond du marché pourrait n’être que temporaire",
+      "summary": "Pourquoi le récent rebond du marché pourrait n’être que temporaire TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrY2pyZWZhbGdPaFpDNVQyTUVYd3B1UGl1NnV6eUJSMjJURlpORUplOUNhX0NmMXl2YU1nc3dGM2RDT1hQNUFGZGs0TkV4Y2J5eUZJUlFYVmRId25WWXlWUzc2dzE2Q2M?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T13:07:16.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Analyse de marché générique sans fait nouveau."
+    },
+    {
       "id": "dab115d189",
       "title": "Le suédois BAE Hagglunds décroche une commande auprès de cinq pays",
       "summary": "Le suédois BAE Hagglunds décroche une commande auprès de cinq pays Zonebourse Suisse",
@@ -3900,7 +4018,7 @@
       "score": 5,
       "status": "new",
       "aiScore": 8,
-      "reason": "Changement fiscal concret et fort pour les investisseurs dans le neuf.",
+      "reason": "Changement fiscal concret et chiffré pour les investisseurs dans le neuf.",
       "hook": "TVA à 5,5 % au lieu de 20 % sur le neuf locatif",
       "notifiedAt": "2026-11-27T13:07:33.246Z"
     },
@@ -4397,6 +4515,23 @@
       "reason": "Rachat d'actions inconnu."
     },
     {
+      "id": "1a6cfbe613",
+      "title": "LTC Properties, Inc. : Huntington Securities toujours à l'achat",
+      "summary": "LTC Properties, Inc. : Huntington Securities toujours à l'achat Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1o3NkcyN19rWkJrR1FGNjZTTWxkc3BYSWxaaEx5X1VDTXJGOXVFbDNubGZ2NXdnOWo1Rmk1T1hmbllLV2ZzQ0gyM3dlWEFiQm5vRjBHM084VDZ6MWx1c0ZWVWh1azZ0ZlhUZldJc2pCLUFHREo5cmFGMUpZYXV6aGlSblNSVkNYNlB1emxIa3V1c3p6b1RTZ0swcmZsREx1UVlMQ1RYWmoxZFkxdVZRYk9xUVphUmhFY1FJ?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-27T12:06:33.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Recommandation d'analyste sur une valeur inconnue."
+    },
+    {
       "id": "98898e0541",
       "title": "Medtronic plc : Truist Securities confirme sa recommandation neutre",
       "summary": "Medtronic plc : Truist Securities confirme sa recommandation neutre Zonebourse Suisse",
@@ -4754,6 +4889,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Niche suédoise."
+    },
+    {
+      "id": "a43b2b3c02",
+      "title": "Mips compte un nouveau vendeur à découvert public",
+      "summary": "Mips compte un nouveau vendeur à découvert public Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2pOOHprQnNRMkcwSXZzalJGNDdQT1U1LXdlT25sY010bG1DU29xaENUS2FGS1VZMnhQT0w4Z2dYY2dGNjU5dXp1SEVkZnROeVhUMEFWUndxYmJJRVN3UjYyVUNSM2tSbk9xNVFlUV8xdXlIazNlZkxVRlFhd1dxa1hta3VXRzI0QkdvcVN1R0pOXzZVeXBjVkJTSnVfdG1IQWotX3pONGtYSlIyeUE?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-27T12:00:17.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Petite valeur suédoise inconnue."
     },
     {
       "id": "6b56977f58",
@@ -5213,6 +5365,23 @@
       "international": true,
       "aiScore": 3,
       "reason": "Analyse Fed sans fait nouveau."
+    },
+    {
+      "id": "59912a9c61",
+      "title": "DoubleDragon Corporation annonce le lancement de Hotel101-Hyderabad en Inde",
+      "summary": "DoubleDragon Corporation annonce le lancement de Hotel101-Hyderabad en Inde Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFNPaDYtYmdDMTZPU0t1RERDeUZkSkl2aVNDU2FsX1pyaGxpMWl6UkxoWVVFanBVSjlPbHg3dHlzR1YyYlZ5Z0NJN2traU82aW4zR2FYSHlQQ3Vxa3N1dXpaNk0xWmxaM1JodjZqRWpIQXlvaTR6RklPc1NTZDBMOWZheGVRbjVMZ0VMWnVrbXFUUGx2ekhXa1RQWnB1bGIzSFBZcjZITFlVMTA3R1hoYkpYS1hqV2MxNFVEQUFyNkdPdEpHOGpMamJIcnRnd1J6?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-27T10:52:15.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Actu d'entreprise étrangère obscure."
     },
     {
       "id": "cd9e3ea642",
@@ -5738,6 +5907,23 @@
       "reason": "Lancement produit local en Suède."
     },
     {
+      "id": "a056980293",
+      "title": "S&P lifts Sri Lanka ratings as finances, reserves strengthen",
+      "summary": "S&P lifts Sri Lanka ratings as finances, reserves strengthen TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORjh6NmFUMDFxcjZvanVlUWZCc2lqeTFJbXhiLWVJWFNULUx5TTNLVXZBVE9rWVhVeUk0TTNkTVFLWFBPQlphbXpoX0RGMTJiQ0VNaExTcTVMZmVNVjJUemUzSDNIdmIyRFh1UWlLclJmYTlqUkhqbmhERGxNUEVwRTY2czZBaGxjY2sxZURpREQ2YXZkN1N1WjVpeDI3V0E3R0pSTkdFVkllZ0J5MUxFM0txcFZCcDd6b1h3V1U3RVBrSGZFOWw4?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T09:58:56.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Marché étranger sans lien avec la France."
+    },
+    {
       "id": "3a60705074",
       "title": "OEM International nomme un nouveau directeur général",
       "summary": "OEM International nomme un nouveau directeur général Zonebourse Suisse",
@@ -5804,6 +5990,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Simple partenariat industriel."
+    },
+    {
+      "id": "08543a135b",
+      "title": "Dutch authorities seize critically endangered turtles at Schiphol airport",
+      "summary": "Dutch authorities seize critically endangered turtles at Schiphol airport TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT1dCTmdwU1B1TUtOU2dCZ0tmOHNQTkw1aEN4NGQyeWpRT2twUEJ1dHl0b1lLNTlsdERBOXZxVzhvdllyaG9EMmFnVjFDVTdWTm5sZ2lfNk5PYS01NmxPMUprUFFsN0N1ajhaN2JwR1E5NGEyQnZQSERFSFNPR245UWtyUy1JQkkza29STjJSbGg2REc0eWNGdHgxVGZpOFdEYUVCZlpmT0RpcEtqa1pmeE1yd0tod0M0TW4yeUl1Rm9obHpOSHQ4NTJzWnlVdVFpWmRjZUtlTlp1Zw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T09:52:47.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Fait divers sans lien avec l'argent."
     },
     {
       "id": "e41989b3ad",
@@ -5991,6 +6194,23 @@
       "international": true,
       "aiScore": 4,
       "reason": "Le géant de la défense abaisse ses prévisions, mais l'enjeu reste limité pour les Français."
+    },
+    {
+      "id": "a65be0adbf",
+      "title": "Schnäppchenjäger decken sich mit US-Techwerten ein",
+      "summary": "Schnäppchenjäger decken sich mit US-Techwerten ein TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1SGtINXhDc094T2lROWhnY2R5cGkzUktOSGQ0ZEk1cm1JU1ptWUpnMFdfQk12QTZHR0dWSmdkcHRfcGx1R0I5OV9pOUtrQjNiaU9iQThPTC1XVFZmTGZFS3NSU0pKNnVGUVM4aUViajhDV0lpTG1j?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T09:42:07.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Point de marché en allemand, générique."
     },
     {
       "id": "aaa895d982",
@@ -6483,6 +6703,23 @@
       "status": "ignored",
       "aiScore": 4,
       "reason": "IA et emploi, mais angle social/reconversion."
+    },
+    {
+      "id": "329352f9bb",
+      "title": "Stadler Confirms FY26 Guidance",
+      "summary": "Stadler Confirms FY26 Guidance TradingView",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2Vzb241Q0RhQ1Z4UHRXbGluTC1RZko1ZThHV0s0dktzUm1oRkd6dHc4eTdEN3N1cnNZOWZFQldkS2E0akVZTFdxbHp6ekRtcGpmRUV1MldrWHg2RHJEV0FUQXNCVkdyNzVmczNNbkMwWFcyb2NOd2dWMkVYNm1kbzBVSU9LVlJOUmFDN3ZkYUJrNlMzeWNoQmNTN3h6RzR2?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T08:48:44.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Confirmation de guidance sans intérêt."
     },
     {
       "id": "3b7945880d",
@@ -7192,6 +7429,23 @@
       "reason": "Anecdote Trump à l'étranger, faible impact pour les Français."
     },
     {
+      "id": "8ee2d10e26",
+      "title": "Bavarian Nordic annonce des changements au sein de sa direction",
+      "summary": "Bavarian Nordic annonce des changements au sein de sa direction Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnVNaEVKUUZacks1bHVBZUltV3lkZXVUMEo5TTFXNk5FTld4dEItRzczN1pVVnRpS1E4clZhX3F5ZmNTZ3F3aVR1SjlIR2V2ZTN3Q0s2Yzd1SEJtZWE1VWRLN1FVa2paTkJxXzhVb0R6Z01LTkhvWjBJUXlENFFlTW9uMzVvVmdEMy03eFp3OXRYNVFCTTc3MDFFT196R2oyODNudjZLRkIwOS04c1k0RlZ3ZjBsTVhJTFFIVUFMZDk?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-27T08:06:21.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Changement de direction d'une société peu connue."
+    },
+    {
       "id": "5f78d84dd4",
       "title": "Shelly Group réitère son soutien à l'OPA de Schneider Electric",
       "summary": "Shelly Group réitère son soutien à l'OPA de Schneider Electric Zonebourse Suisse",
@@ -7343,6 +7597,24 @@
       "reason": "Doublon PIB."
     },
     {
+      "id": "0c0b89183e",
+      "title": "France: le PIB recule de 0,2 % au troisième trimestre, après révision à la baisse",
+      "summary": "France: le PIB recule de 0,2 % au troisième trimestre, après révision à la baisse TradingView",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfZVJjd3VleU1OcVFwaVM2clBIVUhrTHd4bjVMVGZQN3pxaHRLZU9pS0dac0tRMC0wUmtXU1o2U3NpUkNBN21fWFZEYUhTcUFiNjJOejEzN3p0WjZZZGV3cXotZXhNUEhTWkpXZWs2UnVQcTk2SlpRajU2dw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T07:48:00.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 4,
+      "status": "new",
+      "international": true,
+      "aiScore": 6,
+      "reason": "Recul du PIB français, signal de récession qui inquiète, mais sujet macro un peu sec.",
+      "hook": "La France officiellement en recul : le PIB chute de 0,2 %"
+    },
+    {
       "id": "14842c3c0f",
       "title": "France-Le PIB se contracte de 0,2% au T3-Insee",
       "summary": "France-Le PIB se contracte de 0,2% au T3-Insee TradingView",
@@ -7462,6 +7734,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Doublon Bourse chinoise."
+    },
+    {
+      "id": "9782812f2a",
+      "title": "Craneware Confirms FY27 Trading Starts Positively In Line With Guidance",
+      "summary": "Craneware Confirms FY27 Trading Starts Positively In Line With Guidance TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY3kyaXIzbXlTMVMyOEZaTk5ieWVtQ0k1MEg0RklCbzZmbHFwNHJTQWVtbDhaVVNpUkgzS3Y5aWhTdlMtRGU1UU5xYTZsWEpYOE95X05ldzRVMi1BMndIZVJpb3plVWpjeXJNOWtIdU1ycTRHT185QXJVZkNxWjBydUFJTzcydEZQN3dtMGJmMUVmcHZkWWgwNTdJRTNaR1d2RkpiUnh4clFLUWRNQ2FHU3Vaamhvbkw2ZmJ0cDRlTkM5enhVRksyQmIxRW0weVBYcUgwZkdtcw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T07:36:23.000Z",
+      "collectedAt": "2026-11-28T17:07:30.476Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Petite capitalisation inconnue."
     },
     {
       "id": "9834e16fe7",
@@ -8482,7 +8771,7 @@
       "score": 5,
       "status": "new",
       "aiScore": 7,
-      "reason": "Classement chiffré et utile des quartiers où investir.",
+      "reason": "Classement chiffré utile pour investir, format apprécié par l'éditeur.",
       "hook": "Grand Paris Express : 3 quartiers où louer rapporte plus de 5 %",
       "notifiedAt": "2026-11-27T07:07:28.612Z"
     },
@@ -172875,5 +173164,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-28T15:07:51.413Z"
+  "updatedAt": "2026-11-28T17:07:51.850Z"
 }
