@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "746589266d",
+      "title": "Les Suisses favorables à l'assouplissement des exportations d'armes-Projections",
+      "summary": "Les Suisses favorables à l'assouplissement des exportations d'armes-Projections Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT1hOUDlSWDhseU9ScDJHMTJlVi04MU40UmhBYnZ3a0ZVc3JqSzhvR292SnFTalVsdi1QNXo4YmVhamF0NWxLTnEweXRQLUdkQXBmRmZXSzZaNV9OaUFKS1VpS1g2alViM0lRYkJwTDQtN0dJazFUSDFpWnVteW0yT1NuSk5nRGVmbHZzU3huSFpSV01JMzNwTGtVQWJWQ1QwSTFYcDBiZlZJZE04NGNKM0l3SWVvTXVXbzI1MkdrNVpNeGpDWGRoYmpINERuQlNvWUR4dXBB?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T13:06:12.000Z",
+      "collectedAt": "2026-11-29T14:04:42.532Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Politique suisse, sans lien avec l'argent des Français."
+    },
+    {
       "id": "b3b6c12396",
       "title": "Immobilier en stations de ski : les prix résistent et progressent de 18,1 % en cinq ans",
       "summary": "L’immobilier dans les stations de ski françaises confirme sa résistance face au ralentissement du marché résidentiel, les prix ont légèrement diminué de 0,4 % sur un an, mais progressé de 18,1 % en cinq ans, so…",
@@ -66,6 +83,23 @@
       "international": true,
       "aiScore": 2,
       "reason": "Hack crypto de niche inconnu en France."
+    },
+    {
+      "id": "e0bde419be",
+      "title": "Thor Medical nomme un directeur financier",
+      "summary": "Thor Medical nomme un directeur financier Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeF9IU1hja0JfcWpYdjUzNHFvRWo2aXM0bGE0MzY5blZmZDVyaThqYTlMaF9WZUNTTW43Qm9CdjlhSUZDR2VlbFRzYmlkWnE4WGJTOGdOMVphWjNjTzZ1bmpzTHRnZnI2TUNrOFlnX0JrWFB3WnFlNVRmWmlCMEFpOFFKRzlHQ1kzbkdna2xuVFZ2bE9lN09EMU9EMktjX0V1dnlsNQ?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T09:59:13.000Z",
+      "collectedAt": "2026-11-29T14:04:42.532Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Nomination dans une petite société étrangère inconnue."
     },
     {
       "id": "fded663398",
@@ -164,9 +198,9 @@
       "brand": "21m2",
       "score": 5,
       "status": "new",
-      "aiScore": 7,
-      "reason": "Effondrement chiffré des ventes dans le neuf : un fait nouveau qui concerne les acheteurs et les investisseurs.",
-      "hook": "Immobilier neuf : les ventes s'effondrent de 24 %",
+      "aiScore": 6,
+      "reason": "Chiffre fort et officiel (FPI) sur l'effondrement du neuf, avec le paradoxe des prix qui résistent.",
+      "hook": "Logement neuf : -24,4 % de ventes, et pourtant les prix tiennent",
       "notifiedAt": "2026-11-29T09:07:27.877Z"
     },
     {
@@ -608,6 +642,23 @@
       "titleOriginal": "Ranked: How Much Water Is in Each of the Oceans?"
     },
     {
+      "id": "b124524c4b",
+      "title": "韩国加密货币账户突破1100万",
+      "summary": "韩国加密货币账户突破1100万 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NYWFYdk0xQUFsWVRtLXFOVndjaGU0LU80Wnk1a3Z0UVRVQUk4THZkUGJFLTFNX3g2cWJYQW1PTUJ6WmpHNW5ZSkxuQ3dwVjBaTlhERkplLUVsNW5GZ1VVT1U0dnFTQQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T18:17:00.000Z",
+      "collectedAt": "2026-11-29T14:04:42.532Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Marché crypto coréen local, peu parlant pour le public français."
+    },
+    {
       "id": "e07fc4894b",
       "title": "La France et sept pays appellent l'Autorité palestinienne à organiser des élections",
       "summary": "La France et sept pays appellent l'Autorité palestinienne à organiser des élections TradingView",
@@ -810,6 +861,23 @@
       "aiScore": 4,
       "reason": "Classement auto américain, conseil conso peu financier.",
       "titleOriginal": "Ranked: The 24 Best Used Cars for Your Money in 2026"
+    },
+    {
+      "id": "4e5f611c73",
+      "title": "Shiba Inu : Shibarium donne un nouveau souffle à son écosystème gaming",
+      "summary": "Shiba Inu : Shibarium donne un nouveau souffle à son écosystème gaming TradingView",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaHRRVUJUVlQ1TzRSUjRZVlNBRDVVNmg0TzdWdk9KdGxUVmc2TGRUU2NkREJZU0FaNWlNNEdmdm9xTVFuOV92MzdmMXo1NVVxT2Myb1hOb2YyLWFVSjFiUTFCaV9fMlV3Rk5mQ0lDV2VmWERpWlBwWG04WjFaRzZnTE1obFdrQQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "collectedAt": "2026-11-29T14:04:42.532Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Actu promotionnelle sur un memecoin, sans enjeu réel."
     },
     {
       "id": "af2ba50aeb",
@@ -1200,6 +1268,23 @@
       "status": "ignored",
       "aiScore": 3,
       "reason": "Analyse générale sans fait nouveau chiffré."
+    },
+    {
+      "id": "ccb806366e",
+      "title": "Key facts: Satellite approval; Anthropic $120.5B; Trump Account shares",
+      "summary": "Key facts: Satellite approval; Anthropic $120.5B; Trump Account shares TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2hEaS1rcG9SRDJQZzFvMF8zSnVQLWdYRFZTVEQya0FhMzNza0RXTFZsM0phRzNLZXFPNTF3OWQ2dy1PVkhUZDI5eUM4OHdPQ1VfRkJjbWcwMXd1SExGX1pHdi00NV8yRXRqMXJNWHR6RERENmRuWXFiem12X2l4NHRqRGhMaVgzZVJvbEpaRTV2dFVHWmVzRHlRV0tOdGFoaXJITjNOVE1NOEc2Q1Y4MkhBVWxpUFdnMlVKQXgtOUJXNnFhd3c?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "collectedAt": "2026-11-29T14:04:42.532Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Brève fourre-tout sans angle clair, Anthropic déjà refusé plusieurs fois."
     },
     {
       "id": "e7a8055da0",
@@ -1616,6 +1701,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Contrat d'une société chinoise obscure, hors cible."
+    },
+    {
+      "id": "6b709b9462",
+      "title": "吉峯科技獲低空經濟EPC訂單2.89億元",
+      "summary": "吉峯科技獲低空經濟EPC訂單2.89億元 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qN3RGalpUb3dQTFFOZERjanpVLTY2NU9IOGtDa0d6aWxISHpLSTIxSkNkcTV0ZzNEVlR4eXI3aVlmNmJtYjdlLXhfTHNpbEtMSF9hSmtzQ1VOQmoxOWxxT3dhQWRpNWNwUFE?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T02:37:13.000Z",
+      "collectedAt": "2026-11-29T14:04:42.532Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Petite entreprise chinoise inconnue, contrat de niche sans intérêt pour un Français."
     },
     {
       "id": "14398663c2",
@@ -174584,5 +174686,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-29T13:07:34.303Z"
+  "updatedAt": "2026-11-29T14:04:53.640Z"
 }
