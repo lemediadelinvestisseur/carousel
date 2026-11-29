@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "7f3377fd07",
+      "title": "Agenda Economique Zonebourse : dernière statistique sur l'emploi avant la décision de la Fed",
+      "summary": "Agenda Economique Zonebourse : dernière statistique sur l'emploi avant la décision de la Fed Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYzZQZ2ZQMWpiQ0JOSzRjNTZNdGpESTA2N09PaXdNaGwtQ1B6WkNZUll4MW1yeV84OVRSb1h2MDY1Mm1vT3BBaVNSZUpLdWNlelEwcGpwQkVQN2xibGZjWjQ1bjRpLWVaNk9qZHo0SkpyS0taYnUzVENqcWxUMmhPMW9RV1Z2R3ZHOE9vUW1BQkItOWtKdm5tTVZhSVZRWTZ1VGlva19mVm9kbTB2cjJfQS1tYUxTZ1NtQm5NcW42TzQ1bjhDeGJveFRCVWxVdjg3c3VXWkRzTjd6YkI0WjEzTFFXWEtBYjlybWRjbTNMMA?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T06:54:07.000Z",
+      "collectedAt": "2026-11-29T07:07:37.320Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Agenda économique, point de marché refusé par l'éditeur."
+    },
+    {
       "id": "a3af4f4c63",
       "title": "Assurance vie : faire un retrait avant ou après le 31 décembre 2026, pourquoi ça change tout",
       "summary": "Pour un contrat d'assurance vie ayant plus de 8 ans, la fiscalité est plus avantageuse en cas de rachat ! Encore faut-il ne pas retirer trop d'argent...",
@@ -34,6 +51,23 @@
       "hook": "Clariane (ex-Korian) : +41 % en une semaine en Bourse"
     },
     {
+      "id": "852d71517d",
+      "title": "Samsung Electronics se prépare à présenter son premier robot humanoïde",
+      "summary": "Samsung Electronics se prépare à présenter son premier robot humanoïde Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlplc2IwRHJhUXJqMWxhSmRyZDJsMEh5blBWSkNHV1ItV2hLWDRaeHJ3cHp2WTdLeXk3OWxyQjBvaFA4SVk2djJmallqRGQ4ajVyZ0VpRG5PY1VKemdEb1NHcHlMem11VkZzaVItUzRfOW9BaUVZQ1Y5eW9PN3FUelY4dUx6VWZ4QWpkNldZUkhKLXd4T0NzdjMzRlJuT0o5RXdJcDlpNDJwdFNHcTRJZ0FSRnlPemVzM25XUkR6bUw3VGlaNUFSdnNB?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T03:30:24.000Z",
+      "collectedAt": "2026-11-29T07:07:37.320Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 4,
+      "reason": "Lancement produit, petite actu d'entreprise."
+    },
+    {
       "id": "02972c5656",
       "title": "L'Iran aurait utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post",
       "summary": "L'Iran aurait utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post TradingView",
@@ -49,6 +83,24 @@
       "international": true,
       "aiScore": 4,
       "reason": "Géopolitique, faible lien argent."
+    },
+    {
+      "id": "0c78ed362f",
+      "title": "Puces, Chine et espionnage : le patron de Nvidia dans le viseur du Congrès mardi",
+      "summary": "Puces, Chine et espionnage : le patron de Nvidia dans le viseur du Congrès mardi TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CYVBEaXhTVVlCVXZCZHc0N0ZsTlMzcGJpT1Q1Q0k2cHFtUlZ4NndTMTlUU212U280eF8zOWZCUzZseUFRMXdIOXhWY21Sb1V2RmRsV2NCZHVsamFHS01zX2F3?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:01:14.000Z",
+      "collectedAt": "2026-11-29T07:07:37.320Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "new",
+      "international": true,
+      "aiScore": 6,
+      "reason": "Suite de l'affaire Jensen Huang/espionnage, sujet déjà traité, mais audition au Congrès reste forte.",
+      "hook": "Le patron de Nvidia convoqué au Congrès pour espionnage"
     },
     {
       "id": "f533c37254",
@@ -729,6 +781,23 @@
       "reason": "Message de test, pas une actualité."
     },
     {
+      "id": "183ec6f76f",
+      "title": "TESTING-Test Veuillez ignorer",
+      "summary": "TESTING-Test Veuillez ignorer Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN00tdHViTVlNS2tvNjdFOW1wSjJEZHJMLXVQSzJ6U3V6bmpOOWtqbHY0WWdHUFR5SkU5eHcyVk5aSzVsQ0xoUWVvQUpneDR5VjRMUnc4V0FISHJsSmljRG1wZDBnQ3VHNmwwVlNjOUxIUU5UQmw1eFZuSk1KT1ljanpYOVNzVWt0QmVOZWhNaks5VW9J?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-28T06:49:15.000Z",
+      "collectedAt": "2026-11-29T07:07:37.320Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Message de test sans contenu."
+    },
+    {
       "id": "3c91257a63",
       "title": "« La location touristique n'est pas la cause principale de la crise du logement » : le patron d'Airbnb France défend sa stratégie face aux critiques",
       "summary": "« La location touristique n'est pas la cause principale de la crise du logement » : le patron d'Airbnb France défend sa stratégie face aux critiques Les Echos",
@@ -1108,8 +1177,8 @@
       "score": 2,
       "status": "new",
       "aiScore": 7,
-      "reason": "Menace de dégradation de la note de la France, impact taux et épargne.",
-      "hook": "S&P menace de dégrader la France : ce que ça change",
+      "reason": "Menace de dégradation de la note de la France, sujet de dette qui fait réagir.",
+      "hook": "S&P menace de dégrader la note de la France",
       "notifiedAt": "2026-11-27T23:22:20.633Z"
     },
     {
@@ -1212,8 +1281,8 @@
       "status": "new",
       "international": true,
       "aiScore": 8,
-      "reason": "Guerre ouverte entre OpenAI et Apple : scandale entre géants connus.",
-      "hook": "OpenAI accuse Apple de vol de secrets : la guerre est déclarée",
+      "reason": "Guerre ouverte OpenAI contre Apple, scandale entre deux géants connus.",
+      "hook": "OpenAI accuse Apple de voler ses secrets",
       "notifiedAt": "2026-11-29T05:07:27.284Z"
     },
     {
@@ -56594,24 +56663,6 @@
       "status": "ignored",
       "aiScore": 2,
       "reason": "Litige juridique de copropriété, catégorie refusée."
-    },
-    {
-      "id": "05beb48bb6",
-      "title": "«Je ne fais plus confiance à Airbnb» : ces propriétaires font la grève des annonces de location",
-      "summary": "Un mouvement de colère grandit chez les propriétaires qui louent leur logement sur la plateforme touristique. La faute à une nouvelle règle jugée «laxiste» par les loueurs.",
-      "link": "https://immobilier.lefigaro.fr/article/je-ne-fais-plus-confiance-a-airbnb-ces-proprietaires-font-la-greve-des-annonces-de-location-20261122",
-      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/20/ef3f5b64835f21826f0386b29b083512429b6f2f313fa9f059b9ff100557b609.jpg",
-      "source": "Le Figaro Immobilier",
-      "via": "rss",
-      "publishedAt": "2026-11-22T07:00:00.000Z",
-      "collectedAt": "2026-11-22T09:07:25.073Z",
-      "brand": "21m2",
-      "score": 4,
-      "status": "new",
-      "aiScore": 7,
-      "reason": "Colère des loueurs Airbnb face à une nouvelle règle, un sujet qui divise.",
-      "hook": "Furieux, des propriétaires Airbnb retirent leurs annonces",
-      "notifiedAt": "2026-11-22T09:07:25.073Z"
     },
     {
       "id": "18d8698455",
@@ -174014,5 +174065,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-29T05:07:54.930Z"
+  "updatedAt": "2026-11-29T07:07:48.946Z"
 }
