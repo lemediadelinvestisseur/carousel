@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "beacd99752",
+      "title": "Solana : Yakovenko estime que l’IA ne peut pas falsifier une clé publique",
+      "summary": "Solana : Yakovenko estime que l’IA ne peut pas falsifier une clé publique TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hMWpkTjhObGlvZTZQRU5XcHhTdUhVbUZtamJXVWdZZEVpRERkdGo2Sk1QT1VxU0k1ekt1dDFpcHRpdlFEbnBoZHg4Z2MwLXN4ZG5tai1pUHBYdzRVVjl2cHlRbGRMMGRta01XTA?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Débat technique crypto de niche"
+    },
+    {
+      "id": "a39bb7a226",
+      "title": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+      "summary": "Le Sénat a adopté dimanche la partie « recettes » du projet de budget de l'État pour 2027 après l'avoir modifiée, une étape importante du marathon...",
+      "link": "https://www.moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+      "image": "https://assets.moneyvox.fr/image/upload/f_auto,q_auto,c_auto,w_1280,h_720/illustrations/20250408_015958_1.jpg",
+      "source": "Moneyvox",
+      "via": "découverte",
+      "publishedAt": "2026-11-29T19:26:02.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "aiScore": 1,
+      "reason": "Budget de l'État, thème refusé"
+    },
+    {
+      "id": "f6880a5f4b",
+      "title": "Espagne-La droite en passe de remporter la majorité aux élections législatives-sondages",
+      "summary": "Espagne-La droite en passe de remporter la majorité aux élections législatives-sondages TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wOEJlRmNlelE0N2lsSTNzaThvVTJUb2FXcUY0bldTdEtNOXNHRzMwY2FIb0F4RFhjMFRaMmFLNU5YUXFTZThWWFdXOGhzMUh4bUZTNDNFUWFNbVc5Z0IwVnN0enhhOF9VRnE4aWN4cDVLMmtNZTRR?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T19:08:34.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Politique étrangère et sondages"
+    },
+    {
+      "id": "a3fc2200b0",
+      "title": "Mercor prévoit de se développer en Asie face à la demande croissante de données d'entraînement pour l'IA - The Information",
+      "summary": "Mercor prévoit de se développer en Asie face à la demande croissante de données d'entraînement pour l'IA - The Information TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbEtHVzZpMmNyZFk3RWxqZmdIaFJtZnBSazl4TUdZRXdBM1FpQnhQSEYweWxOdlFjQ0hIOVZiVFR2dWtiaWxta1NNcjBubm9lc0Y4ZmRTcGtoTjlSZU11Z2J4Q013MzRNNk1pYlRVWHN1R3ZCYUM0?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T18:05:49.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Startup US peu connue, expansion banale"
+    },
+    {
+      "id": "e9c11dc6ff",
+      "title": "XRP : Le retour au-dessus de 1 dollar est-il encore possible cette année ?",
+      "summary": "XRP : Le retour au-dessus de 1 dollar est-il encore possible cette année ? TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tQ0xfTjhmbk9IcWNsR2tlU0lPUkhPLV9ManQ1ZGJoTlVnc0FENlNQN0NpNEFFc3ZTQzdfcUp2LXlpLXhqT3dtOXM2WW8wQnppcFZDUEoyazFYQzBjbkpmNk5kdGVFSDZHY3BFaw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T18:00:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Spéculation sur un seuil de cours"
+    },
+    {
       "id": "8850d2fcc2",
       "title": "Les 3 offres de gaz fixes les moins chères selon le comparateur du médiateur pour éviter la future hausse",
       "summary": "Le prix repère du gaz va grimper de 5,8% en décembre. Les consommateurs ayant une offre indexée au prix repère ont tout intérêt à opter pour une...",
@@ -15,6 +99,41 @@
       "status": "ignored",
       "aiScore": 1,
       "reason": "Prix du gaz pour particuliers, sujet refusé par l'éditeur."
+    },
+    {
+      "id": "8d5558354f",
+      "title": "Bitcoin : Un géant du minage vend tous ses BTC et bascule vers l’IA",
+      "summary": "Bitcoin : Un géant du minage vend tous ses BTC et bascule vers l’IA TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11amVrQWsxTTVjUml2MFBBQ0xMQXhjWmZMQ080cjR1MmNUYVlOOFVfN3NORktRQ2RZVnpwcXllSzh2cW5pR1BodHNwcWJfLTVvdzRPbW04T2VoUDhLMnhIVkE5ZGZKRHlMampRTg?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 5,
+      "status": "new",
+      "international": true,
+      "aiScore": 6,
+      "reason": "Un mineur qui lâche le Bitcoin pour l'IA, symbole fort mais acteur peu connu",
+      "hook": "Ce géant du minage vend tous ses Bitcoins pour miser sur l'IA"
+    },
+    {
+      "id": "f1097c932e",
+      "title": "La OPEP+ acuerda aplazar la evaluación de la capacidad petrolera",
+      "summary": "La OPEP+ acuerda aplazar la evaluación de la capacidad petrolera TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkdU10T1hqWHFDNDc3YjBGUDk3WGhCNmlIUUdNRjdwcW1yR1l5TUZnOG95b3o1TlcwY2VMcGtja1NFZDNrM2dVNmNnVmRYOEpXd0R6ZzdITnQzeGFBd2g2bzNYVDR6RW85UFRWQmVSQzk4TlpHMVF3?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T16:55:44.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Pétrole technique, sans impact clair"
     },
     {
       "id": "7231847b68",
@@ -102,6 +221,40 @@
       "reason": "Incident de transport sans lien avec l'argent."
     },
     {
+      "id": "4b3d867555",
+      "title": "TABLE-Saudi money supply increase in October",
+      "summary": "TABLE-Saudi money supply increase in October TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTFLdXVKRmgwTkNzdDUyZXdIMUs3cUVaR0RBVjhyWU1KSUM1QXVNd242clJZRGduUEF1dlhJWjY3LUt4aWR3YjZfZGhUUEtnYU9zT25ZVWNnM0M4cXpId0FTd3E3UDh5R0NkLVQ5SnZCc2Z0ZWFzeDY4d2xQckhnbnJnMWJVR3RRUGtRVnlnTVJSV3l3ajV6b1Rkam1tTnMtM0JkQTg3QXVVRDU5TTZnRURJNndjTXVidHJj?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T15:32:52.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Statistique saoudienne obscure"
+    },
+    {
+      "id": "43968f6934",
+      "title": "Moonbirds: Up to 17.36 million BIRB unlocks - May 2027",
+      "summary": "Moonbirds: Up to 17.36 million BIRB unlocks - May 2027 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ1I5eWhrWW4tYUNqYTJMUmZobXc1OU1LVHh6TnRDQV9UVW9jNlliRU1EUnJjazBxSlkxWnZaQUhkS1o5YVlzREx6Q3FFeXpXWlhPLVcxYlRkMzR5emdwTXlyWmV5M0dVd0tBdEZYcE5IZzJKeVQtSlJ2OTluTng1aHdZdmNzZzg4TjQtLU81R0pFQVQyQjFlSFRBUEhWakdVZGtPMHZlb0xYcXBlZEVIeE5iWG9qWlFoUkJZMUx4TjdNYlA4MlJoV2llOWtnQQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T15:00:16.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Déblocage de jetons obscur"
+    },
+    {
       "id": "02016d9132",
       "title": "Crédit immobilier indépendant : comment convaincre sa banque sans fiche de paie",
       "summary": "Sans fiche de paie ni CDI, emprunter est plus difficile, mais reste possible. Trois ans de bilans, co-emprunteur, apport, épargne, portage salarial, leasing : les pistes pour convaincre une banque quand on est freelance, et le calcul qu'elle fera de vos revenus, qui peut réserver de mauvaises surprises.",
@@ -116,6 +269,40 @@
       "status": "ignored",
       "aiScore": 3,
       "reason": "Conseil générique de financement, type de sujet refusé par l'éditeur."
+    },
+    {
+      "id": "38911dd15b",
+      "title": "Was passiert am 8. Dezember in Sachsen-Anhalt?",
+      "summary": "Was passiert am 8. Dezember in Sachsen-Anhalt? TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFMWJDcEtPOFIwMUdhLVV6cXRUYWkyT0NiTXFUdkQwNkQ0MXB4ZEt3Q3JKQmZwN2FpRUVOblNnMC1XSDlfVGliWXJWWlBVeVVGaFUxczMzR2hrejRPeDdYVzF6Njl0Q2tXZTE2RzJTam1Fb2d1Z0RJ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T14:20:44.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Actu locale allemande"
+    },
+    {
+      "id": "174eea4292",
+      "title": "La Russie affirme avoir frappé une usine de tabac de Philip Morris à Kharkiv",
+      "summary": "La Russie affirme avoir frappé une usine de tabac de Philip Morris à Kharkiv Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT1ZYLTNLMUtBYnZ5Q3NwV3NIczZwLWhlNXk5R256SmdnLTRsRVN1emhXc052WlU0d0ZpMUFCOC1QbmVuNWpoeDlOb2lfTlREQ2d6LUdlRlFjdUJJOXBsazhvcTVoSnZ0YjdoZm9LdnBsN2hlWmFJcTd6QjNfeVVRRFktcmJLREV1UXlwMi1KdzlGTTVVc3YySkJ2OS15bWk4bzZ4WUtOUF9pOEhVR2Y4SFNRZm1FRnNtRUNES1ZmQlJyZXNzelpTZHVwTG5nYnItTlNR?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T14:20:14.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Fait de guerre, faible angle argent"
     },
     {
       "id": "d5ccb1b6a9",
@@ -203,6 +390,23 @@
       "reason": "Politique suisse, sans lien avec l'argent des Français."
     },
     {
+      "id": "990a99d724",
+      "title": "FADECO Appoints Khalid Hasan Al-Qahtani As Chairman",
+      "summary": "FADECO Appoints Khalid Hasan Al-Qahtani As Chairman TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFhpQjkwTFl4RVBZOFcxS2FXMjYyemRnZGVYZmdGUTFuc2FEdGprU1Jyb3RBS09SYmJyUUJCbXRVb1FNUHVvN29xN0RoTXhocFFDb2ppZlczcm1RMTNmc3NXVVhJSkpxa2V6alIzcnVZTzhKSHc1R3RmNGZSVXdVM2ZWSi0xU1VTVXhOVjVjMnA1LS1yZy1UbTcxNTB5bk9yZER3aTFwTC1ZYUVEY2JyWXl0T3BhY2oweFlhdQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T12:51:42.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Nomination saoudienne inconnue"
+    },
+    {
       "id": "93f41e4e4b",
       "title": "Les actions de Tadawul débutent la semaine en hausse ; ProMedEx progresse",
       "summary": "Les actions de Tadawul débutent la semaine en hausse ; ProMedEx progresse Zonebourse",
@@ -269,6 +473,23 @@
       "international": true,
       "aiScore": 1,
       "reason": "Sanitaire, sans lien avec l'argent."
+    },
+    {
+      "id": "8e519a72f3",
+      "title": "Ebola deaths in Congo exceed 6,000, government data shows",
+      "summary": "Ebola deaths in Congo exceed 6,000, government data shows TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb3FsNDRwUmI2aFhMbjM3NkExbzdibnFKTnpPTzV4M1lCNTQydjhrUk5wVUNua2QtZnRieGgyaFlKdjgtUDA0WVFOZTd3YjlvU3RHSEdhM0xtR1dMS2NLeWF2aHVCMjNLZUZDUGNXOGpoN0tVajlqdFViWktEMnAyUjdpZVUzajBlUTRFNTNtN0QtODlGclFWcTRPcGRieVZKc2hUZzQyQ0dlZ21HbC1UYVBEdmFYUHNXX2VzNkJlbkh2Q0E?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T11:50:38.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Sanitaire sans lien avec l'argent"
     },
     {
       "id": "9937fcc7f4",
@@ -554,9 +775,9 @@
       "brand": "21m2",
       "score": 5,
       "status": "new",
-      "aiScore": 6,
-      "reason": "Chute chiffrée des ventes dans le neuf, fait nouveau mais tendance connue.",
-      "hook": "Logement neuf : les ventes s'effondrent de 24 %, les prix tiennent",
+      "aiScore": 7,
+      "reason": "Chiffre fort et nouveau sur le neuf, prix qui résistent : utile pour acheteurs",
+      "hook": "Ventes de logements neufs : -24,4 %, mais les prix ne baissent pas",
       "notifiedAt": "2026-11-29T09:07:27.877Z"
     },
     {
@@ -858,6 +1079,23 @@
       "reason": "Déclaration de Musk, petite actu commerciale."
     },
     {
+      "id": "c960bee12c",
+      "title": "Prévision du cours du XRP : sorties d'ETF en hausse, capitalisation de RLUSD en baisse",
+      "summary": "Prévision du cours du XRP : sorties d'ETF en hausse, capitalisation de RLUSD en baisse TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WajBwQ2VNbG1STk1kdjFzNlNYaFNhalZLMlkyb1ltY2RGYThqVEhRRjRjWnltdERIaVl5eWRLZ2JZZ1VZQ3ZsN2xseko5UkgxOTNrcGkxLVBja1FoZ2hXS0t4RjAzUQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:52:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Prévision de cours crypto, point de marché refusé"
+    },
+    {
       "id": "69a83fb480",
       "title": "Development And Engineering Consultants Q3 Consol Profit EGP 79.5 Million",
       "summary": "Development And Engineering Consultants Q3 Consol Profit EGP 79.5 Million TradingView",
@@ -873,6 +1111,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Société égyptienne inconnue."
+    },
+    {
+      "id": "1a744f1fd8",
+      "title": "Indien: Volkswagen stellt im Zollstreit irreführende Behauptungen auf",
+      "summary": "Indien: Volkswagen stellt im Zollstreit irreführende Behauptungen auf TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92Zk9SQkxCN1pXYU96bXU1ZTVsYzFjNHBoQV9pYkttVHV5ejBwSFU1LTNCME9CcHNqNVRub2xNWEpPaGNRS0dPbHNxS1FEamgwS1dHc2pOMUFlTkVxa2NSSS1IcU82bDFFZ1FEZzNMNUM5MHNJQ1JZ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:39:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Litige douanier lointain"
     },
     {
       "id": "cb981b4809",
@@ -959,6 +1214,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Doublon, recommandation d'analyste."
+    },
+    {
+      "id": "367ba3a189",
+      "title": "Raymond James下调多只航空股目标价",
+      "summary": "Raymond James下调多只航空股目标价 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nYUNySWVJUFJwb1ZMVWw5b0l3ZG5YSTdWSmh4ZUQ0bDMyZkcxZjlkck9pRnZ1cWIwYU04SlZjMnBhU1VVeUkzT2YxSml0Vy1ubHZPc3Y4ZGJrV091dDExY1pNZzUzREJsVlE?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:01:14.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Recommandation d'analyste"
     },
     {
       "id": "f533c37254",
@@ -1078,6 +1350,24 @@
       "international": true,
       "aiScore": 0,
       "reason": "Objectif de cours obscur."
+    },
+    {
+      "id": "83ec5d054d",
+      "title": "Effondrement du prix WLFI : pourquoi World Liberty et USD1 chutent et quelles suites",
+      "summary": "Effondrement du prix WLFI : pourquoi World Liberty et USD1 chutent et quelles suites TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODREaGlfOEp3VVl1bDlpZXVzcGpYLXZIVGpyalJpc0pnZGJUeXh4ZmphWTl0ZTE1TmhqTFc4cDFHNDVWTVEyNXVIekthaXJpMGp0eC1qNm84OFp4b0hLMDZJRC03dw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T22:18:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 5,
+      "reason": "Effondrement du projet crypto de la famille Trump, sujet qui peut faire parler",
+      "hook": "La crypto de la famille Trump s'effondre : que se passe-t-il ?"
     },
     {
       "id": "382c5bc726",
@@ -1384,8 +1674,8 @@
       "status": "new",
       "international": true,
       "aiScore": 7,
-      "reason": "Suite du sujet successeur de Lagarde avec angle Bitcoin et stablecoins.",
-      "hook": "Le futur patron de la BCE dit ce qu'il pense du Bitcoin",
+      "reason": "Suite du sujet succession Lagarde avec angle Bitcoin surprenant",
+      "hook": "Le futur patron de la BCE dévoile ce qu'il pense du Bitcoin",
       "notifiedAt": "2026-11-29T17:07:27.398Z"
     },
     {
@@ -1422,6 +1712,23 @@
       "international": true,
       "aiScore": 4,
       "reason": "Record de ventes US, mais trop américain et conso."
+    },
+    {
+      "id": "775bc5c30e",
+      "title": "近一週機構調研超120只個股",
+      "summary": "近一週機構調研超120只個股 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemZuWm8zLWI5RVd0M2JCUE5SNV9tSDRBbTdUWEIyWkpxanBVT0lOcDY3dmM2aGN5VGJZQkg4dGJqR0hNUHpVajdSMmR4OFZOSGZmT1JXdHBVaGZWeExqMnVocjBCd3ZqREZmem9uWTlvaGEwX3BHenVZZ3FnVlJBRWU0TQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T16:24:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Marché chinois local"
     },
     {
       "id": "fcf2bb7377",
@@ -1792,9 +2099,9 @@
       "score": 4,
       "status": "new",
       "international": true,
-      "aiScore": 7,
-      "reason": "Mystère d'un portefeuille Bitcoin de 2010 réveillé et peur du piratage par IA : histoire intrigante.",
-      "hook": "Un portefeuille Bitcoin endormi depuis 2010 se réveille : l'IA en cause ?",
+      "aiScore": 6,
+      "reason": "Portefeuille Bitcoin de 2010 réveillé et peur du piratage par IA, histoire intrigante",
+      "hook": "Un wallet Bitcoin de 2010 se réveille : l'IA l'a-t-elle piraté ?",
       "notifiedAt": "2026-11-29T19:07:26.718Z"
     },
     {
@@ -1967,6 +2274,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Recommandation d'analyste."
+    },
+    {
+      "id": "df0715db64",
+      "title": "Voici ce qui s’est passé aujourd’hui dans la crypto",
+      "summary": "Voici ce qui s’est passé aujourd’hui dans la crypto TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb09fSnd0SC1kSGtFSTNzUzBJWFFpOUN2dG1OSldSWklZRnc1OHJLemNXUUFoM3RHNzluZTBoWHUzTUNhblptbHFUZFNEdm9falprOWhwQl80QWJoYlBxRE15NThGaUZnM1BjVEc2QQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T13:55:00.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Récap quotidien crypto"
     },
     {
       "id": "57675d9cf0",
@@ -2495,6 +2819,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Recommandation d'analyste sur une small cap inconnue."
+    },
+    {
+      "id": "77a560d6dc",
+      "title": "Metallic Minerals Corp. publie ses résultats pour l’exercice clos le 31 juillet 2026",
+      "summary": "Metallic Minerals Corp. publie ses résultats pour l’exercice clos le 31 juillet 2026 Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQXzVsLWUweV9NZWtWb2ZOUjhjY1pWODlRU3NrX2o1NnREQXlpNzZmRGdKNHFqQV9RY2ZhbDZWREF4amJEdDNDYlQ5Mk1STW9CMDZzYmNlTzFWekhOYll4UXo5bFl0QjdsUjA5T1IzNjlyd2hucm9nZllRYmdVM1V1emxINzlXaHIzVm5mTnRSNGltYVhtSzdCTHd1WUNqX0VJSnlVZEZXZWFNYTZQSWoyZ0N0WFpvVHByNy1vRTVpN1hyQ2RnY3RVaS00eVQ1NmZpdUM4bTh1VnhyUDZRU2c?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-28T09:35:32.000Z",
+      "collectedAt": "2026-11-29T21:07:21.534Z",
+      "brand": "investisseur",
+      "score": 4,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Petite minière étrangère inconnue"
     },
     {
       "id": "5c929d301a",
@@ -176115,5 +176456,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-29T19:07:46.861Z"
+  "updatedAt": "2026-11-29T21:07:43.634Z"
 }
