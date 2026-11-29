@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "5c13a1193e",
+      "title": "L’exploit d’IBS de Pots Money draine 5,71 millions de dollars en USDT sur la BNB Chain",
+      "summary": "L’exploit d’IBS de Pots Money draine 5,71 millions de dollars en USDT sur la BNB Chain TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pNnRjdHBadzVxTnJPV0NhUDhNT3VYU080MXFIT2gtd0o4bElyZXZES01LcHVwV2xfN1hUVnFtOHpwRVQ4dEVubUpla1Y5VDlRUk1RQTJ3YkRabi1nOVVFQVZXOUx0ajlxaVlGRURCZw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T10:38:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Hack crypto de niche inconnu en France."
+    },
+    {
+      "id": "f8edb307ad",
+      "title": "Le coup de pouce au Smic sera d'\"au moins 0,6 %\", selon Farandou",
+      "summary": "Le coup de pouce au Smic sera d'\"au moins 0,6 %\", selon Farandou TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIaGFoRTRkYnRqZThqRGJPNy1PY0lGRGZvQzhaNG9zWmRtelAyZ3VwOTlnZmowdU9XcEVwVTV1RDF2akt3eFVub0paWFkwNjRzNEwyeXBrc2FBbTBKYWczTC1n?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T09:32:33.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Smic, sujet explicitement refusé."
+    },
+    {
       "id": "d9fea68c26",
       "title": "Crédit Mutuel CIC, Bouygues... Près de 300 patrons demandent la suppression d'un article du budget de la Sécu",
       "summary": "Quelque 280 dirigeants d'entreprises françaises demandent, dans une lettre ouverte à Emmanuel Macron, « d'agir » pour que le gouvernement renonce à...",
@@ -34,6 +68,23 @@
       "reason": "Géopolitique pétrolière lointaine."
     },
     {
+      "id": "0781946bf6",
+      "title": "Bitcoin, Ethereum, Solana : Les parieurs ne croient plus au rebond",
+      "summary": "Bitcoin, Ethereum, Solana : Les parieurs ne croient plus au rebond TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxU0dUZk1CbkVSaWJmc0pDalA4cTk5LU82cmdpcWxsOHdKSmtDUllqQ1hNMjJrN1M0Z2phRlA5cjNnWV9pZ2Z1ajhlbGhkOHlCY3NqWU1iazJwVEJKTWNfVTRzVnJudVZfdE1PXw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-29T08:30:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 3,
+      "reason": "Point de marché crypto, type de sujet refusé."
+    },
+    {
       "id": "d65cc852e5",
       "title": "Immobilier neuf : les ventes plongent de 24,4 %, mais les prix résistent",
       "summary": "Le marché français du logement neuf traverse un nouveau trimestre difficile. Selon la Fédération des promoteurs immobiliers (FPI), les réservations ont chuté de 24,4 % au troisième trimestre 2026, tandis que le…",
@@ -47,8 +98,8 @@
       "score": 5,
       "status": "new",
       "aiScore": 7,
-      "reason": "Chute chiffrée spectaculaire du neuf avec prix qui résistent, fait nouveau pour les acheteurs.",
-      "hook": "Immobilier neuf : -24,4 % de ventes, mais les prix ne baissent pas",
+      "reason": "Chute chiffrée spectaculaire du neuf avec un paradoxe sur les prix.",
+      "hook": "Neuf : les ventes s'effondrent de 24 %, les prix ne baissent pas",
       "notifiedAt": "2026-11-29T09:07:27.877Z"
     },
     {
@@ -233,6 +284,57 @@
       "reason": "Lancement produit, petite actu d'entreprise."
     },
     {
+      "id": "799f0e2848",
+      "title": "L'inflation dans l'alimentaire \"inévitable \", selon le ministre du Commerce",
+      "summary": "L'inflation dans l'alimentaire \"inévitable \", selon le ministre du Commerce TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAydGpmVG1LLWhRRXluMUhMVGZNNWV4ajB1LWNVbllaTGc1MXJhdWRlRHBSeW5CdUU2QmpQa1hKUkxmMWxJeVpZZXdid2F3d0hvM1IzZEpKcWVXdWJPdm9SakNSWnJJdkFUV3hmeC16VmVEWGY0NUJj?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:56:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 3,
+      "reason": "Pouvoir d'achat et inflation alimentaire, refusé par l'éditeur."
+    },
+    {
+      "id": "3fefc808e6",
+      "title": "Musk affirme que Google souhaite louer davantage de capacité de calcul à SpaceX",
+      "summary": "Musk affirme que Google souhaite louer davantage de capacité de calcul à SpaceX TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zTnh6YWNwak5SamNpRGhQVHNva21VV0ktQ2hqSmZhUmRPYXFLNXA3RENpbDU0SDJOaHJKdV8tMHhHWElmQVFlSTJLOURSMzhKSHFVMlJfd2lBVFVxUlNJYnYyZFJEWmI3czVEV0NBOA?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:55:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 4,
+      "reason": "Déclaration de Musk, petite actu commerciale."
+    },
+    {
+      "id": "87c25c4d08",
+      "title": "Partage de la valeur : près de 300 patrons demandent la suppression d'un article du budget de la Sécu",
+      "summary": "Partage de la valeur : près de 300 patrons demandent la suppression d'un article du budget de la Sécu TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SZUVPeHNFNWRPUVpwRGtqR3V6cjBEOEdGVUNHbEtweUtFR09EX29hTkEyQ2xMZmN0cm1jWjZseUhNeUlWNVlrQVBMVWd4U2FHZlZFZEhpUndwd3hiM1ZMRWhB?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T23:26:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 3,
+      "reason": "Budget de la Sécu et social, hors ligne éditoriale."
+    },
+    {
       "id": "02972c5656",
       "title": "L'Iran aurait utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post",
       "summary": "L'Iran aurait utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post TradingView",
@@ -300,6 +402,57 @@
       "international": true,
       "aiScore": 2,
       "reason": "Pouvoir d'achat, refusé par l'éditeur."
+    },
+    {
+      "id": "601b2e04ec",
+      "title": "Présidentielle : les candidats appelés à la rescousse pour réformer le modèle de l'eau",
+      "summary": "Présidentielle : les candidats appelés à la rescousse pour réformer le modèle de l'eau TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxdHlKbUc1dDZpcmZ2Nlk1THUzei1ucDlFNzJwZUxlczlTQzlROV94QklsY0RQdl8wdDg1cUU5SGN3WXhWRmc2LXlwZ0VJejBkMnFoY1Jfd190RTFNMWRxNTBR?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T21:00:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Politique présidentielle, refusée."
+    },
+    {
+      "id": "999e5edeee",
+      "title": "Le port du Havre s'agrandit sur la mer et s'ouvre à la Seine",
+      "summary": "Le port du Havre s'agrandit sur la mer et s'ouvre à la Seine TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IWjQwZlFZVjNKaVBHem40NjBsMjhlMk1CeHFNbkYwdy04eTVDZUpSbHRlOWFBbmdOcFZiZkFNM3BtUTA3MDVfemNGSTltZVZSQXpVck1YWDY3dEhoN2hQVUJB?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T21:00:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Infrastructure locale peu engageante."
+    },
+    {
+      "id": "a7aeb91684",
+      "title": "En Chine, des villages misent sur l'IA pour attirer de jeunes actifs",
+      "summary": "En Chine, des villages misent sur l'IA pour attirer de jeunes actifs TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xMkJLbXphYUZ1UzVuRl9nZUhqdGswbjZ5clk1bE9yYWp6d1FfYVAxUHFvMmNuWHNUczNOTTZHRnE5dmwwWG9lQTlOUDE1U0MxQloxRUtCTld6N0dmUGU1ZVR3?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 3,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Anecdote chinoise sans lien avec le portefeuille."
     },
     {
       "id": "245c540c13",
@@ -641,6 +794,24 @@
       "international": true,
       "aiScore": 0,
       "reason": "Subvention locale brésilienne."
+    },
+    {
+      "id": "5a7f51e94a",
+      "title": "Justin Sun demande la radiation du token WLFI lié à la famille Trump",
+      "summary": "Justin Sun demande la radiation du token WLFI lié à la famille Trump TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wZ3RZc21nWk81TnVVcDBjVGtjb2U1VENnLVVvQ1owQnMzSG9tbVJKbWdCQVJKbEIycXZ2NmVEWFpWZVdTXzhCMGYyR1pqTG41aEZQWXo1R0F3amhNNVVSNG5WbkotR3hEajBkS3dVMA?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T13:28:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "new",
+      "international": true,
+      "aiScore": 6,
+      "reason": "Clash crypto autour de la famille Trump, coulisses qui font parler.",
+      "hook": "Justin Sun veut faire radier le token de la famille Trump"
     },
     {
       "id": "49d5351a0a",
@@ -1097,6 +1268,23 @@
       "reason": "Actualité militaire sans lien avec l'argent."
     },
     {
+      "id": "c00464fd63",
+      "title": "REG - Ruffer Investment Co - Transaction in Own Shares",
+      "summary": "REG - Ruffer Investment Co - Transaction in Own Shares TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTNFQndqbVMwMDNURGNYRWRzSzIzTHc2SUt2ZXhWT2Y5V0pHd21aZ3daNE5uQXVRN0tQUjRVS0R0NzJ1NTZFY25SMy13MmQtRlZRNXgwUlp0djZqT1pNdklIWndkWDJwMzRUVHhzQ3F2dlpJZE5naC14dDVEN0RuczlVVTVIS2MtbGd3S3BkWWtzM0ZxRGp3ekdOcGhfVnlodkxpeGo0Mm5EN1dWY2d5V282OHBTcjVRUjZtQUw4dzFCOHM?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T04:29:59.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Communiqué réglementaire de rachat d'actions sans intérêt."
+    },
+    {
       "id": "ed51ecf6b7",
       "title": "Immobilier : 10 précautions à prendre avant de construire votre maison",
       "summary": "Construire sa maison est un parcours semé d'embûches. Ce qu'il faut savoir avant de poser la première pierre....",
@@ -1327,6 +1515,23 @@
       "international": true,
       "aiScore": 0,
       "reason": "Fait divers sans lien avec l'argent."
+    },
+    {
+      "id": "0c59921bb8",
+      "title": "Binance reçoit une approbation de principe et prévoit un hub asiatique au Bhoutan",
+      "summary": "Binance reçoit une approbation de principe et prévoit un hub asiatique au Bhoutan TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HUFZFV0pBSFc5MnB3RTF2c20xQlJtYWpjZXVVNlo3aDRORWp1d1lVd0VENFU1R2wwY0thNXB4OUctR3lhYnpIR0cyWnBLWERWdnNzaGg0S05fdkx6Y3NjZGp2ZXR6RllmZVd4OGIwRQ?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-27T23:43:00.000Z",
+      "collectedAt": "2026-11-29T11:07:24.359Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 4,
+      "reason": "Expansion Binance en Asie, peu d'impact pour les Français."
     },
     {
       "id": "3fec82358f",
@@ -56459,24 +56664,6 @@
       "reason": "Doublon COP31."
     },
     {
-      "id": "e9e6cfd14a",
-      "title": "Taxe sur les logements vacants à Paris : faut-il vendre son bien avant 2027 ?",
-      "summary": "À partir du 1er janvier 2027, la taxe sur les logements vacants augmentera fortement à Paris. Les taux atteindront 30 % de la valeur locative cadastrale la première année d'imposition et 60 % les années suivant…",
-      "link": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/taxe-sur-les-logements-vacants-a-paris-faut-il-ven",
-      "image": "https://cdn.overlord.media/Logements_Pexels_bc61b31a02.webp",
-      "source": "Le Revenu Immobilier",
-      "via": "rss",
-      "publishedAt": "2026-11-22T10:00:00.000Z",
-      "collectedAt": "2026-11-22T11:07:21.333Z",
-      "brand": "21m2",
-      "score": 2,
-      "status": "new",
-      "aiScore": 7,
-      "reason": "Changement fiscal fort pour propriétaires parisiens.",
-      "hook": "Paris : la taxe sur logements vacants grimpe à 60 %",
-      "notifiedAt": "2026-11-22T11:07:21.333Z"
-    },
-    {
       "id": "6fe91a098d",
       "title": "BTC突破61000美元，日内涨幅 1.94%",
       "summary": "BTC突破61000美元，日内涨幅 1.94% TradingView",
@@ -56525,25 +56712,6 @@
       "status": "ignored",
       "aiScore": 4,
       "reason": "Conseil d'expert sur la rénovation en copropriété, sans changement de règle."
-    },
-    {
-      "id": "129200b9d2",
-      "title": "Le Bitcoin chute brièvement à 17 000 $ sur Kraken, qui maintient les transactions",
-      "summary": "Le Bitcoin chute brièvement à 17 000 $ sur Kraken, qui maintient les transactions TradingView",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvRzhQbmJsaHo3UzFYVGVrYUNaLUR1NWVDSjMyTi1sVldpZ0pYdDlseDVVU0J5MEREQ0VYcnpzb1pseU85VzIwZ1loaUpKUTRKYWltSEFtejRUeHZ4VDk0eFRaa0d5dU1fX0UzRlJSdw?oc=5",
-      "image": null,
-      "source": "TradingView News",
-      "via": "google news",
-      "publishedAt": "2026-11-22T09:33:06.000Z",
-      "collectedAt": "2026-11-22T11:07:21.333Z",
-      "brand": "investisseur",
-      "score": 4,
-      "status": "new",
-      "international": true,
-      "aiScore": 6,
-      "reason": "Flash crash spectaculaire du Bitcoin à 17 000 $ sur une plateforme connue : surprise forte, mais proche des points de marché crypto souvent refusés.",
-      "hook": "Le Bitcoin s'effondre à 17 000 $ sur Kraken… pendant quelques minutes",
-      "notifiedAt": "2026-11-22T11:07:21.333Z"
     },
     {
       "id": "327de261aa",
@@ -174298,5 +174466,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-29T09:07:45.373Z"
+  "updatedAt": "2026-11-29T11:07:39.368Z"
 }
