@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "b3b6c12396",
+      "title": "Immobilier en stations de ski : les prix résistent et progressent de 18,1 % en cinq ans",
+      "summary": "L’immobilier dans les stations de ski françaises confirme sa résistance face au ralentissement du marché résidentiel, les prix ont légèrement diminué de 0,4 % sur un an, mais progressé de 18,1 % en cinq ans, so…",
+      "link": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-en-stations-de-ski-les-prix-resistent-et-progressent-de-18-1-en-cinq-ans",
+      "image": "https://cdn.overlord.media/immobilier_les_stations_de_ski_les_plus_resistantes_au_changement_climatique_b78a82e0_66619e7fc3.webp",
+      "source": "Le Revenu Immobilier",
+      "via": "rss",
+      "publishedAt": "2026-11-29T12:00:00.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "21m2",
+      "score": 4,
+      "status": "ignored",
+      "aiScore": 5,
+      "reason": "Chiffre de prix au m² en stations de ski, sujet saisonnier qui parle aux investisseurs, mais peu nouveau.",
+      "hook": "Stations de ski : +18 % en cinq ans malgré la crise"
+    },
+    {
+      "id": "94249f22d5",
+      "title": "Salaire minimum : un coup de pouce d'« au moins 0,6 % » le 1er décembre pour le Smic",
+      "summary": "Le coup de pouce au Smic s'élèvera à au moins 0,6 %, explique le ministre du Travail Jean-Pierre Farandou dans un entretien avec le Parisien...",
+      "link": "https://www.moneyvox.fr/votre-argent/actualites/111478/salaire-minimum-un-coup-de-pouce-au-moins-0-6-le-1er-decembre-pour-le-smic",
+      "image": "https://assets.moneyvox.fr/image/upload/f_auto,q_auto,c_auto,w_1280,h_720/illustrations/20230315_010549_1.jpg",
+      "source": "Moneyvox",
+      "via": "découverte",
+      "publishedAt": "2026-11-29T11:42:06.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "aiScore": 2,
+      "reason": "Smic et pouvoir d'achat, un thème explicitement refusé par l'éditeur."
+    },
+    {
+      "id": "b34d9ecd77",
+      "title": "Rieber & Søn porte sa participation dans Scana à 41 %",
+      "summary": "Rieber & Søn porte sa participation dans Scana à 41 % Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTN5MWpWeXhrOEU4d2U3MWFCR3RjQzdsOVZuUGZHZlFDVUV3NkY5NHlZOUJkTzFXNXMyLVZNSW1yR0ZqSkcwaGRkY1RMY25KRGthQWVQemtGQ2ZVaE5XZTRYYmswNGhWcUJxZEZ5V3VWM18zRWhFZUxYTnlnaFgyeGFybmlEdnVXM2Q3YktKWXZqaV9Malg4VGJUa0h3Mmh2djRHX1JiRFB6RzhNWDlj?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T10:39:16.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Mouvement de participation dans une petite société norvégienne inconnue."
+    },
+    {
       "id": "5c13a1193e",
       "title": "L’exploit d’IBS de Pots Money draine 5,71 millions de dollars en USDT sur la BNB Chain",
       "summary": "L’exploit d’IBS de Pots Money draine 5,71 millions de dollars en USDT sur la BNB Chain TradingView",
@@ -16,6 +66,23 @@
       "international": true,
       "aiScore": 2,
       "reason": "Hack crypto de niche inconnu en France."
+    },
+    {
+      "id": "fded663398",
+      "title": "Le Pakistan déploie des troupes en Arabie saoudite, selon l'armée",
+      "summary": "Le Pakistan déploie des troupes en Arabie saoudite, selon l'armée Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVlqRGxSVnhUbUFwOWVtNlpRelhkbVBXQ2I3XzQ4aWgwMGJYOFJ6N3gxLXJVNEdWQjlkV2NRMDc4N0J6VEZxa3I0aXp0cHJ3Z25xSUp6akpYNXhlMGlfYVJid3dXWUlud3I2QmxpZG5DVExMRTRyeXJtRXNXaElVeHZIRE5aNmxMemw3TGxKNUpEOTAwRk4zMUVGdHRFU25GMGJiT3dXMFVHSVd6RU5kM3FUNGxWYUtQWjA3UDJtZWU3UQ?oc=5",
+      "image": null,
+      "source": "Zonebourse",
+      "via": "google news",
+      "publishedAt": "2026-11-29T09:34:10.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Actualité géopolitique sans lien direct avec l'argent."
     },
     {
       "id": "f8edb307ad",
@@ -98,8 +165,8 @@
       "score": 5,
       "status": "new",
       "aiScore": 7,
-      "reason": "Chute chiffrée spectaculaire du neuf avec un paradoxe sur les prix.",
-      "hook": "Neuf : les ventes s'effondrent de 24 %, les prix ne baissent pas",
+      "reason": "Effondrement chiffré des ventes dans le neuf : un fait nouveau qui concerne les acheteurs et les investisseurs.",
+      "hook": "Immobilier neuf : les ventes s'effondrent de 24 %",
       "notifiedAt": "2026-11-29T09:07:27.877Z"
     },
     {
@@ -807,11 +874,11 @@
       "collectedAt": "2026-11-29T11:07:24.359Z",
       "brand": "investisseur",
       "score": 0,
-      "status": "new",
+      "status": "ignored",
       "international": true,
-      "aiScore": 6,
-      "reason": "Clash crypto autour de la famille Trump, coulisses qui font parler.",
-      "hook": "Justin Sun veut faire radier le token de la famille Trump"
+      "aiScore": 5,
+      "reason": "Crypto et famille Trump : une querelle qui peut faire parler, mais reste un sujet de niche.",
+      "hook": "Justin Sun s'attaque au token crypto de la famille Trump"
     },
     {
       "id": "49d5351a0a",
@@ -1498,6 +1565,57 @@
       "reason": "Classement économique, comparaison France possible mais peu clivant.",
       "hook": "Services tech : où se situe la France face aux géants ?",
       "titleOriginal": "The Top Countries for Tech Services Exports"
+    },
+    {
+      "id": "8d83eab22a",
+      "title": "天邑股份(300504.SZ)：業務不包括光纖生產",
+      "summary": "天邑股份(300504.SZ)：業務不包括光纖生產 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kOWJ5R0lMRkNxNzdZRnJtaE04SkkwYm9HMG14Z2xHeC1MWXhkWmFoWk9VdDIzMUE1YnBzY1hDM3R6YVkxYjF3UlF4SzJYR3JfdWhLNkFlbzV0dTNyajc4Und6NFRua3JRREE?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T02:37:13.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Petite capitalisation chinoise inconnue, sans intérêt pour un public français."
+    },
+    {
+      "id": "86f7e437fa",
+      "title": "A股特高壓、智能電網概念震盪下挫",
+      "summary": "A股特高壓、智能電網概念震盪下挫 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYlB6R3RqRXZKTnlTdGZvNkFVSURlZElWSkFNR0NWMDR0SE9QYXVOR0syQ1F4N1VBbFhRYmgtWXFNUHc1cVZoWGNUenhpdVBsVkV3b1hlMXhFRUxTSzAzemJQN0ExMEs0c3c?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T02:37:13.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Point de marché chinois sectoriel, sans intérêt pour la cible."
+    },
+    {
+      "id": "fffff80c89",
+      "title": "雷電微力(301050.SZ)：簽訂4.43億元重大合同",
+      "summary": "雷電微力(301050.SZ)：簽訂4.43億元重大合同 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMGNkSUJUSFMycXlEckVvRnlhUTdLVkowV3Q0aXlVOFVrdGZxcUFEZTFQNFg5amFsR3lyVy1SSExpQkUxRlR5MVFGdkNJLXk3RFdzdXJ5WUFUaHdOVWo3YWY3RFFwS0FvN0E?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T02:37:13.000Z",
+      "collectedAt": "2026-11-29T13:07:21.356Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Contrat d'une société chinoise obscure, hors cible."
     },
     {
       "id": "14398663c2",
@@ -174466,5 +174584,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-29T11:07:39.368Z"
+  "updatedAt": "2026-11-29T13:07:34.303Z"
 }
