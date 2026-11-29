@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "a6ca89f53c",
+      "createdAt": "2026-11-29T06:14:48.360Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "À l'approche de Noël, l'investisseur se cache du tonton qui veut savoir s'il doit acheter du Bitcoin entre la dinde et la bûche.",
+      "text": "Dans moins d'un mois, c'est Noël.\nEt chaque année, c'est le même rituel.\n\nEntre la dinde et la bûche, un tonton se penche vers toi :\n« Toi qui t'y connais… »\n\nSuivi au choix de :\nle Bitcoin, l'immobilier, l'assurance vie.\nOu pire : une crypto au nom d'animal vue sur TikTok.\n\nTu parles de diversification ? Il décroche.\nTu dis « je ne fais pas de conseil » ? Il se vexe.\nTu réponds « ça dépend » ? Toute la table soupire.\n\nTechnique de survie testée par beaucoup : proposer de couper la bûche. 🎄\n\nC'est quoi la question d'argent la plus improbable qu'on vous ait posée à un repas de famille ?",
+      "image": "carousels/linkedin/2026-11-29/a6ca89f53c.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anime Girl Hiding from Terminator",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "L'investisseur au repas de Noël",
+          "Le tonton : « Toi qui t'y connais, le Bitcoin, j'achète ou pas ? »"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-11-29T06:14:56.311Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "50d9240217",
+      "createdAt": "2026-11-29T06:14:47.455Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "OpenAI accuse Apple de lui avoir volé des secrets, et les créateurs de contenu dont le travail a nourri les IA ont un petit sourire en coin.",
+      "text": "OpenAI accuse Apple de lui avoir volé des secrets.\n\nJ'ai relu la phrase deux fois.\n\nOn parle d'un secteur qui a appris à parler en lisant à peu près tout Internet.\nArticles, vidéos, forums, blogs…\nSans vraiment demander à ceux qui avaient écrit tout ça.\n\nEt aujourd'hui, on découvre que c'est désagréable quand quelqu'un se sert chez soi. 😏\n\nJe ne prends pas parti sur le fond, la justice tranchera.\nMais côté créateurs de contenu, je soupçonne qu'il y a eu quelques rires étouffés ce week-end.\n\nCréateurs, rédacteurs, vidéastes : vous aussi vous avez eu un petit rictus en lisant ça ?",
+      "image": "carousels/linkedin/2026-11-29/50d9240217.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Laughing Leo",
+        "image_query": null,
+        "caption": "OpenAI accuse Apple de lui voler ses secrets. Les créateurs de contenu dont les articles ont servi à entraîner les IA :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-11-29T06:14:48.359Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "de308994f4",
+      "createdAt": "2026-11-29T06:14:41.400Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Sénat vote une TVA à 5,5 % pour l'investissement locatif neuf, mais on connaît la suite : les prix risquent de s'ajuster et l'investisseur paiera à peu près pareil.",
+      "text": "Le Sénat vient de voter une TVA à 5,5 % pour les investisseurs dans le neuf.\n\nSur le papier, c'est magnifique.\n14,5 points de TVA en moins. On sort la calculette, on sourit.\n\nSauf qu'on a déjà vu ce film avec plus d'un avantage fiscal.\nL'aide arrive, les prix montent tranquillement juste au-dessus.\nEt à la fin, l'avantage a surtout changé de poche.\n\nLe texte doit encore aller au bout de son parcours.\nMais je parie déjà que certaines grilles de prix sont en train d'être « mises à jour »…\n\nVous pariez sur quoi : des logements neufs enfin moins chers, ou des promoteurs qui gardent la différence ?",
+      "image": "carousels/linkedin/2026-11-29/de308994f4.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gru's Plan",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le Sénat baisse la TVA du neuf à 5,5 %",
+          "Le neuf devient moins cher pour l'investisseur",
+          "Le promoteur « ajuste » ses prix",
+          "Le neuf coûte exactement pareil"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-11-29T06:14:47.455Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "bd854efb2b",
       "createdAt": "2026-11-28T06:14:30.274Z",
       "origin": "auto",
@@ -1085,5 +1159,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-11-28T06:14:38.968Z"
+  "updatedAt": "2026-11-29T06:14:56.311Z"
 }
