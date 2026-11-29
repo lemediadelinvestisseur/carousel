@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "02016d9132",
+      "title": "Crédit immobilier indépendant : comment convaincre sa banque sans fiche de paie",
+      "summary": "Sans fiche de paie ni CDI, emprunter est plus difficile, mais reste possible. Trois ans de bilans, co-emprunteur, apport, épargne, portage salarial, leasing : les pistes pour convaincre une banque quand on est freelance, et le calcul qu'elle fera de vos revenus, qui peut réserver de mauvaises surprises.",
+      "link": "https://www.capital.fr/immobilier/credit-immobilier-independant-comment-convaincre-sa-banque-sans-fiche-de-paie-1532176",
+      "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~25~20bd46a4-8e82-437a-891d-7d9ef90fdcd1.jpeg/1200x900/focus-point/1841%2C695/credit-immobilier-independant-comment-convaincre-sa-banque-sans-fiche-de-paie.jpg",
+      "source": "Capital Immobilier",
+      "via": "rss",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "21m2",
+      "score": 5,
+      "status": "ignored",
+      "aiScore": 3,
+      "reason": "Conseil générique de financement, type de sujet refusé par l'éditeur."
+    },
+    {
       "id": "746589266d",
       "title": "Les Suisses favorables à l'assouplissement des exportations d'armes-Projections",
       "summary": "Les Suisses favorables à l'assouplissement des exportations d'armes-Projections Zonebourse Suisse",
@@ -199,8 +215,8 @@
       "score": 5,
       "status": "new",
       "aiScore": 6,
-      "reason": "Chiffre fort et officiel (FPI) sur l'effondrement du neuf, avec le paradoxe des prix qui résistent.",
-      "hook": "Logement neuf : -24,4 % de ventes, et pourtant les prix tiennent",
+      "reason": "Chiffre fort sur l'effondrement du neuf, utile pour les acheteurs, mais sans changement de règle.",
+      "hook": "Immobilier neuf : -24,4 % de ventes, et pourtant les prix tiennent",
       "notifiedAt": "2026-11-29T09:07:27.877Z"
     },
     {
@@ -486,6 +502,23 @@
       "international": true,
       "aiScore": 2,
       "reason": "Actu pétrole technique sans impact direct."
+    },
+    {
+      "id": "b1d5781111",
+      "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+      "summary": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16Ul9OMnVqWWpMcS1KMEd2NHA1aHYxWjdwdklxNy1aLV9LRzlBbC10UkhLSUktbkNpZGhyTE16M2xhal9XVEFHWjVfNkR1ZFFiTlVBSmVHaUR0aHBabk1ZSjRXdHZ3N3Yy?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T22:35:41.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 1,
+      "reason": "Fonds de stabilisation du Kospi coréen, marché local étranger peu suivi en France."
     },
     {
       "id": "382c5bc726",
@@ -880,6 +913,40 @@
       "reason": "Actu promotionnelle sur un memecoin, sans enjeu réel."
     },
     {
+      "id": "7c658c0f8e",
+      "title": "成都高速(01785.HK)：丁大攀获选举为董事长",
+      "summary": "成都高速(01785.HK)：丁大攀获选举为董事长 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qQXN6YTQ3ZUtDT3ZRZXJzQU9Cblo0M3Q0UmtjUmJ3WE9yM0pHcUZXMEItQUR2c2VEeHd0eXBRNHRHRmxwT1hDNHR2MjBnU1EwTzM5NWQ4SF9MckNpOTVIcUJZaUlWWHJCekE?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Nomination dans une petite société chinoise inconnue."
+    },
+    {
+      "id": "752077cd13",
+      "title": "中国国航(00753.HK)：聘任傅方兴为总会计师",
+      "summary": "中国国航(00753.HK)：聘任傅方兴为总会计师 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QelZTVWlXa2w1MXctRWpjeUlnSkpKVW1EZ0tZRGFBVk4yWTV5QjNqX1I4TjhOZFJHcU01Q1VMSGtwVWtZMHJ1X3pPVjRRdjlwd2VXZW40WGpuR2VjdEZlam9GU09QU0dlckE?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Nomination d'un directeur financier chez Air China, sans intérêt."
+    },
+    {
       "id": "af2ba50aeb",
       "title": "Les ventes en ligne du « Black Friday » ont atteint 13,1 milliards de dollars aux États-Unis, selon les données d'Adobe Analytics",
       "summary": "Les ventes en ligne du « Black Friday » ont atteint 13,1 milliards de dollars aux États-Unis, selon les données d'Adobe Analytics TradingView",
@@ -947,6 +1014,23 @@
       "aiScore": 5,
       "reason": "Crypto et famille Trump : une querelle qui peut faire parler, mais reste un sujet de niche.",
       "hook": "Justin Sun s'attaque au token crypto de la famille Trump"
+    },
+    {
+      "id": "086a917888",
+      "title": "저스틴 선, 트럼프 일가 연계 WLFI 토큰 상장 폐지 촉구",
+      "summary": "저스틴 선, 트럼프 일가 연계 WLFI 토큰 상장 폐지 촉구 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qWTZhZUd4ZnQyd3BYOUJDak1Ba1pwZFRTRmo4V1VhUUQyem9nN1pVa0wxOTM2cm9rd1owdGlvZjA5dE1CZGlIZDFsWVU5VEZzVG9wVGY2aS1ERktoQU5lU2hYVnlwbEt2ZjZqWmlVMA?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T13:28:00.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "investisseur",
+      "score": 0,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 4,
+      "reason": "Justin Sun contre le token des Trump : polémique crypto, mais lointaine et de niche."
     },
     {
       "id": "49d5351a0a",
@@ -1120,6 +1204,23 @@
       "titleOriginal": "Ranked: The 10 Largest Populations of Each Major Religion"
     },
     {
+      "id": "77de68daec",
+      "title": "아세안+3, 암호화폐 결제 협력 모색 이니셔티브에 합의",
+      "summary": "아세안+3, 암호화폐 결제 협력 모색 이니셔티브에 합의 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lcTlnWU9wWlh0QW5CNURhek1LZjVNcU9NdHVBUFg0ZlFQMUs4Z0FRdldmRFpJMV83LUIxdmZhb0N4aE1JRmhPM3hVa3F3bmRneTV0MlFDemV6UVIzMDJUUXBjbGxYcEgxMWZjUHFhZw?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T10:31:00.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 2,
+      "reason": "Initiative crypto régionale asiatique, trop lointaine et institutionnelle."
+    },
+    {
       "id": "ca5402c7b3",
       "title": "BDA: Schweitzer legt \"vermurksten\" Rentenentwurf vor",
       "summary": "BDA: Schweitzer legt \"vermurksten\" Rentenentwurf vor TradingView",
@@ -1202,6 +1303,23 @@
       "status": "ignored",
       "aiScore": 3,
       "reason": "Sujet de fond sans fait nouveau."
+    },
+    {
+      "id": "216ee30646",
+      "title": "기본급 2.6% 올린다…포스코 임금합의안 65% 찬성 가결",
+      "summary": "기본급 2.6% 올린다…포스코 임금합의안 65% 찬성 가결 TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PaXFUb2VjRkhteWhULXJEREtiY2Z4b3lJQ2ZSTkc2UXVUOE1ZRmx0VXFfMHZnN25vRHI1em12OTJsWFJpNWJudUlnbEJiOVdUOUFCZkl2dEUxb2lZRlhlZjdEdjUteEh6?oc=5",
+      "image": null,
+      "source": "TradingView News",
+      "via": "google news",
+      "publishedAt": "2026-11-28T08:49:46.000Z",
+      "collectedAt": "2026-11-29T15:07:22.637Z",
+      "brand": "investisseur",
+      "score": 2,
+      "status": "ignored",
+      "international": true,
+      "aiScore": 0,
+      "reason": "Accord salarial chez Posco, sujet social coréen sans intérêt pour un public français."
     },
     {
       "id": "8339638fcd",
@@ -174686,5 +174804,5 @@
       "titleOriginal": "Most U.S. States Pay Below-Average Grocery Prices"
     }
   ],
-  "updatedAt": "2026-11-29T14:04:53.640Z"
+  "updatedAt": "2026-11-29T15:07:36.114Z"
 }
