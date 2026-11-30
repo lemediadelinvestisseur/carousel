@@ -1,9 +1,6 @@
 {
-  "date": "2026-11-29",
-  "reminded": {
-    "investisseur": true,
-    "21m2": true
-  },
-  "dataDate": "2026-11-29",
+  "date": "2026-11-30",
+  "reminded": {},
+  "dataDate": "2026-11-30",
   "claudeAlert": "2026-11-18"
 }
