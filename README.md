@@ -19,7 +19,7 @@ Il n'y a plus de collecte automatique d'actus : rien n'est proposé, c'est toi q
 
 ### Mise en page (template `templates/story.mjs`)
 - **Toutes les photos remplissent la page entière** (recadrées sur le sujet), avec un dégradé sombre en bas pour poser le texte.
-- **Couverture** : **type du carousel en haut à gauche** (petite étiquette : BOURSE, CRYPTO, IMMOBILIER…), **accroche centrée** en bas en grandes lettres à empattements (police Noto Serif Display, style magazine, sans gras), et le sigle **LMI** (ou le logo 21m2) en bas au centre. Plus de flèche.
+- **Couverture** : **type du carousel en haut à gauche** (petite étiquette : BOURSE, CRYPTO, IMMOBILIER…), **accroche centrée** en bas en grandes lettres épaisses (police Poppins Bold, pour bien ressortir sur la photo), et le sigle **LMI** (ou le logo 21m2) en bas au centre. Plus de flèche.
 - **Pages intérieures** : **aucune page de texte seul**, chaque page a une photo ou un graphique.
   - *photo* : photo plein cadre, avec l'étiquette, le titre et un texte court en bas ;
   - *chiffre* : un gros chiffre, en jauge si c'est un pourcentage (avec un repère de comparaison) ;
@@ -142,7 +142,7 @@ Le workflow **LinkedIn (statistiques)** lit le fichier (posts, impressions, enga
 | Couleurs, polices, ton éditorial, phrase d'appel à l'action | `config/brands.json` |
 | Sigle en bas des images (« LMI ») | `config/brands.json` → `wordmark` (21m2 : son logo, `logo`) |
 | Types proposés en haut à gauche (Bourse, Crypto…) | `config/brands.json` → `categories` (et la liste `CATS` de `dashboard/index.html`) |
-| Mise en page des slides | `templates/story.mjs` (couleurs par compte : `theme.tag` pour l'étiquette, `theme.pop`, `theme.storyBg` ; police des titres : `theme.serifFont` et `theme.serifStretch`, Noto Serif Display à 87,5 % par défaut) |
+| Mise en page des slides | `templates/story.mjs` (couleurs par compte : `theme.tag` pour l'étiquette, `theme.pop`, `theme.storyBg` ; police des titres : `theme.headFont` et `theme.headWeight`, Poppins 700 par défaut) |
 | Consignes de rédaction données à Claude | `scripts/lib/writer.mjs` (+ le guide appris des captures : `data/style-guide.json`, consignes d'analyse dans `scripts/lib/learn.mjs`) |
 | Memes LinkedIn : profil, sujets, style | `config/linkedin.json` (consignes détaillées : `scripts/lib/memes.mjs`) |
 | Lecture de l'export LinkedIn, consignes d'analyse | `scripts/lib/linkedin-stats.mjs` |

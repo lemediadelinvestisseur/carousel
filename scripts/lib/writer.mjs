@@ -123,7 +123,7 @@ const FORMAT_GUIDE = `DEUX FORMATS POSSIBLES (champ format) :
 Si l'éditeur impose un nombre de pages, respecte-le EXACTEMENT (il compte toutes les images : couverture et dernière page comprises).`;
 
 const COVER_GUIDE = `COUVERTURE (elle décide de tout : on doit comprendre l'info et avoir envie de swiper en 2 secondes).
-- Mise en page (style magazine) : photo plein cadre, l'étiquette du thème (category) en petit en haut à gauche, et l'accroche centrée en bas, en grandes lettres à empattements, SANS aucun mot en gras.
+- Mise en page (style magazine) : photo plein cadre, l'étiquette du thème (category) en petit en haut à gauche, et l'accroche centrée en bas, en grandes lettres épaisses (toute la phrase en gras, aucun mot mis en avant).
 - L'accroche (title de la cover) : UNE phrase courte et percutante de 6 à 14 mots, terminée par un point. Elle donne le fait le plus fort ou l'angle le plus surprenant, avec des mots simples. Pas de ** dans ce titre.
 - Exemples du style attendu :
   • « Christine Lagarde quittera la BCE neuf mois avant la fin de son mandat. »
