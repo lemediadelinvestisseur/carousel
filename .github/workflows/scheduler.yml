@@ -1,6 +1,6 @@
-name: Horloge (collecte, LinkedIn, publications programmées)
+name: Horloge (LinkedIn, publications programmées)
 
-# Tourne en permanence (se relance toutes les 5 h 30) et lance la collecte des actus, les propositions LinkedIn
+# Tourne en permanence (se relance toutes les 5 h 30) et lance les propositions LinkedIn
 # et les publications programmées à l'heure prévue. Les déclencheurs planifiés de GitHub ne sont qu'un secours :
 # chacun redémarre l'horloge si elle s'est arrêtée.
 run-name: "horloge"

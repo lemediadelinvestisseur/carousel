@@ -12,7 +12,7 @@ const FALLBACK = { betas: ["server-side-fallback-2026-07-01"], fallbacks: "defau
 const Slide = z.object({
   kind: z.enum(["cover", "photo", "stat", "bars", "rank", "cta"]),
   kicker: z.string().describe("Étiquette de la page en MAJUSCULES, 1 à 3 mots (L'EXPLICATION, LES FOYERS, LE SOMMET, LE CONTEXTE, ET APRÈS ?…). Vide pour cover, rank et cta"),
-  title: z.string().describe("cover : l'accroche avec 2 à 4 groupes de mots-clés entre **…**. photo/stat/bars : titre court (3 à 7 mots), sans **. rank : le nom de l'élément classé. cta : question courte"),
+  title: z.string().describe("cover : l'accroche, UNE phrase courte de 6 à 14 mots terminée par un point, sans **. photo/stat/bars : titre court (3 à 7 mots), sans **. rank : le nom de l'élément classé. cta : question courte"),
   body: z.string().describe("photo : 1 ou 2 paragraphes courts séparés par un saut de ligne, 18 à 40 mots au total, mots-clés entre **…**. stat/bars : UNE phrase de 12 à 28 mots. rank : une phrase de 10 à 22 mots. cover/cta : vide"),
   stat: z.object({
     value: z.string().describe("Le chiffre affiché en très gros, format français : « 47,7 % », « 92,6 Md€ », « x3 », « 1 322 € »"),
@@ -38,8 +38,8 @@ const Slide = z.object({
 
 export const CarouselSchema = z.object({
   format: z.enum(["single", "carousel"]).describe("single = une seule image (la couverture) qui se suffit à elle-même ; carousel = plusieurs pages"),
-  category: z.string().describe("Étiquette de la couverture, parmi les étiquettes autorisées"),
-  slides: z.array(Slide).describe("single : uniquement la cover. carousel : cover, 3 à 10 pages intérieures, cta"),
+  category: z.string().describe("Étiquette affichée en haut à gauche de la couverture : le thème du post en 1 ou 2 mots, parmi les étiquettes autorisées"),
+  slides: z.array(Slide).describe("single : uniquement la cover. carousel : cover, pages intérieures, cta — exactement le nombre de pages imposé par l'éditeur s'il y en a un"),
   hook_alternatives: z.array(z.string()).describe("3 autres accroches possibles, même format que le titre de couverture"),
   caption: z.string().describe("Description du post Instagram selon les règles DESCRIPTION DU POST, sans hashtags ni sources"),
   sources: z.array(z.string()).describe("Noms des médias utilisés comme sources (ex : Les Echos)"),
@@ -64,17 +64,22 @@ Lis la page de la source (web_fetch), puis fais 1 à 3 recherches pour compléte
 N'invente aucun chiffre : si une donnée manque, dis-le.`;
 }
 
-async function research(client, item, articleText) {
+/** Ce dont parle le post : l'actu (titre + lien) ou le sujet libre donné par l'éditeur. */
+function subjectLines(item) {
+  if (item.link) return `Actualité : ${item.title}\nLien donné par l'éditeur : ${item.link}${item.source ? ` (${item.source})` : ""}`;
+  return `Sujet donné par l'éditeur : ${item.topic || item.title}`;
+}
+
+async function research(client, item, articleText, instructions) {
   const today = new Date().toLocaleDateString("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "long", year: "numeric" });
   const messages = [
     {
       role: "user",
-      content: item.kind === "data" ? dataResearchPrompt(item, today) : `Nous sommes le ${today}. Prépare un dossier factuel sur cette actualité pour un carousel Instagram destiné à des investisseurs particuliers français.
+      content: item.kind === "data" ? dataResearchPrompt(item, today) : `Nous sommes le ${today}. Prépare un dossier factuel sur ce sujet pour un carousel Instagram destiné à des investisseurs particuliers français.
 
-Actualité : ${item.title}
-Source d'origine : ${item.source} — ${item.link}
-${articleText ? `Extrait de l'article :\n${articleText.slice(0, 6000)}\n` : ""}
-Fais des recherches web (2 à 4 recherches) et lis les articles les plus fiables, en français de préférence. Le dossier doit contenir :
+${subjectLines(item)}
+${instructions ? `Angle demandé par l'éditeur : ${instructions}\n` : ""}${articleText ? `Extrait de l'article :\n${articleText.slice(0, 6000)}\n` : item.link ? "L'article n'a pas pu être lu automatiquement : ouvre le lien avec web_fetch.\n" : ""}
+Fais des recherches web (2 à 5 recherches) et lis les articles les plus fiables et les plus récents, en français de préférence. Le dossier doit contenir :
 1. Les faits : quoi, qui, quand, combien (dates et chiffres exacts).
 2. Le contexte : pourquoi c'est arrivé.
 3. Ce qui change concrètement pour un particulier français.
@@ -113,16 +118,15 @@ Indique pour chaque fait le média qui le rapporte, et signale les points où le
 const FORMAT_GUIDE = `DEUX FORMATS POSSIBLES (champ format) :
 - « single » : UNE SEULE IMAGE, la couverture. Pour un fait unique et fort qui se comprend en une phrase (une annonce, un retournement, un chiffre choc, une décision). L'accroche dit TOUT l'essentiel ; la description du post donne les détails. slides = [cover] uniquement, sans cta.
 - « carousel » : couverture + 3 à 10 pages intérieures + cta. Pour un sujet qui a de la matière : chiffres à montrer, classement, réforme avec plusieurs effets, histoire avec rebondissements.
-Si l'éditeur impose un format, respecte-le.`;
+Si l'éditeur impose un nombre de pages, respecte-le EXACTEMENT (il compte toutes les images : couverture et dernière page comprises).`;
 
 const COVER_GUIDE = `COUVERTURE (elle décide de tout : on doit comprendre l'info et avoir envie de swiper en 2 secondes).
-- Étiquette (category) en haut, puis une phrase INFORMATIVE de 10 à 22 mots qui donne le fait le plus fort, avec 2 à 4 groupes de mots-clés en **gras** (noms, chiffres, verbe-clé). Le gras doit se lire seul et résumer l'info.
+- Mise en page (style magazine) : photo plein cadre, l'étiquette du thème (category) en petit en haut à gauche, et l'accroche centrée en bas, en grandes lettres à empattements, SANS aucun mot en gras.
+- L'accroche (title de la cover) : UNE phrase courte et percutante de 6 à 14 mots, terminée par un point. Elle donne le fait le plus fort ou l'angle le plus surprenant, avec des mots simples. Pas de ** dans ce titre.
 - Exemples du style attendu :
-  • « Trois jours après sa démission, **Jensen Huang** envisage un **retour** à la tête de **NVIDIA** »
-  • « **L'impôt** sur le revenu rapporte **92,6 milliards** d'euros mais les **plus riches** en **paient moins** »
-  • « **Édouard Philippe** veut supprimer les **frais de notaire** pour les **moins de 35 ans** »
-  • « **Leopold Aschenbrenner** déclarait **20 milliards** de dollars d'actions fin juin. Elles en **valent 11** aujourd'hui. »
-  • « Ton **Livret A** va pouvoir monter jusqu'à **30 000 €** dès **février 2027** »
+  • « Christine Lagarde quittera la BCE neuf mois avant la fin de son mandat. »
+  • « Ton Livret A pourra bientôt monter jusqu'à 30 000 €. »
+  • « Même Jimmy Gressier est trop lent pour les minima des JO 2028. » (exemple d'un média sportif, pour le ton : concret, surprenant, une seule idée)
 - Un chiffre précis vaut mieux qu'un adjectif. Pas de question en couverture, pas de « découvrez », pas de point d'exclamation.
 - PHOTO DE COUVERTURE (image_query + image_entity) : la PERSONNE dont parle l'accroche (portrait de presse : conférence, interview, sortie officielle), sinon le lieu ou le bâtiment emblématique (siège, Bourse de Paris, Bercy, BCE à Francfort), sinon l'objet concret (pièce de monnaie, carte bancaire, immeuble, clés). Si l'accroche parle d'une mesure politique, montre la personnalité qui la porte. JAMAIS d'infographie, de carte, de graphique ou d'image avec du texte.
 - LIMITE JURIDIQUE (impérative) : n'affirme jamais comme un fait une accusation non prouvée contre une personne ou une entreprise réelle. Utilise « aurait », « accusé de », « selon <média> ». Aucun chiffre ni fait inventé.`;
@@ -137,7 +141,7 @@ Construction :
 - Dès qu'il y a des chiffres, MONTRE-LES avec stat ou bars plutôt que de les écrire dans un paragraphe.
 - Alterne les types : pas plus de 2 pages photo d'affilée (sauf une suite de pages rank).
 - Une idée par page, lisible en 5 secondes. Chaque page apporte une info nouvelle.
-- Sujet simple : 3 ou 4 pages intérieures. Sujet riche ou classement : jusqu'à 10.
+- Sans nombre de pages imposé : sujet simple → 3 ou 4 pages intérieures ; sujet riche ou classement → jusqu'à 10. Avec un nombre imposé : répartis la matière pour remplir exactement ce nombre, sans page creuse ni redite.
 - Étiquettes (kicker) courtes et concrètes en majuscules : LES FOYERS, LE SOMMET, L'EXPLICATION, LE CONTEXTE, LA SUITE…
 DERNIÈRE PAGE — cta : title = une question TRÈS courte liée au sujet (4 à 10 mots, sans gras), body vide, image_query vide.`;
 
@@ -193,7 +197,7 @@ Ligne éditoriale : ${brand.description}
 Public : ${brand.audience || "particuliers français"}
 Ton : ${brand.tone}
 
-Tu transformes une actualité en post Instagram (format 4:5) — image unique ou carousel — à partir d'un dossier de recherche.
+Tu transformes une actualité ou un sujet choisi par l'éditeur en post Instagram (format 4:5) — image unique ou carousel — à partir d'un dossier de recherche.
 
 ${FORMAT_GUIDE}
 
@@ -205,8 +209,7 @@ ${STYLE_GUIDE}
 
 ${CAPTION_GUIDE(brand)}
 
-${brand.writerNotes ? `CONSIGNES PROPRES À CE COMPTE (prioritaires) :\n${brand.writerNotes}\n\n` : ""}ÉTIQUETTE DE COUVERTURE (category) : ${(brand.categories || ["À l'instant"]).map((c) => `« ${c} »`).join(", ")}.
-« À l'instant » pour une actu chaude, « Le saviez-vous » pour un fait étonnant ou une statistique, « Classement » pour un classement, « Résultats » pour des résultats d'entreprise, « Ce qui change » pour une nouvelle règle.`;
+${brand.writerNotes ? `CONSIGNES PROPRES À CE COMPTE (prioritaires) :\n${brand.writerNotes}\n\n` : ""}ÉTIQUETTE DE COUVERTURE (category), affichée en petit en haut à gauche : le THÈME du post en 1 ou 2 mots, parmi ${(brand.categories || ["Actu"]).map((c) => `« ${c} »`).join(", ")}. « Classement » seulement pour un classement. Si l'éditeur impose une étiquette, reprends-la telle quelle.`;
 }
 
 /** Erreur « Claude indisponible » (pas de clé, crédit épuisé, clé invalide) : on ne publie rien plutôt qu'un carousel au rabais. */
@@ -220,15 +223,26 @@ function explain(err) {
   return null;
 }
 
-const FORMATS = { single: "« single » (une seule image)", carousel: "« carousel » (plusieurs pages)" };
+/** Nombre de pages demandé par l'éditeur (toutes les images, couverture et dernière page comprises), ou 0 = au choix de Claude. */
+export const MAX_PAGES = 20;
+export function parsePages(v) {
+  const n = Math.round(Number(v));
+  return Number.isFinite(n) && n >= 1 ? Math.min(MAX_PAGES, n) : 0;
+}
 
-export async function writeCarousel({ item, brand, articleText, instructions, format }) {
+function pagesRule(n) {
+  if (n === 1) return "1 seule image : format « single », uniquement la couverture.";
+  if (n === 2) return "2 images : format « carousel » = la couverture + 1 page intérieure, SANS page cta.";
+  return `${n} images : format « carousel » = la couverture + EXACTEMENT ${n - 2} pages intérieures + la page cta.`;
+}
+
+export async function writeCarousel({ item, brand, articleText, instructions, pages, category }) {
   if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) throw new ClaudeUnavailable("Pas de clé ANTHROPIC_API_KEY : impossible de rédiger.");
   const client = new Anthropic();
 
   let dossier = "";
   try {
-    dossier = await research(client, item, articleText);
+    dossier = await research(client, item, articleText, instructions);
     console.log(`[writer] Dossier de recherche : ${dossier.length} caractères.`);
   } catch (err) {
     const fatal = explain(err);
@@ -237,15 +251,15 @@ export async function writeCarousel({ item, brand, articleText, instructions, fo
   }
 
   const today = new Date().toLocaleDateString("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const n = parsePages(pages);
   const userContent = `DATE DU JOUR (publication) : ${today}
 
-ACTUALITÉ : ${item.title}
-Source d'origine : ${item.source}
+${item.link ? `ACTUALITÉ : ${item.title}\nSource d'origine : ${item.source || item.link}` : `SUJET DONNÉ PAR L'ÉDITEUR : ${item.topic || item.title}`}
 ${item.reason ? `Pourquoi ça intéresse notre public : ${item.reason}\n` : ""}
 DOSSIER DE RECHERCHE :
 ${dossier || articleText || `(seulement le titre et le résumé : ${item.summary || "aucun"})`}
-${item.kind === "data" ? `\n${DATA_GUIDE}\n` : ""}${FORMATS[format] ? `\nFORMAT IMPOSÉ PAR L'ÉDITEUR : ${FORMATS[format]}.\n` : ""}${instructions ? `\nCONSIGNES SPÉCIFIQUES DE L'ÉDITEUR (prioritaires) :\n${instructions}\n` : ""}
-Choisis le format, puis rédige. Pour la couverture, imagine une dizaine d'accroches, garde la plus forte et mets 3 autres bonnes dans hook_alternatives.`;
+${item.kind === "data" ? `\n${DATA_GUIDE}\n` : ""}${n ? `\nNOMBRE DE PAGES IMPOSÉ PAR L'ÉDITEUR : ${pagesRule(n)}\n` : ""}${category ? `\nÉTIQUETTE IMPOSÉE PAR L'ÉDITEUR : « ${category} ».\n` : ""}${instructions ? `\nCONSIGNES SPÉCIFIQUES DE L'ÉDITEUR (prioritaires) :\n${instructions}\n` : ""}
+${n ? "Respecte le nombre de pages" : "Choisis le format"}, puis rédige. Pour la couverture, imagine une dizaine d'accroches, garde la plus forte et mets 3 autres bonnes dans hook_alternatives.`;
 
   let res;
   try {
@@ -262,22 +276,28 @@ Choisis le format, puis rédige. Pour la couverture, imagine une dizaine d'accro
   }
   if (res.stop_reason === "refusal") throw new Error("Claude a refusé de rédiger ce sujet.");
   if (!res.parsed_output) throw new Error(`Rédaction inexploitable (stop_reason=${res.stop_reason}).`);
-  return normalize({ ...res.parsed_output, dossier, generator: res.model }, format);
+  return normalize({ ...res.parsed_output, dossier, generator: res.model, ...(category ? { category } : {}) }, n);
 }
 
-/** Garde-fous sur la structure : format respecté, une couverture en tête, un cta à la fin d'un carousel. */
-export function normalize(c, forced) {
-  const fmt = FORMATS[forced] ? forced : c.format === "single" ? "single" : "carousel";
+/**
+ * Garde-fous sur la structure : une couverture en tête, un cta à la fin d'un carousel (dès 3 pages),
+ * et le nombre de pages demandé par l'éditeur (pages en trop retirées).
+ */
+export function normalize(c, pages = 0) {
+  const n = parsePages(pages);
+  const fmt = n ? (n === 1 ? "single" : "carousel") : c.format === "single" ? "single" : "carousel";
   let slides = (c.slides || []).filter(Boolean);
   const coverSlide = slides.find((s) => s.kind === "cover") || slides[0];
   if (!coverSlide) throw new Error("Rédaction sans couverture.");
   coverSlide.kind = "cover";
   if (fmt === "single") slides = [coverSlide];
   else {
-    const inner = slides.filter((s) => s !== coverSlide && s.kind !== "cta");
+    let inner = slides.filter((s) => s !== coverSlide && s.kind !== "cta");
+    if (n) inner = inner.slice(0, Math.max(1, n - 2));
     const ctaSlide = slides.find((s) => s.kind === "cta") || { kind: "cta", kicker: "", title: "Et toi, tu en penses quoi ?", body: "", image_query: "", image_entity: "" };
     if (!inner.length) slides = [coverSlide];
-    else slides = [coverSlide, ...inner, ctaSlide];
+    else slides = n === 2 ? [coverSlide, inner[0]] : [coverSlide, ...inner, ctaSlide];
   }
+  if (n && slides.length !== n) console.warn(`[writer] ${slides.length} page(s) rédigée(s) au lieu des ${n} demandées.`);
   return { ...c, format: slides.length === 1 ? "single" : "carousel", slides };
 }

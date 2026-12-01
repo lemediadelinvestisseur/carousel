@@ -278,7 +278,7 @@ export async function illustrate({ slides, item }) {
     const what = String(s.kind === "rank" ? name : s.title || item.title).replace(/\*\*/g, "");
     for (let attempt = 0; attempt < 2 && !result[i] && (query || entity); attempt++) {
       try {
-        const cands = await gather({ query, entity, articleUrl: item.link, includeArticle: isCover && attempt === 0 });
+        const cands = await gather({ query, entity, articleUrl: item.link, includeArticle: isCover && attempt === 0 && !!item.link });
         // Plein cadre (couverture, classement) : ≥ 1000x700 ; photo du haut d'une page : paysage ≥ 1080x560.
         const imgs = await downloadSome(cands, fullBleed ? 8 : 6, used, 540, fullBleed ? { width: 1000, height: 700 } : { width: 1080, height: 560, landscape: 1.3 });
         const subject = `${what} (sujet à montrer : ${entity || query})${fullBleed ? " — photo affichée en plein cadre vertical" : ""}`;
