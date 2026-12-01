@@ -77,8 +77,6 @@ header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding
 .lb .nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.15);border:0;color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
 .lb .prev{left:12px}.lb .next{right:12px}
 .empty{text-align:center;color:var(--muted);padding:40px 10px}
-.fab2{bottom:calc(env(safe-area-inset-bottom) + 76px)!important;background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important}
-.data-badge{font-weight:700;font-size:11px;padding:3px 8px;border-radius:6px;background:#EDE7FF;color:#4B2BB5}
 .fab{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom) + 16px);background:var(--gold);color:var(--navy);border:0;border-radius:99px;padding:14px 20px;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
 dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 24px));background:var(--card);color:var(--text)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
@@ -87,6 +85,8 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .sheet label{display:block;font-weight:700;font-size:13px;margin:14px 0 6px}
 .sheet input,.sheet select,.sheet textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg)}
 .sheet textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.empty .btn{margin-top:14px}
 .hint{font-size:12px;color:var(--muted);margin-top:6px}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 80px);background:var(--text);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;z-index:20;max-width:90%;display:none}
 .banner{background:#FFF4D6;color:#5A4500;border-radius:12px;padding:12px;margin-bottom:12px;font-size:14px}
@@ -140,10 +140,9 @@ details summary{cursor:pointer}
 .bar div{height:100%;background:var(--danger)}
 .q.ok .bar div{background:var(--gold)}
 .q.full .bar div{background:var(--ok)}
-.ai{font-weight:800;font-size:11px;padding:3px 7px;border-radius:6px;background:var(--line);color:var(--text)}
-.ai.s2,.ai.s3{background:var(--ok);color:#fff}
-.hook{font-weight:600;font-size:14px;margin:4px 0 6px}
-.reason{font-size:13px;color:var(--muted);font-style:italic;margin-bottom:6px}
+.cat{font-weight:700;font-size:11px;padding:3px 8px;border-radius:6px;background:#E8323C;color:#fff;text-transform:uppercase;letter-spacing:.04em}
+.cat.c-21m2{background:#2F5CFF}
+.meta a{color:var(--muted)}
 .runs div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
 </style>
 </head>
@@ -163,11 +162,9 @@ details summary{cursor:pointer}
   <div class="chips" id="chips"></div>
   <div id="list"></div>
   <div class="card" id="runsCard" hidden><h3>Activité récente</h3><div class="runs" id="runs"></div></div>
-  <details class="card" id="sourcesCard"><summary><b>État des sources</b></summary><div class="runs" id="sources"></div></details>
 </div>
 
-<button class="fab fab2" id="findData" title="Chercher des études chiffrées (Visual Capitalist, Voronoi)">📊 Études</button>
-<button class="fab" id="openAdd">+ Article</button>
+<button class="fab" id="openAdd">+ Nouveau carousel</button>
 <div class="toast" id="toast"></div>
 <div class="lb" id="lb">
   <button class="close" id="lbClose" aria-label="Fermer">✕</button>
@@ -178,15 +175,18 @@ details summary{cursor:pointer}
 </div>
 
 <dialog id="dlgValidate"><form method="dialog" class="sheet" id="formValidate">
-  <h2>Valider cette actu ?</h2>
+  <h2>Refaire ce carousel</h2>
   <div class="hint" id="vTitle"></div>
-  <label for="vBrand">Compte</label>
-  <select id="vBrand"></select>
-  <label for="vFormat">Format</label>
-  <select id="vFormat"><option value="">Auto (Claude choisit)</option><option value="single">Image unique (une seule page, gros hook)</option><option value="carousel">Carousel (plusieurs pages)</option></select>
+  <div class="two">
+    <div><label for="vPages">Nombre de pages</label><select id="vPages" class="pages"></select></div>
+    <div><label for="vBrand">Compte</label><select id="vBrand"></select></div>
+  </div>
+  <div class="hint">Nombre d'images, couverture et dernière page comprises (1 = image unique, Auto = Claude choisit).</div>
+  <label for="vCat">Type (en haut à gauche)</label>
+  <input id="vCat" list="catList" placeholder="Auto (Claude choisit)" autocomplete="off">
   <label for="vInstr">Consignes (facultatif)</label>
-  <textarea id="vInstr" placeholder="Ex : insister sur l'impact pour les primo-accédants, 5 slides max…"></textarea>
-  <div class="row"><button class="btn ghost" value="cancel">Annuler</button><button class="btn primary" value="ok">✅ Générer le carousel</button></div>
+  <textarea id="vInstr" placeholder="Ex : insister sur l'impact pour les primo-accédants, accroche plus courte…"></textarea>
+  <div class="row"><button class="btn ghost" value="cancel">Annuler</button><button class="btn primary" value="ok">✨ Générer</button></div>
 </form></dialog>
 
 <dialog id="dlgPublish"><form method="dialog" class="sheet">
@@ -210,18 +210,23 @@ details summary{cursor:pointer}
   <div class="row"><button class="btn ghost" value="cancel">Annuler</button><button class="btn primary" value="ok">Lancer</button></div>
 </form></dialog>
 
-<dialog id="dlgAdd"><form method="dialog" class="sheet">
-  <h2>Carousel à partir d'un article</h2>
-  <label for="aUrl">Lien de l'article</label>
-  <input id="aUrl" type="url" placeholder="https://…">
-  <label for="aBrand">Compte</label>
-  <select id="aBrand"></select>
-  <label for="aFormat">Format</label>
-  <select id="aFormat"><option value="">Auto (Claude choisit)</option><option value="single">Image unique (une seule page, gros hook)</option><option value="carousel">Carousel (plusieurs pages)</option></select>
-  <label for="aInstr">Consignes (facultatif)</label>
-  <textarea id="aInstr"></textarea>
-  <div class="row"><button class="btn ghost" value="cancel">Annuler</button><button class="btn primary" value="ok">Générer</button></div>
+<dialog id="dlgAdd"><form method="dialog" class="sheet" id="formAdd">
+  <h2>Nouveau carousel</h2>
+  <label for="aUrl">Lien de l'actu</label>
+  <input id="aUrl" type="url" placeholder="https://…" autocomplete="off">
+  <label for="aTopic">Sujet / consignes</label>
+  <textarea id="aTopic" placeholder="Sans lien : le sujet (ex : la fortune de Bernard Arnault en 2026). Avec un lien : l'angle à prendre (facultatif)."></textarea>
+  <div class="two">
+    <div><label for="aPages">Nombre de pages</label><select id="aPages" class="pages"></select></div>
+    <div><label for="aBrand">Compte</label><select id="aBrand"></select></div>
+  </div>
+  <div class="hint">Nombre d'images, couverture et dernière page comprises (1 = image unique, Auto = Claude choisit).</div>
+  <label for="aCat">Type (en haut à gauche)</label>
+  <input id="aCat" list="catList" placeholder="Auto (Claude choisit)" autocomplete="off">
+  <div class="hint">Le carousel arrive dans « En cours », puis « Prêts », en 4 à 6 minutes.</div>
+  <div class="row"><button class="btn ghost" value="cancel" formnovalidate>Annuler</button><button class="btn primary" value="ok">✨ Générer</button></div>
 </form></dialog>
+<datalist id="catList"></datalist>
 
 <dialog id="dlgIdea"><form method="dialog" class="sheet">
   <h2 id="iTitle">💡 Une idée de meme</h2>
@@ -267,17 +272,21 @@ details summary{cursor:pointer}
 </form></dialog>
 
 <script>
-const BRANDS = { investisseur: "Le média de l'investisseur", "21m2": "21m2" };
+const BRANDS = { investisseur: "LMI", "21m2": "21m2" };
+// Types proposés pour l'étiquette en haut à gauche de la couverture (texte libre possible) : voir config/brands.json.
+const CATS = {
+  investisseur: ["Bourse", "Crypto", "Épargne", "Économie", "Entreprises", "French Tech", "Tech", "Fiscalité", "Immobilier", "Retraite", "Classement"],
+  "21m2": ["Immobilier", "Crédit", "Locatif", "Prix", "Fiscalité", "Réglementation", "Copropriété", "SCPI", "Classement"],
+};
+const MAX_PAGES = 20;
 const TABS = [
-  { key: "new", label: "À valider", match: (i) => i.status === "new" && !inProgress(i) },
   { key: "wip", label: "En cours", match: (i) => ["validated", "generating"].includes(i.status) || inProgress(i) },
   { key: "done", label: "Prêts", match: (i) => i.status === "done" && !inProgress(i) && !isPublished(i) && !schedulesOf(i).length },
   { key: "scheduled", label: "Programmés", match: (i) => i.status === "done" && !inProgress(i) && schedulesOf(i).length > 0 },
   { key: "published", label: "Publiés", match: (i) => i.status === "done" && !inProgress(i) && isPublished(i) && !schedulesOf(i).length },
-  { key: "error", label: "Erreurs", match: (i) => i.status === "error" },
-  { key: "rejected", label: "Écartées", match: (i) => ["rejected", "ignored"].includes(i.status) },
+  { key: "error", label: "Erreurs", match: (i) => i.status === "error" && !inProgress(i) },
 ];
-const STATUS = { new: "Nouvelle", validated: "Validée", generating: "En génération", done: "Prêt", error: "Erreur", rejected: "Rejetée", ignored: "Écartée par l'IA" };
+const STATUS = { validated: "Demandé", generating: "En génération", done: "Prêt", error: "Erreur" };
 const QUOTA = { min: 2, max: 5 };
 const parisDay = (d) => new Date(d).toLocaleDateString("fr-CA", { timeZone: "Europe/Paris" });
 
@@ -339,8 +348,29 @@ function applyGone(items) {
 }
 function setPending(id) { const p = pendingMap(); p[id] = Date.now(); store.set("pending", JSON.stringify(p)); }
 
+// Nouveaux carousels demandés depuis ce téléphone : affichés tout de suite dans « En cours » (le carousel
+// n'arrive dans les données qu'une fois terminé). Gardés 24 h si la génération n'aboutit pas, pour la relancer.
+const reqMap = () => JSON.parse(store.get("requests", "{}"));
+const saveReqs = (m) => store.set("requests", JSON.stringify(m));
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+function withRequests(items) {
+  const m = reqMap(), now = Date.now();
+  for (const [id, r] of Object.entries(m)) {
+    if (now - r.at > 24 * 3600e3 || items.some((i) => i.id === id && !i.local)) { delete m[id]; continue; }
+    if (items.some((i) => i.id === id)) continue;
+    items.push({ id, local: true, title: r.title, brand: r.inputs.brand, link: r.inputs.url || "", source: r.inputs.url ? hostOf(r.inputs.url) : "Sujet libre", publishedAt: new Date(r.at).toISOString(), status: "validated" });
+  }
+  saveReqs(m);
+  return items;
+}
+// Demande locale dont la génération n'a pas abouti (jamais partie, échouée, ou trop longue) : passe en « Erreurs ».
+function syncLocal() {
+  for (const i of state.items) if (i.local) Object.assign(i, inProgress(i) ? { status: "validated", error: null } : { status: "error", error: "La génération n'est pas partie ou a échoué chez GitHub. Relance-la." });
+}
+const newId = () => [...crypto.getRandomValues(new Uint8Array(5))].map((b) => b.toString(16).padStart(2, "0")).join("");
+
 const params = new URLSearchParams(location.search);
-let state = { items: [], tab: "new", brand: store.get("brandFilter", "all"), focus: params.get("item") || params.get("validate"),
+let state = { items: [], tab: "done", brand: store.get("brandFilter", "all"), focus: params.get("item") || params.get("validate"),
   project: params.get("projet") || store.get("project", "carousels") };
 const li = { posts: [], tab: "ready", status: null, drafts: {} };
 const $ = (id) => document.getElementById(id);
@@ -383,22 +413,12 @@ async function load() {
     } else {
       data = await (await fetch(raw("data/news.json") + `?t=${Date.now()}`)).json();
     }
-    state.items = applyGone(data.items || []);
+    state.items = withRequests(applyGone(data.items || []));
     render();
     loadRuns();
-    loadSources();
   } catch (e) {
-    $("list").innerHTML = `<div class="empty">Impossible de charger les actus.<br><small>${esc(e.message)}</small></div>`;
+    $("list").innerHTML = `<div class="empty">Impossible de charger les carousels.<br><small>${esc(e.message)}</small></div>`;
   }
-}
-
-async function loadSources() {
-  try {
-    let st;
-    if (cfg.token) st = await (await gh(`/repos/${cfg.repo}/contents/data/sources-status.json?ref=${cfg.branch}`, { headers: { accept: "application/vnd.github.raw+json" } })).json();
-    else st = await (await fetch(raw("data/sources-status.json") + `?t=${Date.now()}`)).json();
-    $("sources").innerHTML = Object.entries(st).map(([name, s]) => `<div><span>${s.ok ? "✅" : "❌"} ${esc(name)}</span><span title="${esc(s.error || s.url || "")}">${s.ok ? `${esc(s.via)} · ${s.entries} art.` : "en échec"}</span></div>`).join("") || "Pas encore de collecte.";
-  } catch { $("sources").textContent = "Pas encore de collecte."; }
 }
 
 async function loadRuns() {
@@ -421,8 +441,8 @@ async function loadRuns() {
 function syncProject() {
   document.querySelectorAll("[data-proj]").forEach((b) => b.classList.toggle("on", b.dataset.proj === state.project));
   const isLi = state.project === "linkedin";
-  $("quota").hidden = $("chips").hidden = $("sourcesCard").hidden = isLi;
-  $("openAdd").textContent = "+ Article";
+  $("quota").hidden = $("chips").hidden = isLi;
+  $("openAdd").textContent = "+ Nouveau carousel";
   $("openAdd").hidden = isLi;
   document.title = isLi ? "LinkedIn — Dashboard" : "Carousels — Dashboard";
 }
@@ -430,6 +450,7 @@ function syncProject() {
 function render() {
   syncProject();
   if (state.project === "linkedin") return renderLi();
+  syncLocal();
   const inBrand = (i) => state.brand === "all" || i.brand === state.brand;
   const items = state.items.filter(inBrand);
   $("tabs").innerHTML = TABS.map((t) => `<button class="tab ${t.key === state.tab ? "on" : ""}" data-tab="${t.key}">${t.label}<span class="n">${items.filter(t.match).length}</span></button>`).join("");
@@ -440,17 +461,17 @@ function render() {
     const cls = n >= QUOTA.max ? "full" : n >= QUOTA.min ? "ok" : "low";
     return `<div class="q ${cls}"><span class="badge b-${k}">${esc(v)}</span><b>${n}</b>/${QUOTA.max} aujourd'hui<div class="bar"><div style="width:${Math.min(100, (n / QUOTA.max) * 100)}%"></div></div></div>`;
   }).join("");
-  $("banner").innerHTML = cfg.token ? "" : `<div class="banner">Ajoutez votre jeton GitHub dans les réglages (⚙︎) pour pouvoir valider les actus depuis ce téléphone.</div>`;
+  $("banner").innerHTML = cfg.token ? "" : `<div class="banner">Ajoute ton jeton GitHub dans les réglages (⚙︎) pour pouvoir créer des carousels depuis ce téléphone.</div>`;
 
-  const tab = TABS.find((t) => t.key === state.tab);
+  const tab = TABS.find((t) => t.key === state.tab) || TABS[1];
   let list = items.filter(tab.match);
-  const rank = (i) => (i.aiScore ?? -1) * 100 + (i.score || 0);
-  if (state.tab === "new" || state.tab === "rejected") list.sort((a, b) => rank(b) - rank(a) || b.publishedAt.localeCompare(a.publishedAt));
+  if (["wip", "error"].includes(state.tab)) list.sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
   if (state.tab === "done") list.sort((a, b) => (b.generatedAt || "").localeCompare(a.generatedAt || ""));
   const pubAt = (i) => Object.values(i.published || {}).map((v) => v?.at || "").sort().pop() || "";
   if (state.tab === "published") list.sort((a, b) => pubAt(b).localeCompare(pubAt(a)));
   if (state.tab === "scheduled") list.sort((a, b) => schedulesOf(a)[0].at.localeCompare(schedulesOf(b)[0].at));
-  $("list").innerHTML = list.length ? list.map(card).join("") : `<div class="empty">Rien ici pour l'instant.</div>`;
+  const empty = ["wip", "done"].includes(state.tab) ? `<div class="empty">${state.tab === "wip" ? "Aucun carousel en préparation." : "Aucun carousel prêt."}<br>Donne-moi un lien ou un sujet :<br><button class="btn primary" data-act="new">+ Nouveau carousel</button></div>` : `<div class="empty">Rien ici pour l'instant.</div>`;
+  $("list").innerHTML = list.length ? list.map(card).join("") : empty;
   loadCaptions();
 
   if (state.focus) {
@@ -461,14 +482,15 @@ function render() {
 
 function card(i) {
   const st = inProgress(i) ? (i.status === "done" ? "Regénération…" : "Envoyée…") : i.status === "done" && schedulesOf(i).length ? "Programmé 🕒" : i.status === "done" && isPublished(i) ? "Publié ✓" : STATUS[i.status] || i.status;
-  const head = `<div class="meta"><span class="badge b-${esc(i.brand)}">${esc(BRANDS[i.brand] || i.brand)}</span><span class="st">${esc(st)}</span><span>${esc(i.source)}</span><span>· ${ago(i.publishedAt)}</span>${i.aiScore != null ? `<span class="ai s${Math.floor(i.aiScore / 3)}">${i.aiScore}/10</span>` : i.score ? `<span>· score ${i.score}</span>` : ""}${i.international ? "<span>· 🌍</span>" : ""}${i.kind === "data" ? '<span class="data-badge">📊 Étude</span>' : ""}</div>
-    <h3>${esc(i.title)}</h3>${i.hook ? `<div class="hook">💡 ${esc(i.hook)}</div>` : ""}${i.reason ? `<div class="reason">${esc(i.reason)}</div>` : ""}${i.summary ? `<p>${esc(i.summary)}</p>` : ""}`;
+  const c = i.carousel || {};
+  const pages = c.slides || i.pages;
+  const head = `<div class="meta"><span class="badge b-${esc(i.brand)}">${esc(BRANDS[i.brand] || i.brand)}</span><span class="st">${esc(st)}</span>${c.category || i.category ? `<span class="cat c-${esc(i.brand)}">${esc(c.category || i.category)}</span>` : ""}${i.link ? `<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.source || hostOf(i.link))}</a>` : i.source ? `<span>${esc(i.source)}</span>` : ""}<span>· ${ago(i.publishedAt)}</span>${pages ? `<span>· ${pages} page${pages > 1 ? "s" : ""}</span>` : ""}</div>
+    <h3>${esc(i.title)}</h3>${i.topic && i.topic !== i.title ? `<p>Sujet : ${esc(i.topic)}</p>` : i.summary ? `<p>${esc(i.summary)}</p>` : ""}`;
   let actions = "";
   if (inProgress(i)) {
-    actions = `<p class="hint">⏳ Génération en cours (4 à 6 minutes) : la carte reviendra toute seule avec la nouvelle version.</p>`;
-  } else if (i.status === "new") {
-    const lost = pendingMap()[i.id] && Date.now() - pendingMap()[i.id] < 20 * 60e3;
-    actions = `${lost ? `<p class="puberr">⚠️ La génération demandée n'est pas partie chez GitHub : valide à nouveau.</p>` : ""}<div class="row"><button class="btn primary" data-act="validate">✅ Valider</button><button class="btn danger" data-act="reject">✕</button><a class="btn ghost" href="${esc(i.link)}" target="_blank" rel="noopener">Lire</a></div>`;
+    actions = `<p class="hint">⏳ Génération en cours (4 à 6 minutes) : la carte passera toute seule dans « Prêts ».</p>`;
+  } else if (i.local) {
+    actions = `<p class="puberr">⚠️ ${esc(i.error)}</p><div class="row"><button class="btn primary" data-act="resend">↻ Relancer</button><button class="btn danger" data-act="forget">✕ Retirer</button></div>`;
   } else if (i.status === "done" && i.carousel) {
     const pngs = i.carousel.files.filter((f) => /\.(png|jpe?g)$/.test(f));
     actions = `<div class="done">
@@ -481,8 +503,8 @@ function card(i) {
       <a class="btn" href="${raw(i.carousel.dir + "/carousel.pdf")}${ver(i)}" target="_blank" rel="noopener">PDF</a>
       <button class="btn ghost" data-act="validate">↻ Refaire</button><button class="btn danger" data-act="delete">🗑 Supprimer</button></div>
       ${(i.carousel.hooks || []).length ? `<details class="hooks"><summary>💡 Autres accroches proposées</summary>${i.carousel.hooks.map((h, n) => `<button class="hook-alt" data-act="rehook" data-hook="${n}">${esc(h.replace(/\*\*/g, ""))}</button>`).join("")}</details>` : ""}`;
-  } else if (["error", "rejected", "ignored"].includes(i.status)) {
-    actions = `${i.error ? `<p class="hint">${esc(i.error)}</p>` : ""}<div class="row"><button class="btn ${i.status === "error" ? "primary" : ""}" data-act="validate">${i.status === "error" ? "↻ Réessayer" : "✅ Valider quand même"}</button><a class="btn ghost" href="${esc(i.link)}" target="_blank" rel="noopener">Lire</a></div>`;
+  } else if (i.status === "error") {
+    actions = `${i.error ? `<p class="puberr">⚠️ ${esc(i.error)}</p>` : ""}<div class="row"><button class="btn primary" data-act="validate">↻ Réessayer</button><button class="btn danger" data-act="delete">🗑 Supprimer</button></div>`;
   }
   return `<div class="card" data-id="${esc(i.id)}">${head}${actions}</div>`;
 }
@@ -562,26 +584,67 @@ async function dispatch(inputs) {
 function brandOptions(sel, current) {
   sel.innerHTML = Object.entries(BRANDS).map(([k, v]) => `<option value="${k}" ${k === current ? "selected" : ""}>${esc(v)}</option>`).join("");
 }
+// Nombre de pages = nombre d'images, couverture et dernière page comprises (1 = image unique).
+function pageOptions(sel, current) {
+  const opts = [["auto", "Auto"], ["1", "1 · image unique"], ...Array.from({ length: MAX_PAGES - 1 }, (_, k) => [String(k + 2), `${k + 2} pages`])];
+  sel.innerHTML = opts.map(([v, l]) => `<option value="${v}" ${String(current) === v ? "selected" : ""}>${l}</option>`).join("");
+}
+function catOptions(brand) { $("catList").innerHTML = (CATS[brand] || []).map((c) => `<option value="${esc(c)}">`).join(""); }
+$("aBrand").onchange = () => catOptions($("aBrand").value);
+$("vBrand").onchange = () => catOptions($("vBrand").value);
 
 function openValidate(item, instr = "") {
   $("vTitle").textContent = item.title;
   brandOptions($("vBrand"), item.brand);
+  pageOptions($("vPages"), item.pages || "auto");
+  catOptions(item.brand);
+  $("vCat").value = item.category || "";
   $("vInstr").value = instr;
-  $("vFormat").value = item.format || "";
   const dlg = $("dlgValidate");
+  dlg.returnValue = "";
   dlg.onclose = async () => {
     if (dlg.returnValue !== "ok") return;
     try {
-      await dispatch({ id: item.id, action: "valider", brand: $("vBrand").value, instructions: $("vInstr").value, format: $("vFormat").value });
+      await dispatch({ id: item.id, action: "valider", brand: $("vBrand").value, instructions: $("vInstr").value, pages: $("vPages").value, category: $("vCat").value.trim() || "auto" });
       setPending(item.id);
       { const g = goneMap(); delete g[item.id]; store.set("gone", JSON.stringify(g)); }
-      if (item.status !== "new") { item.status = "validated"; }
-      toast("✅ C'est parti ! Le carousel arrive dans 4 à 6 minutes (onglet « En cours »).", 4000);
-      render(); setTimeout(loadRuns, 4000);
+      toast("✨ C'est parti ! La nouvelle version arrive dans 4 à 6 minutes (onglet « En cours »).", 4000);
+      state.tab = "wip"; render(); setTimeout(loadRuns, 4000);
     } catch (e) { toast(e.message, 5000); }
   };
   dlg.showModal();
 }
+
+function openAdd() {
+  if (!cfg.token) { $("dlgSettings").showModal(); return; }
+  const brand = state.brand !== "all" ? state.brand : store.get("lastBrand", "investisseur");
+  $("aUrl").value = ""; $("aTopic").value = ""; $("aCat").value = "";
+  brandOptions($("aBrand"), brand);
+  pageOptions($("aPages"), store.get("lastPages", "auto"));
+  catOptions(brand);
+  $("dlgAdd").returnValue = "";
+  $("dlgAdd").showModal();
+}
+$("formAdd").addEventListener("submit", (e) => {
+  if (e.submitter?.value !== "ok" || $("aUrl").value.trim() || $("aTopic").value.trim()) return;
+  e.preventDefault(); toast("Donne le lien de l'actu ou décris le sujet"); $("aTopic").focus();
+});
+$("dlgAdd").onclose = async () => {
+  const url = $("aUrl").value.trim(), text = $("aTopic").value.trim();
+  if ($("dlgAdd").returnValue !== "ok" || (!url && !text)) return;
+  const brand = $("aBrand").value, pages = $("aPages").value, id = newId();
+  const inputs = { id, action: "valider", brand, pages, category: $("aCat").value.trim() || "auto", ...(url ? { url, instructions: text } : { topic: text }) };
+  try {
+    await dispatch(inputs);
+    store.set("lastPages", pages); store.set("lastBrand", brand);
+    const m = reqMap(); m[id] = { at: Date.now(), title: text || url, inputs }; saveReqs(m);
+    setPending(id);
+    state.items = withRequests(state.items);
+    state.tab = "wip"; render(); window.scrollTo(0, 0);
+    toast("✨ C'est parti ! Le carousel arrive dans 4 à 6 minutes.", 4000);
+    setTimeout(loadRuns, 4000);
+  } catch (e) { toast(e.message, 5000); }
+};
 
 async function shareImages(item) {
   const pngs = item.carousel.files.filter((f) => /\.(png|jpe?g)$/.test(f));
@@ -687,9 +750,21 @@ document.addEventListener("click", async (ev) => {
   if (t.dataset.act && t.dataset.act.startsWith("li-")) return liAction(t);
   if (t.dataset.tab) { state.tab = t.dataset.tab; state.focus = null; render(); window.scrollTo(0, 0); return; }
   if (t.dataset.brand) { state.brand = t.dataset.brand; store.set("brandFilter", state.brand); render(); return; }
-  const item = state.items.find((i) => i.id === t.closest("[data-id]").dataset.id);
+  if (t.dataset.act === "new") return openAdd();
+  const item = state.items.find((i) => i.id === t.closest("[data-id]")?.dataset.id);
   if (!item) return;
   const act = t.dataset.act;
+  if (act === "resend") {
+    const r = reqMap()[item.id];
+    if (!r) return;
+    try { await dispatch(r.inputs); r.at = Date.now(); saveReqs({ ...reqMap(), [item.id]: r }); setPending(item.id); render(); toast("↻ Relancé : 4 à 6 minutes"); setTimeout(loadRuns, 4000); }
+    catch (e) { toast(e.message, 5000); }
+    return;
+  }
+  if (act === "forget") {
+    const m = reqMap(); delete m[item.id]; saveReqs(m);
+    state.items = state.items.filter((i) => i !== item); render(); return;
+  }
   if (act === "validate") openValidate(item);
   if (act === "rehook") openValidate(item, `Utilise exactement cette accroche pour la couverture : ${item.carousel.hooks[Number(t.dataset.hook)]}`);
   if (act === "share") shareImages(item);
@@ -707,12 +782,8 @@ document.addEventListener("click", async (ev) => {
   }
   if (act === "zoom") openLightbox(item, Number(t.dataset.n));
   if (act === "delete") {
-    if (!confirm("Supprimer ce carousel ? L'actu sera écartée et ne reviendra pas.")) return;
+    if (!confirm("Supprimer ce carousel ?")) return;
     try { await dispatch({ id: item.id, action: "supprimer" }); markGone(item.id); Object.assign(item, { status: "rejected", carousel: null, generatedAt: null, schedules: [], scheduled: null }); render(); toast("Carousel supprimé"); }
-    catch (e) { toast(e.message, 5000); }
-  }
-  if (act === "reject") {
-    try { await dispatch({ id: item.id, action: "rejeter" }); markGone(item.id); item.status = "rejected"; render(); toast("Actu rejetée"); }
     catch (e) { toast(e.message, 5000); }
   }
 });
@@ -726,22 +797,7 @@ $("dlgSettings").onclose = () => {
   store.set("token", $("sToken").value.trim());
   toast("Réglages enregistrés"); load();
 };
-$("findData").onclick = async () => {
-  if (!cfg.token) { $("dlgSettings").showModal(); return; }
-  try {
-    await gh(`/repos/${cfg.repo}/actions/workflows/collect.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: cfg.branch, inputs: { only: "data" } }) });
-    toast("📊 Recherche d'études lancée : les meilleurs sujets arrivent dans « À valider » d'ici 2 à 3 minutes", 5000);
-    setTimeout(loadRuns, 4000);
-  } catch (e) { toast(e.message, 5000); }
-};
-$("openAdd").onclick = () => { if (state.project === "linkedin") return openIdea(); $("aUrl").value = ""; $("aInstr").value = ""; $("aFormat").value = ""; brandOptions($("aBrand"), "investisseur"); $("dlgAdd").showModal(); };
-$("dlgAdd").onclose = async () => {
-  if ($("dlgAdd").returnValue !== "ok" || !$("aUrl").value) return;
-  try {
-    await dispatch({ url: $("aUrl").value.trim(), brand: $("aBrand").value, instructions: $("aInstr").value, format: $("aFormat").value, action: "valider" });
-    state.tab = "wip"; toast("✅ Génération lancée (~2 min)"); setTimeout(load, 5000);
-  } catch (e) { toast(e.message, 5000); }
-};
+$("openAdd").onclick = () => (state.project === "linkedin" ? openIdea() : openAdd());
 
 // ===========================================================================
 // Projet LinkedIn : memes pour le profil personnel
@@ -1107,19 +1163,14 @@ async function liAction(t) {
   } catch (e) { toast(e.message, 5000); }
 }
 
-// Ouverture depuis une notification : ?validate=<id> ouvre directement la validation.
+// Ouverture depuis une notification « Carousel prêt » : ?item=<id> affiche ce carousel.
 (async () => {
   await load();
-  const vid = params.get("validate");
   if (params.get("projet")) { store.set("project", state.project); history.replaceState(null, "", location.pathname); }
-  if (vid) {
-    const item = state.items.find((i) => i.id === vid);
-    if (item) { state.tab = TABS.find((t) => t.match(item))?.key || "new"; render(); if (item.status === "new" && !inProgress(item)) openValidate(item); }
-    history.replaceState(null, "", location.pathname);
-  } else if (params.get("item")) {
+  if (params.get("item")) {
     const item = state.items.find((i) => i.id === params.get("item"));
-    if (item) { state.tab = TABS.find((t) => t.match(item))?.key || "new"; render(); }
-  }
+    if (item) { state.tab = TABS.find((t) => t.match(item))?.key || "done"; render(); }
+  } else if (state.items.some(TABS[0].match) && !state.items.some(TABS[1].match)) { state.tab = "wip"; render(); }
   setInterval(load, 120000);
 })();
 </script>

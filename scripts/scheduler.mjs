@@ -2,7 +2,6 @@
 // (sur un dépôt peu actif, « toutes les 2 heures » peut devenir une fois par nuit).
 // Ce script tourne dans un job qui reste éveillé en permanence (il se relance lui-même avant la limite de 6 h)
 // et lance au bon moment :
-//   - la collecte des actus : toutes les 2 heures de 6 h à 22 h (heure de Paris) ;
 //   - les propositions LinkedIn du matin : 7 h 13 ;
 //   - les publications programmées (carousels et LinkedIn), à 1 minute près.
 // Il ne garde aucun état : il regarde l'historique Git pour savoir ce qui a déjà été fait, donc un redémarrage
@@ -10,8 +9,7 @@
 import { execSync } from "node:child_process";
 import { ROOT } from "./lib/store.mjs";
 
-const COLLECT_HOURS = [6, 8, 10, 12, 14, 16, 18, 20, 22]; // heure de Paris, à h07
-const COLLECT_MINUTE = 7;
+// (La collecte automatique des actus a été retirée : l'éditeur donne lui-même ses sujets depuis le dashboard.)
 const LINKEDIN_AT = [7, 13]; // propositions LinkedIn du matin
 const MAX_RUN_MS = 5.5 * 3600e3; // un job GitHub est limité à 6 h
 const POLL_MS = 60e3;
@@ -75,7 +73,6 @@ function dispatch(workflow, fields = "") {
 // --- Tâches à heure fixe ---------------------------------------------------------
 const TASKS = [
   // catchUp : une tâche manquée (horloge arrêtée) est rattrapée si son créneau date de moins que ce délai.
-  { name: "collecte des actus", slots: COLLECT_HOURS.map((h) => [h, COLLECT_MINUTE]), catchUp: 115 * 60e3, commit: "actus: collecte", run: () => dispatch("collect.yml") },
   { name: "propositions LinkedIn", slots: [LINKEDIN_AT], catchUp: 3 * 3600e3, commit: "linkedin: proposer", run: () => dispatch("linkedin.yml", "-f mode=proposer") },
 ];
 

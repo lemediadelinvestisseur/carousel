@@ -1,53 +1,43 @@
-# 🎠 Carousels automatiques — Le média de l'investisseur & 21m2
+# 🎠 Carousels — Le média de l'investisseur (LMI) & 21m2
 
-Chaîne complète pour publier des carousels d'actualité chaque jour :
+Tu donnes l'actu (un lien) ou le sujet, Claude fait le reste :
 
 ```
- Sites d'actu (RSS)  ──►  Collecte auto (toutes les 2 h)  ──►  📱 Notification sur le téléphone
-                                                                     │  « ✅ Valider »
-                                                                     ▼
- Images PNG + PDF + légende  ◄──  Rendu (template)  ◄──  Rédaction par Claude
-          │
-          └──►  Dashboard : « Enregistrer les images » → publication sur Instagram / LinkedIn
+ Dashboard : « + Nouveau carousel »  ──►  Recherche + rédaction par Claude  ──►  Rendu (template)
+   lien de l'actu ou sujet,                                                          │
+   nombre de pages, compte, type                                                     ▼
+                                       📱 Notification « Carousel prêt »  ◄──  Images JPG + PDF + légende
+                                                     │
+                                                     └──►  Dashboard « Prêts » : publier sur Instagram / Facebook
 ```
 
-| Exemple — Le média de l'investisseur | Exemple — 21m2 |
+Il n'y a plus de collecte automatique d'actus : rien n'est proposé, c'est toi qui choisis les sujets.
+
+| Exemple — LMI | Exemple — 21m2 |
 |---|---|
-| <img src="docs/exemples/investisseur/image-unique.jpg" width="200"> <img src="docs/exemples/investisseur/page-chiffre.jpg" width="200"> <img src="docs/exemples/investisseur/page-barres.jpg" width="200"> | <img src="docs/exemples/21m2/couverture.jpg" width="200"> <img src="docs/exemples/21m2/page-classement.jpg" width="200"> <img src="docs/exemples/21m2/page-barres.jpg" width="200"> |
+| <img src="docs/exemples/investisseur/image-unique.jpg" width="200"> <img src="docs/exemples/investisseur/page-chiffre.jpg" width="200"> <img src="docs/exemples/investisseur/page-barres.jpg" width="200"> | <img src="docs/exemples/21m2/couverture.jpg" width="200"> <img src="docs/exemples/21m2/page-barres.jpg" width="200"> <img src="docs/exemples/21m2/page-chiffre.jpg" width="200"> |
 
-### Formats et mise en page (template `templates/story.mjs`)
-- **Image unique** : une seule image, photo plein cadre + étiquette (« À L'INSTANT », « LE SAVIEZ-VOUS »…) + accroche informative avec les mots-clés en gras. Pour un fait fort qui se comprend en une phrase ; les détails vont dans la légende.
-- **Carousel** : couverture + 3 à 10 pages + page d'abonnement. **Aucune page de texte seul** : chaque page a une photo ou un graphique.
-  - *photo* : photo en haut, étiquette, titre souligné, texte court ;
+### Mise en page (template `templates/story.mjs`)
+- **Toutes les photos remplissent la page entière** (recadrées sur le sujet), avec un dégradé sombre en bas pour poser le texte.
+- **Couverture** : **type du carousel en haut à gauche** (petite étiquette : BOURSE, CRYPTO, IMMOBILIER…), **accroche centrée** en bas en grandes lettres à empattements (police Noto Serif Display, style magazine, sans gras), et le sigle **LMI** (ou le logo 21m2) en bas au centre. Plus de flèche.
+- **Pages intérieures** : **aucune page de texte seul**, chaque page a une photo ou un graphique.
+  - *photo* : photo plein cadre, avec l'étiquette, le titre et un texte court en bas ;
   - *chiffre* : un gros chiffre, en jauge si c'est un pourcentage (avec un repère de comparaison) ;
   - *barres* : comparaison de 2 à 6 éléments ;
   - *classement* : **une page par élément** (ville, pays, entreprise) avec sa photo plein cadre, son rang et ses chiffres clés.
-- Le format est choisi par Claude, ou imposé dans le dashboard (menu **Format** au moment de valider).
-- **Plus de version « dégradée »** : si Claude est indisponible (crédit épuisé, clé invalide), rien n'est généré et une notification ⚠️ explique pourquoi.
+- **Dernière page** : une question pour les commentaires + bouton d'abonnement.
+- Si Claude est indisponible (crédit épuisé, clé invalide), rien n'est généré et une notification ⚠️ explique pourquoi.
 
 ## Comment ça marche au quotidien
 
-1. **Toutes les 2 heures (6h–22h)**, l'horloge (workflow « Horloge ») lance la collecte qui lit les sites listés dans `config/sources.json`.
-2. **Claude trie les actus** : note de 0 à 10 sur « est-ce que ça va faire réagir un public français ? », choix du compte, explication en une phrase et proposition d'accroche. Les actus internationales (TradingView, Zonebourse) sont filtrées sévèrement : on ne garde que ce qui parle aux Français (CAC 40, grandes marques, Bitcoin, BCE/Fed, épargne…).
-3. Les actus notées **7/10 ou plus** déclenchent une **notification push** sur votre téléphone (appli gratuite **ntfy**) avec un bouton **✅ Valider**, dans la limite de 3 par collecte et 10 par jour pour chaque compte.
-4. Le bouton ouvre le **dashboard** : vous choisissez le compte, ajoutez une consigne si besoin (« insister sur… »), et validez.
-5. Environ 2 minutes plus tard, le carousel est prêt (nouvelle notification) : **6 à 8 slides PNG (1080×1350)**, un **PDF** (pour LinkedIn) et une **légende avec hashtags**.
-6. Dans le dashboard, onglet **Prêts** : « 📲 Enregistrer les images » les envoie dans la pellicule, « 📋 Légende » copie le texte. Il ne reste qu'à publier.
-
-Vous pouvez aussi transformer **n'importe quel article** en carousel avec le bouton **+ Article** du dashboard.
-
-**Objectif : 2 à 5 carousels par jour et par compte.** Le dashboard affiche le compteur du jour. Une fois 5 carousels faits pour un compte, il ne reçoit plus de notifications ce jour-là. S'il en manque encore à 17h, vous recevez un rappel.
-
-## Sources suivies
-
-| Compte | Site | Thème |
-|---|---|---|
-| Le média de l'investisseur | Maddyness | French Tech, startups, levées de fonds |
-| Le média de l'investisseur | TradingView News | marchés mondiaux, filtrés pour un public français |
-| Le média de l'investisseur | Zonebourse | Bourse, filtrée pour un public français |
-| 21m2 (+ LMI pour Moneyvox, qui couvre tout le site) | Moneyvox, Le Figaro Immobilier, Les Echos Patrimoine, Boursorama, Capital, Le Revenu | immobilier |
-
-Pour chaque site, la collecte essaie les flux RSS connus, puis cherche le flux dans la page elle-même. En dernier recours, elle passe par Google News limité à ce site. La rubrique **État des sources** du dashboard montre quel site fonctionne et par quel moyen.
+1. Dans le dashboard, touche **+ Nouveau carousel** et remplis :
+   - **Lien de l'actu** (facultatif) ;
+   - **Sujet / consignes** : sans lien, décris le sujet (« la fortune de Bernard Arnault en 2026 ») ; avec un lien, l'angle à prendre (facultatif) ;
+   - **Nombre de pages** : le nombre d'images du carousel, couverture et dernière page comprises (1 = une seule image, Auto = Claude choisit) ;
+   - **Compte** (LMI ou 21m2) et **Type** affiché en haut à gauche (facultatif : sinon Claude le choisit).
+2. Claude cherche les infos sur le web (l'article donné, puis d'autres sources), rédige le carousel et choisit les photos. La carte est dans l'onglet **En cours**.
+3. 4 à 6 minutes plus tard, le carousel est dans **Prêts** (et une notification arrive) : les **images JPG (1080×1350)**, un **PDF** (pour LinkedIn) et la **description du post**.
+4. Dans **Prêts** : « 🚀 Publier » (Instagram / Facebook, tout de suite ou programmé), « 📲 Enregistrer les images », « 📋 Copier » la description, ou « ↻ Refaire » (autre nombre de pages, autre type, consignes).
 
 ## Mise en route (≈ 10 minutes, une seule fois)
 
@@ -65,13 +55,13 @@ Sur iPhone : ouvrez-le dans Safari → Partager → **Sur l'écran d'accueil** p
 2. Choisissez un nom de sujet **long et impossible à deviner** (ex. `carousel-lmi-7f3k9q2x`) — n'importe qui connaissant ce nom pourrait lire les notifications — puis abonnez-vous à ce sujet dans l'appli.
 3. Dans GitHub : *Settings → Secrets and variables → Actions → New repository secret* : `NTFY_TOPIC` = votre nom de sujet.
 
-### 4. Clé Claude (tri des actus + rédaction des carousels)
+### 4. Clé Claude (recherche + rédaction des carousels)
 Créez une clé sur [console.anthropic.com](https://console.anthropic.com) puis ajoutez le secret `ANTHROPIC_API_KEY`.
-Sans clé (ou sans crédit), rien n'est proposé ni généré : une notification ⚠️ prévient tout de suite. Pense à surveiller ton crédit sur console.anthropic.com.
+Sans clé (ou sans crédit), rien n'est généré : une notification ⚠️ prévient tout de suite. Pense à surveiller ton crédit sur console.anthropic.com.
 
 Modèle utilisé par défaut : `claude-opus-5-5` (modifiable via la variable `CLAUDE_MODEL`). Les éventuels refus du modèle sont automatiquement redirigés vers un modèle de secours (`fallbacks: "default"`), puis, en dernier recours, vers la version simplifiée.
 
-### 5. Jeton GitHub pour valider depuis le téléphone
+### 5. Jeton GitHub pour créer des carousels depuis le téléphone
 Le dashboard a besoin d'un jeton pour lancer la génération :
 *github.com → Settings (de votre compte) → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token*
 - *Repository access* : **Only select repositories → carousel**
@@ -80,7 +70,9 @@ Le dashboard a besoin d'un jeton pour lancer la génération :
 Collez-le dans le dashboard (⚙︎ Réglages). Il est stocké uniquement dans le navigateur de votre téléphone.
 
 ### 6. Premier test
-*Actions → Collecte des actus → Run workflow*. Après ~1 minute, les actus apparaissent dans le dashboard et les notifications arrivent.
+Dashboard → **+ Nouveau carousel** → colle le lien d'une actu, choisis le nombre de pages → **✨ Générer**. Le carousel arrive dans « Prêts » en 4 à 6 minutes.
+
+Sans le dashboard : *Actions → Génération de carousel → Run workflow* (champs `url` ou `topic`, `pages`, `category`, `brand`).
 
 ## Publication automatique sur Instagram et Facebook
 
@@ -136,17 +128,15 @@ Le workflow **LinkedIn (statistiques)** lit le fichier (posts, impressions, enga
 
 | Quoi | Où |
 |---|---|
-| Sites d'actualité suivis | `config/sources.json` (flux RSS ; `brand` = `investisseur`, `21m2` ou `auto`) |
-| Objectif quotidien, seuil et nombre de notifications | `config/sources.json` (`carouselsPerDay`, `notify`) |
-| Critères de tri « ce qui fait réagir en France » | `scripts/lib/curate.mjs` |
-| Couleurs, polices, ton éditorial, mots-clés, phrase d'appel à l'action | `config/brands.json` |
-| Mise en page des slides | `templates/story.mjs` (couleurs par compte : `theme.pop`, `theme.tag`, `theme.storyBg` dans `config/brands.json`) |
+| Couleurs, polices, ton éditorial, phrase d'appel à l'action | `config/brands.json` |
+| Sigle en bas des images (« LMI ») | `config/brands.json` → `wordmark` (21m2 : son logo, `logo`) |
+| Types proposés en haut à gauche (Bourse, Crypto…) | `config/brands.json` → `categories` (et la liste `CATS` de `dashboard/index.html`) |
+| Mise en page des slides | `templates/story.mjs` (couleurs par compte : `theme.tag` pour l'étiquette, `theme.pop`, `theme.storyBg` ; police des titres : `theme.serifFont` et `theme.serifStretch`, Noto Serif Display à 87,5 % par défaut) |
 | Consignes de rédaction données à Claude | `scripts/lib/writer.mjs` |
 | Memes LinkedIn : profil, sujets, style | `config/linkedin.json` (consignes détaillées : `scripts/lib/memes.mjs`) |
 | Lecture de l'export LinkedIn, consignes d'analyse | `scripts/lib/linkedin-stats.mjs` |
-| Fréquence de collecte | `.github/workflows/collect.yml` (`cron`) |
 
-Dans les textes, `**mot**` met le mot en couleur d'accent.
+Dans les textes des pages intérieures, `**mot**` met le mot en gras (jamais sur la couverture).
 
 ## En local
 
@@ -154,20 +144,20 @@ Dans les textes, `**mot**` met le mot en couleur d'accent.
 npm install
 npx playwright install chromium
 npm run demo                 # génère un carousel d'exemple dans carousels/
-npm run collect              # collecte les actus
-node scripts/generate.mjs --id <id>            # génère le carousel d'une actu
-node scripts/generate.mjs --url https://...    # à partir d'un article
+node scripts/generate.mjs --url https://... --pages 7               # à partir d'un article, 7 images
+node scripts/generate.mjs --topic "Le sujet" --pages 1 --category Bourse   # à partir d'un sujet, image unique
+node scripts/generate.mjs --id <id> --pages 5                       # refaire un carousel existant
 ```
 
 ## Organisation du dépôt
 
 ```
-config/          sources.json (sites), brands.json (identité des 2 comptes)
-scripts/         collect.mjs, generate.mjs, publish.sh + lib/ (rss, rédaction, rendu, notifications)
-templates/       carousel.mjs (template HTML des slides), demo.json
+config/          brands.json (identité des 2 comptes)
+scripts/         generate.mjs, publish-social.mjs, scheduler.mjs, publish.sh + lib/ (lecture d'articles, rédaction, rendu, notifications)
+templates/       story.mjs (template HTML des slides), demo.json
 dashboard/       index.html (dashboard mobile, publié sur GitHub Pages)
-data/news.json   la base des actus et de leur statut (mise à jour par les workflows)
+data/news.json   les carousels demandés et leur statut (mis à jour par les workflows)
 carousels/       les carousels générés : AAAA-MM-JJ/<compte>-<titre>-<id>/
 ```
 
-> ⚠️ Le dépôt est **public** : la liste des actus et les carousels générés sont visibles par tous. Les clés (Claude, ntfy, jeton GitHub) restent privées.
+> ⚠️ Le dépôt est **public** : les sujets demandés et les carousels générés sont visibles par tous. Les clés (Claude, ntfy, jeton GitHub) restent privées.

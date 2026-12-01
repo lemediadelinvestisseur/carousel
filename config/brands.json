@@ -1,6 +1,7 @@
 {
   "investisseur": {
     "name": "Le média de l'investisseur",
+    "short": "LMI",
     "handle": "@lemediadelinvestisseur",
     "description": "Bourse, marchés, économie, épargne et écosystème French Tech (startups, levées de fonds), expliqués simplement aux investisseurs particuliers français.",
     "tone": "Direct, vivant et pédagogique, en TUTOIEMENT (« ton PEA », « tu peux »). Comme un ami calé en finance qui explique l'actu sans jargon. Factuel, jamais sensationnaliste. Phrases courtes.",
@@ -22,7 +23,9 @@
       "popText": "#061233",
       "tag": "#E8323C",
       "underline": "#2E6BF0",
-      "glow": "rgba(46,107,240,.42)"
+      "glow": "rgba(46,107,240,.42)",
+      "serifFont": "Noto Serif Display",
+      "serifStretch": "87.5%"
     },
     "keywords": [
       "bourse",
@@ -86,19 +89,25 @@
       "website": ""
     },
     "wordmark": [
-      "Le média de",
-      "l'investisseur"
+      "LMI"
     ],
     "categories": [
-      "À l'instant",
-      "Le saviez-vous",
-      "Classement",
-      "Résultats",
-      "Ce qui change"
+      "Bourse",
+      "Crypto",
+      "Épargne",
+      "Économie",
+      "Entreprises",
+      "French Tech",
+      "Tech",
+      "Fiscalité",
+      "Immobilier",
+      "Retraite",
+      "Classement"
     ]
   },
   "21m2": {
     "name": "21m2",
+    "short": "21m2",
     "handle": "@immo.21m2",
     "description": "Immobilier : investissement locatif, prix au m², crédit immobilier, réglementation, marché du logement en France.",
     "tone": "Direct, concret et chiffré, en TUTOIEMENT (« ton loyer », « tu peux »). Comme un ami qui s'y connaît en immobilier et explique l'actu sans jargon. Factuel, jamais sensationnaliste. Phrases courtes.",
@@ -120,7 +129,9 @@
       "popText": "#0E1650",
       "tag": "#2F5CFF",
       "underline": "#2F5CFF",
-      "glow": "rgba(47,92,255,.5)"
+      "glow": "rgba(47,92,255,.5)",
+      "serifFont": "Noto Serif Display",
+      "serifStretch": "87.5%"
     },
     "keywords": [
       "immobilier",
@@ -161,11 +172,15 @@
     },
     "logo": "assets/21m2/logo.png",
     "categories": [
-      "À l'instant",
-      "Le saviez-vous",
-      "Classement",
-      "Ce qui change",
-      "Fiscalité"
+      "Immobilier",
+      "Crédit",
+      "Locatif",
+      "Prix",
+      "Fiscalité",
+      "Réglementation",
+      "Copropriété",
+      "SCPI",
+      "Classement"
     ],
     "writerNotes": "21m2 parle d'IMMOBILIER. PHOTOS : villes et lieux en photo de carte postale (« <ville> panorama golden hour », « <ville> <monument emblématique> sunset ») ; pour un sujet national, de belles photos immobilières concrètes (façades haussmanniennes, toits de Paris, immeuble neuf, maison, chantier, clés, signature chez le notaire) ; la personnalité politique si une mesure est portée par quelqu'un. CLASSEMENTS DE VILLES : une page kind=rank PAR VILLE, avec sa photo, son rang et 2 ou 3 chiffres clés (prix au m², rendement, évolution des loyers) ; puis une page bars qui compare toutes les villes (et Paris ou la moyenne nationale en repère), puis une page photo « LE PIÈGE » ou « À VÉRIFIER » si c'est utile (rendement brut ≠ net, DPE, vacance locative). CHIFFRES : taux de crédit, prix, loyers, rendements → pages stat (jauge si pourcentage) ou bars, jamais noyés dans un paragraphe."
   }

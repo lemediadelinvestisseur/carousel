@@ -201,7 +201,9 @@ const Choice = z.object({
 const hasKey = () => !!(process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_AUTH_TOKEN);
 
 /** Claude regarde les candidates et choisit la meilleure illustration (ou aucune). */
-export async function chooseWithClaude(images, { subject, isCover }) {
+// strict : la photo doit montrer exactement le sujet (couverture, élément d'un classement).
+// Toutes les photos sont affichées en plein cadre vertical (4:5), texte posé sur le bas de l'image.
+export async function chooseWithClaude(images, { subject, isCover, strict = isCover }) {
   const usable = images.filter((im) => im.buf.length < 4_500_000 && ["image/jpeg", "image/png", "image/webp"].includes(im.type));
   if (!usable.length) return null;
   if (!hasKey()) return null;
@@ -212,11 +214,11 @@ export async function chooseWithClaude(images, { subject, isCover }) {
   });
   content.push({
     type: "text",
-    text: `${isCover ? "Photo de COUVERTURE plein écran" : "Illustration d'une slide"} d'un carousel Instagram de média financier.
+    text: `${isCover ? "Photo de COUVERTURE plein écran" : "Photo plein écran d'une page"} d'un carousel Instagram de média financier.
 Ce que la slide doit montrer : ${subject}
 Choisis la meilleure image. Critères ÉLIMINATOIRES : image générée par IA ou illustration (rendu lisse, détails incohérents, texte déformé), infographie, carte, graphique, tableau, visuel avec du texte ou des titres incrustés (bannière d'article, miniature YouTube), filigrane (Adobe Stock, Shutterstock…), publicité ou visuel marketing, logo ou nom d'un autre média incrusté, montage ou collage, capture d'écran, image floue. On veut une VRAIE photo, de presse ou de magazine.
-Critères de qualité : représente clairement le sujet (la personne, l'entreprise, l'objet, la ville), photo réelle nette et esthétique${isCover ? ", personne ou entreprise du sujet clairement reconnaissable, cadrage compatible avec un format vertical 4:5" : ""}.
-${isCover ? "La photo doit illustrer DIRECTEMENT le sujet de l'accroche : si elle parle d'une personne, c'est cette personne qu'on doit voir (portrait, conférence, interview). Sont ÉLIMINATOIRES : produits dérivés et goodies (t-shirt, sac, mug, casquette), photos de stand ou de salon, objets sans rapport direct, personnes qui ne sont pas le sujet. Mieux vaut répondre 0 qu'une photo hors sujet.\n" : ""}
+Critères de qualité : représente clairement le sujet (la personne, l'entreprise, l'objet, la ville), photo réelle nette et esthétique, cadrage compatible avec un format vertical 4:5 (le bas de l'image sera assombri pour y poser le texte)${strict ? ", personne ou entreprise du sujet clairement reconnaissable" : ""}.
+${strict ? "La photo doit illustrer DIRECTEMENT le sujet de l'accroche : si elle parle d'une personne, c'est cette personne qu'on doit voir (portrait, conférence, interview). Sont ÉLIMINATOIRES : produits dérivés et goodies (t-shirt, sac, mug, casquette), photos de stand ou de salon, objets sans rapport direct, personnes qui ne sont pas le sujet. Mieux vaut répondre 0 qu'une photo hors sujet.\n" : ""}
 BEAUTÉ AVANT TOUT : choisis la photo la plus belle, digne d'une carte postale ou d'un magazine : lumière dorée ou coucher de soleil, ciel coloré, couleurs vives, composition soignée, vue dégagée ou panorama pour une ville ou un monument. Pour une ville, préfère une VUE D'ENSEMBLE (skyline, panorama, vue aérienne, quais, toits) à un gros plan sur un bâtiment.
 Écarte les photos ternes (ciel gris ou blanc, lumière plate), les photos d'amateur prises au téléphone (premier plan encombré par des branches ou des feuilles, image floue ou de travers, éclairage de nuit sale), les cadrages serrés sans contexte, même si elles montrent le bon sujet. Mieux vaut répondre 0 qu'accepter une photo moyenne.
 Réponds 0 si aucune image n'est acceptable. Donne aussi le cadre (focus) du sujet principal dans l'image choisie : il servira à cadrer la photo.`,
@@ -271,18 +273,17 @@ export async function illustrate({ slides, item }) {
     const s = slides[i];
     if (!NEEDS_PHOTO.has(s.kind)) continue;
     const isCover = s.kind === "cover";
-    const fullBleed = isCover || s.kind === "rank";
     const name = s.kind === "rank" ? s.rank?.name : "";
     let query = s.image_query?.trim() || (name ? `${name} panorama` : "");
     let entity = s.image_entity?.trim() || name || "";
     const what = String(s.kind === "rank" ? name : s.title || item.title).replace(/\*\*/g, "");
     for (let attempt = 0; attempt < 2 && !result[i] && (query || entity); attempt++) {
       try {
-        const cands = await gather({ query, entity, articleUrl: item.link, includeArticle: isCover && attempt === 0 });
-        // Plein cadre (couverture, classement) : ≥ 1000x700 ; photo du haut d'une page : paysage ≥ 1080x560.
-        const imgs = await downloadSome(cands, fullBleed ? 8 : 6, used, 540, fullBleed ? { width: 1000, height: 700 } : { width: 1080, height: 560, landscape: 1.3 });
-        const subject = `${what} (sujet à montrer : ${entity || query})${fullBleed ? " — photo affichée en plein cadre vertical" : ""}`;
-        const pick = await chooseWithClaude(imgs, { subject, isCover: fullBleed });
+        const cands = await gather({ query, entity, articleUrl: item.link, includeArticle: isCover && attempt === 0 && !!item.link });
+        // Plein cadre vertical (1080x1350) : assez haute pour ne pas être trop agrandie (≥ 1000x800).
+        const imgs = await downloadSome(cands, 8, used, 540, { width: 1000, height: 800 });
+        const subject = `${what} (sujet à montrer : ${entity || query}) — photo affichée en plein cadre vertical`;
+        const pick = await chooseWithClaude(imgs, { subject, isCover, strict: isCover || s.kind === "rank" });
         if (pick) {
           used.add(pick.url);
           result[i] = { src: pick.dataUri, width: pick.width, height: pick.height, focus: pick.focus || null };

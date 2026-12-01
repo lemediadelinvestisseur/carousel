@@ -1,43 +1,51 @@
 name: Génération de carousel
 
-run-name: "${{ inputs.action }} ${{ inputs.id }}${{ inputs.url }}"
+run-name: "${{ inputs.action }} ${{ inputs.id || inputs.url || inputs.topic }}"
 
 on:
   workflow_dispatch:
     inputs:
-      id:
-        description: "Identifiant(s) de l'actu (séparés par des virgules)"
+      url:
+        description: "Lien de l'actu à transformer en carousel"
         required: false
         default: ""
-      action:
-        description: "valider, rejeter, ou supprimer (efface le carousel et écarte l'actu)"
+      topic:
+        description: "Ou : le sujet du carousel (sans lien)"
         required: false
-        default: "valider"
-        type: choice
-        options: [valider, rejeter, supprimer]
+        default: ""
+      pages:
+        description: "Nombre de pages (images), couverture et dernière page comprises : 1 = image unique, auto ou vide = Claude choisit"
+        required: false
+        default: ""
+      category:
+        description: "Étiquette en haut à gauche de la couverture (ex : Bourse), auto ou vide = Claude choisit"
+        required: false
+        default: ""
       brand:
-        description: "Forcer la marque (investisseur ou 21m2)"
+        description: "Compte : investisseur ou 21m2 (vide = investisseur)"
         required: false
         default: ""
       instructions:
         description: "Consignes pour la rédaction (angle, ton, chiffres à mettre en avant...)"
         required: false
         default: ""
-      url:
-        description: "Ou : URL d'un article à transformer en carousel"
+      id:
+        description: "Identifiant du carousel (pour refaire ou supprimer un carousel existant)"
         required: false
         default: ""
-      format:
-        description: "Format : vide = Claude choisit, single = une seule image, carousel = plusieurs pages"
+      action:
+        description: "valider (générer) ou supprimer (efface le carousel)"
         required: false
-        default: ""
+        default: "valider"
+        type: choice
+        options: [valider, supprimer]
 
 permissions:
   contents: write
 
 # Une seule génération à la fois par carousel : une nouvelle demande remplace celle en cours.
 concurrency:
-  group: generate-${{ inputs.id || inputs.url }}
+  group: generate-${{ inputs.id || inputs.url || inputs.topic }}
   cancel-in-progress: true
 
 jobs:
@@ -62,7 +70,9 @@ jobs:
           INPUT_BRAND: ${{ inputs.brand }}
           INPUT_INSTRUCTIONS: ${{ inputs.instructions }}
           INPUT_URL: ${{ inputs.url }}
-          INPUT_FORMAT: ${{ inputs.format }}
+          INPUT_TOPIC: ${{ inputs.topic }}
+          INPUT_PAGES: ${{ inputs.pages }}
+          INPUT_CATEGORY: ${{ inputs.category }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
@@ -73,7 +83,7 @@ jobs:
       - name: Publication
         if: always()
         run: |
-          ./scripts/publish.sh "carousel: $INPUT_ACTION $INPUT_ID$INPUT_URL"
+          ./scripts/publish.sh "carousel: $INPUT_ACTION ${INPUT_ID:-$INPUT_URL}"
         env:
           INPUT_ID: ${{ inputs.id }}
           INPUT_ACTION: ${{ inputs.action }}

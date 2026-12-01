@@ -1,17 +1,19 @@
-// Génère les carousels des actus validées.
+// Génère les carousels demandés par l'éditeur (il donne le lien de l'actu ou le sujet).
 // Usage :
-//   node scripts/generate.mjs --id <id>[,<id>...] [--brand 21m2] [--instructions "angle..."]
-//   node scripts/generate.mjs --id <id> --format single|carousel   (image unique ou carousel ; défaut : Claude choisit)
-//   node scripts/generate.mjs --id <id> --action rejeter|supprimer
-//   node scripts/generate.mjs --url https://... [--brand investisseur]   (actu ajoutée à la main)
+//   node scripts/generate.mjs --url https://... [--instructions "angle..."] [--pages 7] [--brand investisseur]
+//   node scripts/generate.mjs --topic "Le sujet du carousel" [--pages 5] [--category Bourse]
+//   node scripts/generate.mjs --id <id>[,<id>...] [--pages 7] [--instructions "..."]   (« Refaire » un carousel existant)
+//   node scripts/generate.mjs --id <id> --action supprimer
 //   node scripts/generate.mjs --demo                                      (exemple hors-ligne)
-//   node scripts/generate.mjs                                             (toutes les actus au statut "validated")
+// --pages : nombre total d'images (couverture et dernière page comprises), 1 = image unique, « auto » = Claude choisit.
+// --category : étiquette en haut à gauche de la couverture, « auto » = Claude choisit.
+// --id avec --url ou --topic : identifiant choisi par le dashboard pour suivre la demande.
 import fs from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { loadNews, saveNews as saveDb, readJson, makeId, slugify, recordUpdates, ROOT } from "./lib/store.mjs";
 import { fetchArticleText, fetchText, stripHtml } from "./lib/rss.mjs";
-import { writeCarousel, ClaudeUnavailable } from "./lib/writer.mjs";
+import { writeCarousel, parsePages, ClaudeUnavailable } from "./lib/writer.mjs";
 import { renderCarousel } from "./lib/render.mjs";
 import { illustrate } from "./lib/images.mjs";
 import { notify, dashboardUrl } from "./lib/notify.mjs";
@@ -23,7 +25,9 @@ const { values: args } = parseArgs({
     brand: { type: "string", default: process.env.INPUT_BRAND || "" },
     instructions: { type: "string", default: process.env.INPUT_INSTRUCTIONS || "" },
     url: { type: "string", default: process.env.INPUT_URL || "" },
-    format: { type: "string", default: process.env.INPUT_FORMAT || "" }, // "", "single" ou "carousel"
+    topic: { type: "string", default: process.env.INPUT_TOPIC || "" },
+    pages: { type: "string", default: process.env.INPUT_PAGES || "" }, // nombre d'images, ou « auto »
+    category: { type: "string", default: process.env.INPUT_CATEGORY || "" }, // étiquette, ou « auto »
     demo: { type: "boolean", default: false },
   },
 });
@@ -50,6 +54,16 @@ if (args.demo) {
   process.exit(0);
 }
 
+/** Nouvelle demande de l'éditeur (lien ou sujet). Si le dashboard a fourni un identifiant déjà connu, on reprend la demande. */
+function newItem(id, fields) {
+  const existing = id && db.items.find((i) => i.id === id);
+  if (existing) return Object.assign(existing, { status: "validated", brand: args.brand || existing.brand });
+  const now = new Date().toISOString();
+  const item = { id, publishedAt: now, brand: args.brand || "investisseur", status: "validated", manual: true, ...fields };
+  db.items.push(item);
+  return item;
+}
+
 async function itemFromUrl(url) {
   let title = url;
   let summary = "";
@@ -60,23 +74,17 @@ async function itemFromUrl(url) {
   } catch (e) {
     console.warn(`Impossible de lire ${url}: ${e.message}`);
   }
-  const id = makeId(title + url);
-  const existing = db.items.find((i) => i.id === id);
-  if (existing) return Object.assign(existing, { status: "validated", brand: args.brand || existing.brand });
-  const item = {
-    id,
-    title, summary, link: url,
-    source: new URL(url).hostname.replace(/^www\./, ""),
-    publishedAt: new Date().toISOString(),
-    collectedAt: new Date().toISOString(),
-    brand: args.brand || "investisseur",
-    score: 99,
-    status: "validated",
-    manual: true,
+  let source = "";
+  try { source = new URL(url).hostname.replace(/^www\./, ""); } catch {}
+  return newItem(args.id.trim() || makeId(title + url), {
+    title, summary, link: url, source,
     ...(/visualcapitalist\.com|voronoiapp\.com/i.test(url) ? { kind: "data" } : {}),
-  };
-  db.items.push(item);
-  return item;
+  });
+}
+
+function itemFromTopic(topic) {
+  const t = topic.trim().replace(/\s+/g, " ");
+  return newItem(args.id.trim() || makeId(t + Date.now()), { title: t.length > 140 ? t.slice(0, 137) + "…" : t, topic: topic.trim(), summary: "", link: "", source: "Sujet libre" });
 }
 
 /** Couvertures des derniers carousels de la marque (publiés d'abord), pour le profil affiché sur la dernière page. */
@@ -101,12 +109,14 @@ async function processItem(item, { save = true, demo = false } = {}) {
   touched.add(item.id);
   if (save) saveNews(db);
 
-  console.log(`→ ${brand.name} : ${item.title}`);
+  console.log(`→ ${brand.name} : ${item.title}${item.pages ? ` (${item.pages} page${item.pages > 1 ? "s" : ""})` : ""}`);
   const hasKey = process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_AUTH_TOKEN;
-  const articleText = demo || item.link.includes("news.google.com") ? "" : await fetchArticleText(item.link);
+  const articleText = demo || !item.link || item.link.includes("news.google.com") ? "" : await fetchArticleText(item.link);
   const carousel = demo && !hasKey
     ? { ...readJson("templates/demo.json"), slides: readJson("templates/demo.json").slides.map((s) => (s.kind === "cta" ? { ...s, title: brand.cta, body: brand.handle } : s)) }
-    : await writeCarousel({ item, brand, articleText, instructions: args.instructions || item.instructions, format: args.format || item.format });
+    : await writeCarousel({ item, brand, articleText, instructions: args.instructions || item.instructions, pages: item.pages, category: item.category });
+  // Sujet libre : le titre affiché dans le dashboard devient l'accroche de la couverture.
+  if (!demo && item.topic && !item.link) item.title = String(carousel.slides[0]?.title || item.title).replace(/\*\*/g, "");
 
   const day = (item.publishedAt || new Date().toISOString()).slice(0, 10);
   const rel = path.posix.join("carousels", day, `${brandKey}-${slugify(item.title, 40)}-${item.id}`);
@@ -121,16 +131,18 @@ async function processItem(item, { save = true, demo = false } = {}) {
   fs.writeFileSync(path.join(outDir, "caption.txt"), caption + "\n");
   fs.writeFileSync(path.join(outDir, "carousel.json"), JSON.stringify({ item, carousel }, null, 2) + "\n");
 
+  // « Refaire » d'un sujet libre : l'accroche (donc le nom du dossier) a pu changer, on retire l'ancienne version.
+  if (item.carousel?.dir && item.carousel.dir !== rel) fs.rmSync(path.join(ROOT, item.carousel.dir), { recursive: true, force: true });
   item.status = "done";
   item.generatedAt = new Date().toISOString();
-  item.carousel = { dir: rel, files, generator: carousel.generator, format: carousel.format, slides: carousel.slides.length, hooks: carousel.hook_alternatives || [], coverPhoto: !!images[0] };
+  item.carousel = { dir: rel, files, generator: carousel.generator, format: carousel.format, slides: carousel.slides.length, category: carousel.category, hooks: carousel.hook_alternatives || [], coverPhoto: !!images[0] };
   item.error = null;
   if (save) saveNews(db);
   console.log(`  ✓ ${files.length} fichiers dans ${rel}`);
 
   const dash = dashboardUrl();
   await notify({
-    title: `🎠 Carousel prêt — ${brand.name}`,
+    title: `🎠 Carousel prêt — ${brand.short || brand.name}`,
     message: item.title,
     click: dash ? `${dash}/?item=${item.id}` : undefined,
     tags: ["white_check_mark"],
@@ -138,7 +150,8 @@ async function processItem(item, { save = true, demo = false } = {}) {
 }
 
 let targets = [];
-if (args.url) targets = [await itemFromUrl(args.url)];
+if (args.url) targets = [await itemFromUrl(args.url.trim())];
+else if (args.topic.trim()) targets = [itemFromTopic(args.topic)];
 else if (args.id) {
   const ids = args.id.split(",").map((s) => s.trim()).filter(Boolean);
   targets = db.items.filter((i) => ids.includes(i.id));
@@ -146,14 +159,7 @@ else if (args.id) {
   if (missing.length) console.warn(`Actus introuvables : ${missing.join(", ")}`);
 } else targets = db.items.filter((i) => i.status === "validated");
 
-if (args.action === "rejeter") {
-  targets.forEach((i) => { i.status = "rejected"; touched.add(i.id); });
-  saveNews(db);
-  console.log(`${targets.length} actu(s) rejetée(s).`);
-  process.exit(0);
-}
-
-// « Supprimer » : on efface les images et l'actu est écartée pour de bon (elle ne revient plus dans « À valider »).
+// « Supprimer » : on efface les images et le carousel disparaît du dashboard.
 if (args.action === "supprimer") {
   for (const i of targets) {
     if (i.published && Object.keys(i.published).length) { console.log(`  ${i.title} : déjà publié, conservé`); continue; }
@@ -167,7 +173,9 @@ if (args.action === "supprimer") {
 }
 
 if (args.instructions) targets.forEach((i) => (i.instructions = args.instructions));
-if (args.format) targets.forEach((i) => (i.format = args.format));
+// Nombre de pages et étiquette : « auto » (ou 0) rend la main à Claude ; vide = on garde le choix précédent.
+if (args.pages) targets.forEach((i) => (i.pages = parsePages(args.pages) || null));
+if (args.category) targets.forEach((i) => (i.category = args.category.trim().toLowerCase() === "auto" ? null : args.category.trim()));
 let failed = 0;
 for (const item of targets) {
   try {

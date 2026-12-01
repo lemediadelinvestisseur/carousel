@@ -2,9 +2,8 @@
   "name": "carousel",
   "private": true,
   "type": "module",
-  "description": "Collecte d'actus, validation mobile et génération automatique de carousels pour Le média de l'investisseur et 21m2",
+  "description": "Génération de carousels (à partir d'un lien ou d'un sujet) pour Le média de l'investisseur et 21m2",
   "scripts": {
-    "collect": "node scripts/collect.mjs",
     "generate": "node scripts/generate.mjs",
     "demo": "node scripts/generate.mjs --demo",
     "examples": "node scripts/render-examples.mjs",
