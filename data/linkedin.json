@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "eea818432d",
+      "createdAt": "2026-12-01T06:14:37.428Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Acheter devient rentable en moins de 11 ans dans 10 villes : super nouvelle, à condition de ne pas bouger pendant 11 ans.",
+      "text": "Bonne nouvelle : dans 10 villes françaises, acheter devient plus rentable que louer en moins de 11 ans.\n\nPetit détail : il faut rester 11 ans.\n\nNe pas changer de job.\nNe pas avoir un enfant de plus qui réclame sa chambre.\nNe pas tomber amoureux de quelqu'un qui habite à 600 km.\n\nParce qu'entre les frais de notaire à l'achat et les frais à la revente, un appart revendu trop tôt, c'est souvent un loyer déguisé… avec les travaux en bonus.\n\nLe vrai critère, ce n'est pas que le prix au m².\nC'est : est-ce que je serai encore là dans 10 ans ?\n\nVous vous voyez encore dans votre ville actuelle en 2037 ?",
+      "image": "carousels/linkedin/2026-12-01/eea818432d.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Hide the Pain Harold",
+        "image_query": null,
+        "caption": "« Dans ces 10 villes, acheter devient rentable en moins de 11 ans. » Les jeunes actifs qui changent de ville tous les 3 ans :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-01T06:14:38.277Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "0ed2ce9e7e",
+      "createdAt": "2026-12-01T06:14:31.262Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les banques centrales achètent de l'or massivement, mais la vraie réserve d'or de la France reste la boîte à biscuits de Mamie avec ses Napoléons.",
+      "text": "On s'inquiète des réserves d'or des banques centrales.\nOn oublie la stratégie la plus solide du pays : la boîte à biscuits de Mamie.\n\nQuelques Napoléons.\nUne vieille gourmette.\nEt une consigne familiale très claire : « on n'en parle à personne ».\n\nPas de frais de gestion.\nPas de reporting.\nUne cachette qui change tous les dix ans et que plus personne ne retrouve.\n\nLes banques centrales appellent ça « diversifier leurs réserves ».\nMamie appelait ça « au cas où ».\n\nIl y avait une boîte comme ça chez vous aussi ? 😄",
+      "image": "carousels/linkedin/2026-12-01/0ed2ce9e7e.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "old metal cookie tin box full of gold coins napoleon",
+        "caption": "La Chine achète de l'or massivement. Pendant ce temps, les vraies réserves d'or de la France :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-01T06:14:37.428Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "4e0878edf3",
+      "createdAt": "2026-12-01T06:14:22.008Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Sénat vote une mise à jour de la taxe foncière à chaque changement de propriétaire : le nouvel acheteur découvre que la taxe de l'ancien proprio ne le suivra pas.",
+      "text": "Le Sénat a trouvé le moment idéal pour réévaluer ta taxe foncière : le jour où tu achètes.\n\nLe principe voté : à chaque changement de propriétaire, les bases sont mises à jour.\n\nTraduction : l'ancien proprio payait sur des valeurs d'une autre époque. Toi, tu repartirais sur des bases toutes neuves.\n\nDonc si la mesure passe, il faudra ajouter une ligne au tableur de l'achat.\nFrais de notaire. Crédit. Travaux.\nEt taxe foncière, version actualisée.\n\nDevenir propriétaire, c'est aussi découvrir la vraie surprise de septembre dans la boîte aux lettres.\n\nVous aviez regardé la taxe foncière avant d'acheter, ou vous l'avez découverte après ?",
+      "image": "carousels/linkedin/2026-12-01/4e0878edf3.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "J'ai enfin signé chez le notaire",
+          "Et je garde la taxe foncière de l'ancien proprio, hein ?",
+          "…hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-01T06:14:31.262Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "c46e791ba7",
       "createdAt": "2026-11-30T06:14:20.249Z",
       "origin": "auto",
@@ -1234,5 +1304,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-11-30T06:14:26.745Z"
+  "updatedAt": "2026-12-01T06:14:38.277Z"
 }
