@@ -3,7 +3,7 @@
 //
 // Pages :
 //  - cover : photo plein cadre, étiquette du thème en haut à gauche, accroche centrée en grandes lettres
-//            à empattements (style magazine), logo en bas au centre. Sert aussi de post « image unique ».
+//            épaisses (Poppins Bold), logo en bas au centre. Sert aussi de post « image unique ».
 //  - photo : photo plein cadre, étiquette, titre et texte court en bas sur un dégradé sombre.
 //  - stat  : gros chiffre ; jauge en demi-cercle si c'est un pourcentage (avec repère éventuel).
 //  - bars  : comparaison en barres horizontales (la plus forte en couleur).
@@ -44,7 +44,7 @@ function fullPhoto(img) {
   const cx = (f.x + f.w / 2) * iw, cy = (f.y + f.h / 2) * ih;
   const left = Math.min(0, Math.max(W - iw, W / 2 - cx));
   const top = Math.min(0, Math.max(H - ih, H * 0.36 - cy, -f.y * ih + 40));
-  return `<img class="ph" style="width:${Math.ceil(iw)}px;height:${Math.ceil(ih)}px;left:${Math.floor(left)}px;top:${Math.floor(top)}px;max-width:none" src="${src}" alt="">`;
+  return `<img class="ph graded" style="width:${Math.ceil(iw)}px;height:${Math.ceil(ih)}px;left:${Math.floor(left)}px;top:${Math.floor(top)}px;max-width:none" src="${src}" alt="">`;
 }
 
 function logo(brand) {
@@ -173,19 +173,20 @@ function cta(s, ctx) {
 
 const PAGES = { cover, photo: photoPage, content: photoPage, list: photoPage, stat: statPage, bars: barsPage, rank: rankPage, cta };
 
-// Police des titres (à empattements, style magazine) : Noto Serif Display, un peu étroite (serifStretch 87,5 %).
-// Axes variables demandés à Google Fonts : largeur pour Noto Serif Display, taille optique pour Bodoni Moda.
-const SERIF = "Noto Serif Display";
-const SERIF_AXES = {
+// Police des titres : épaisse pour bien ressortir sur la photo (Poppins Bold, comme les médias de référence).
+// Réglable par compte : theme.headFont, theme.headWeight (et theme.headStretch pour une police à largeur variable).
+// Axes variables demandés à Google Fonts pour les polices qui en ont.
+const HEAD = "Poppins";
+const HEAD_AXES = {
   "Bodoni Moda": "opsz,wght@6..96,400..900",
   "Noto Serif Display": "wdth,wght@62.5..100,100..900",
   "Playfair Display": "wght@400..900",
 };
 function fontsQuery(t) {
-  const serif = t.serifFont || SERIF;
-  const fams = [...new Set([t.titleFont, t.bodyFont].filter((f) => f && f !== "Poppins" && f !== serif))];
+  const head = t.headFont || HEAD;
+  const fams = [...new Set([t.titleFont, t.bodyFont].filter((f) => f && f !== "Poppins" && f !== head))];
   return fams.map((f) => `&family=${f.replace(/ /g, "+")}:wght@400;500;600;700;800`).join("")
-    + `&family=${serif.replace(/ /g, "+")}:${SERIF_AXES[serif] || "wght@400;500;600;700"}`;
+    + (head === "Poppins" ? "" : `&family=${head.replace(/ /g, "+")}:${HEAD_AXES[head] || "wght@400;500;600;700;800;900"}`);
 }
 
 export function renderHtml({ carousel, brand, images = [] }) {
@@ -204,7 +205,7 @@ export function renderHtml({ carousel, brand, images = [] }) {
 <style>
 :root{--bg:${t.storyBg || "#07080c"};--pop:${t.pop || t.accent || "#5B8CFF"};--popText:${t.popText || "#0a0a0a"};--tag:${t.tag || "#E8323C"};--line:${t.underline || t.accent2 || "#5b3cff"};--glow:${t.glow || "rgba(91,140,255,.35)"};
   --ft:${t.titleFont ? `'${t.titleFont}',` : ""}Poppins,system-ui,sans-serif;--fb:${t.bodyFont ? `'${t.bodyFont}',` : ""}Poppins,system-ui,sans-serif;
-  --fs:'${t.serifFont || SERIF}',Georgia,'Times New Roman',serif;--fsw:${t.serifStretch || ((t.serifFont || SERIF) === "Noto Serif Display" ? "87.5%" : "100%")}}
+  --fs:'${t.headFont || HEAD}',Poppins,system-ui,sans-serif;--fsw:${t.headStretch || "100%"};--fhw:${t.headWeight || 700}}
 *{box-sizing:border-box;margin:0;padding:0}
 @page{size:1080px 1350px;margin:0}
 body{background:#333;font-family:var(--fb);color:#fff}
@@ -213,6 +214,7 @@ body{background:#333;font-family:var(--fb);color:#fff}
 b{font-weight:800}
 .ph{position:absolute;object-fit:cover}
 .ph.full{inset:0;width:100%;height:100%}
+.ph.graded{filter:contrast(1.06) saturate(1.1)}
 .ph.full.empty{background:radial-gradient(circle at 70% 25%,#2a3350,var(--bg) 70%)}
 .ph.dim{filter:saturate(.9)}
 
@@ -221,7 +223,7 @@ b{font-weight:800}
 .shade-page{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,0) 12%,rgba(0,0,0,0) 24%,rgba(0,0,0,.58) 40%,rgba(0,0,0,.84) 56%,rgba(0,0,0,.93) 100%)}
 .tag{position:absolute;left:66px;top:76px;z-index:3;background:var(--tag);color:#fff;font-family:var(--fb);font-weight:700;font-size:25px;letter-spacing:.09em;line-height:1;padding:9px 13px 10px;border-radius:5px;text-transform:uppercase}
 .cover-text{position:absolute;left:64px;right:64px;bottom:205px;z-index:2;text-align:center}
-h1{font-family:var(--fs);font-stretch:var(--fsw);font-weight:420;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;font-variant-numeric:lining-nums;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+h1{font-family:var(--fs);font-stretch:var(--fsw);font-weight:var(--fhw);line-height:1.12;letter-spacing:-.01em;text-wrap:balance;font-variant-numeric:lining-nums;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 
 /* Pied de page : sigle ou logo centré */
 .foot{position:absolute;left:0;right:0;bottom:66px;display:flex;justify-content:center;z-index:3}
@@ -235,7 +237,7 @@ h1{font-family:var(--fs);font-stretch:var(--fsw);font-weight:420;line-height:1.0
 .zone.mid{top:110px;bottom:170px;justify-content:center}
 .zone.stat,.zone.bars{top:96px;bottom:170px}
 .label{display:inline-block;background:var(--tag);color:#fff;font-family:var(--fb);font-weight:700;font-size:28px;letter-spacing:.1em;line-height:1;padding:10px 15px 11px;border-radius:6px;margin-bottom:34px;text-transform:uppercase}
-h2{font-family:var(--fs);font-stretch:var(--fsw);font-weight:500;font-size:68px;line-height:1.1;margin-bottom:30px;letter-spacing:-.012em;font-variant-numeric:lining-nums}
+h2{font-family:var(--fs);font-stretch:var(--fsw);font-weight:var(--fhw);font-size:60px;line-height:1.14;margin-bottom:28px;letter-spacing:-.01em;font-variant-numeric:lining-nums}
 h2 b{font-weight:600}
 p{font-size:42px;line-height:1.4;font-weight:400;margin-bottom:30px;color:#F2F3F7}
 p b{font-weight:700;color:#fff}
@@ -254,7 +256,7 @@ p.short{font-size:38px}
 .g-mark{fill:rgba(255,255,255,.75);font:700 30px var(--fb)}
 .gauge-center{position:absolute;left:0;right:0;top:215px;text-align:center}
 .big-wrap{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;align-self:stretch;text-align:center}
-.big-value{font-family:var(--fs);font-stretch:var(--fsw);font-weight:600;font-size:190px;line-height:1;color:var(--pop);letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.big-value{font-family:var(--fs);font-stretch:var(--fsw);font-weight:800;font-size:180px;line-height:1;color:var(--pop);letter-spacing:-.03em;font-variant-numeric:lining-nums}
 .big-value.in-gauge{font-size:150px}
 .big-label{font-size:40px;font-weight:700;margin-top:14px;line-height:1.25}
 
@@ -273,7 +275,7 @@ p.short{font-size:38px}
 .shade-rank{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,.12) 42%,rgba(0,0,0,.7) 66%,rgba(0,0,0,.9) 100%)}
 .rank-text{position:absolute;left:84px;right:84px;bottom:190px;z-index:2}
 .rank-pos{display:inline-block;background:var(--pop);color:var(--popText);font-family:var(--ft);font-weight:800;font-size:64px;line-height:1;padding:14px 26px 16px;border-radius:14px;margin-bottom:24px}
-h3{font-family:var(--fs);font-stretch:var(--fsw);font-weight:500;font-size:96px;line-height:1.04;letter-spacing:-.01em;margin-bottom:28px;font-variant-numeric:lining-nums}
+h3{font-family:var(--fs);font-stretch:var(--fsw);font-weight:800;font-size:92px;line-height:1.04;letter-spacing:-.02em;margin-bottom:28px;font-variant-numeric:lining-nums}
 .figs{display:flex;gap:18px;margin-bottom:26px;flex-wrap:wrap}
 .fig{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);border-radius:18px;padding:16px 24px;display:flex;flex-direction:column;min-width:200px;max-width:440px}
 .fig b{font-family:var(--ft);font-size:50px;line-height:1.05;color:var(--pop)}
@@ -282,7 +284,7 @@ h3{font-family:var(--fs);font-stretch:var(--fsw);font-weight:500;font-size:96px;
 
 /* Dernière page */
 .cta-q{position:absolute;left:80px;right:80px;top:110px;text-align:center;z-index:2}
-.cta-q .qq{font-family:var(--fs);font-stretch:var(--fsw);font-weight:500;font-size:68px;line-height:1.14;letter-spacing:-.005em;text-wrap:balance}
+.cta-q .qq{font-family:var(--fs);font-stretch:var(--fsw);font-weight:var(--fhw);font-size:64px;line-height:1.14;letter-spacing:-.01em;text-wrap:balance}
 .cta-q .qh{margin-top:20px;font-size:36px;font-weight:600;color:var(--pop)}
 .fan{position:absolute;left:0;right:0;top:430px;height:470px;z-index:2}
 .fan img{position:absolute;top:0;left:50%;width:300px;height:375px;object-fit:cover;border-radius:22px;border:5px solid #fff;box-shadow:0 24px 50px rgba(0,0,0,.55)}

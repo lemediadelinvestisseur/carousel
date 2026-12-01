@@ -5,6 +5,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod/v4";
+import { guidePrompt } from "./learn.mjs";
 
 const MODEL = () => process.env.CLAUDE_MODEL || "claude-opus-5-5";
 const FALLBACK = { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
@@ -41,6 +42,7 @@ export const CarouselSchema = z.object({
   category: z.string().describe("Étiquette affichée en haut à gauche de la couverture : le thème du post en 1 ou 2 mots, parmi les étiquettes autorisées"),
   slides: z.array(Slide).describe("single : uniquement la cover. carousel : cover, pages intérieures, cta — exactement le nombre de pages imposé par l'éditeur s'il y en a un"),
   hook_alternatives: z.array(z.string()).describe("3 autres accroches possibles, même format que le titre de couverture"),
+  cover_image_queries: z.array(z.string()).describe("2 ou 3 AUTRES recherches de photo pour la couverture, sur des idées différentes de image_query (ex : 'Patrick Pouyanné portrait', 'TotalEnergies logo sign close-up', 'TotalEnergies station Paris') : on cherche les deux et on garde la plus belle"),
   caption: z.string().describe("Description du post Instagram selon les règles DESCRIPTION DU POST, sans hashtags ni sources"),
   sources: z.array(z.string()).describe("Noms des médias utilisés comme sources (ex : Les Echos)"),
 });
@@ -121,14 +123,18 @@ const FORMAT_GUIDE = `DEUX FORMATS POSSIBLES (champ format) :
 Si l'éditeur impose un nombre de pages, respecte-le EXACTEMENT (il compte toutes les images : couverture et dernière page comprises).`;
 
 const COVER_GUIDE = `COUVERTURE (elle décide de tout : on doit comprendre l'info et avoir envie de swiper en 2 secondes).
-- Mise en page (style magazine) : photo plein cadre, l'étiquette du thème (category) en petit en haut à gauche, et l'accroche centrée en bas, en grandes lettres à empattements, SANS aucun mot en gras.
+- Mise en page (style magazine) : photo plein cadre, l'étiquette du thème (category) en petit en haut à gauche, et l'accroche centrée en bas, en grandes lettres épaisses (toute la phrase en gras, aucun mot mis en avant).
 - L'accroche (title de la cover) : UNE phrase courte et percutante de 6 à 14 mots, terminée par un point. Elle donne le fait le plus fort ou l'angle le plus surprenant, avec des mots simples. Pas de ** dans ce titre.
 - Exemples du style attendu :
   • « Christine Lagarde quittera la BCE neuf mois avant la fin de son mandat. »
   • « Ton Livret A pourra bientôt monter jusqu'à 30 000 €. »
   • « Même Jimmy Gressier est trop lent pour les minima des JO 2028. » (exemple d'un média sportif, pour le ton : concret, surprenant, une seule idée)
 - Un chiffre précis vaut mieux qu'un adjectif. Pas de question en couverture, pas de « découvrez », pas de point d'exclamation.
-- PHOTO DE COUVERTURE (image_query + image_entity) : la PERSONNE dont parle l'accroche (portrait de presse : conférence, interview, sortie officielle), sinon le lieu ou le bâtiment emblématique (siège, Bourse de Paris, Bercy, BCE à Francfort), sinon l'objet concret (pièce de monnaie, carte bancaire, immeuble, clés). Si l'accroche parle d'une mesure politique, montre la personnalité qui la porte. JAMAIS d'infographie, de carte, de graphique ou d'image avec du texte.
+- PHOTO DE COUVERTURE (image_query + image_entity, et 2 ou 3 autres idées dans cover_image_queries) : la plus belle et la plus FORTE possible, lisible même en petit dans la grille Instagram (sujet grand, net, vu de près). Par ordre de préférence :
+  1. la PERSONNE dont parle le sujet (portrait de presse net : conférence, interview, sortie officielle) ; pour une entreprise (résultats, dividende, stratégie), son PDG ;
+  2. le LOGO de l'entreprise en GROS PLAN, net et coloré : enseigne sur la façade du siège, station, magasin, produit phare ;
+  3. le lieu emblématique en photo de carte postale (Bourse de Paris, Bercy, BCE à Francfort), sinon l'objet concret (pièces, carte bancaire, clés).
+  Évite les vues lointaines d'un bâtiment où le logo est minuscule. Si l'accroche parle d'une mesure politique, montre la personnalité qui la porte. JAMAIS d'infographie, de carte, de graphique ou d'image avec du texte.
 - LIMITE JURIDIQUE (impérative) : n'affirme jamais comme un fait une accusation non prouvée contre une personne ou une entreprise réelle. Utilise « aurait », « accusé de », « selon <média> ». Aucun chiffre ni fait inventé.`;
 
 const INNER_GUIDE = `PAGES INTÉRIEURES (format carousel). RÈGLE D'OR : chaque page montre quelque chose — une photo OU un graphique. Jamais une page de texte seul.
@@ -192,6 +198,7 @@ Tu as un compte Binance en France ? Retire ou transfère tes cryptos avant le 29
 🔖 Enregistre ce post et partage-le à quelqu'un de concerné. »`;
 
 function systemPrompt(brand) {
+  const learned = guidePrompt(); // consignes tirées des captures d'écran de l'éditeur (onglet « Apprentissage »)
   return `Tu es le rédacteur en chef des réseaux sociaux de « ${brand.name} » (${brand.handle}).
 Ligne éditoriale : ${brand.description}
 Public : ${brand.audience || "particuliers français"}
@@ -209,7 +216,9 @@ ${STYLE_GUIDE}
 
 ${CAPTION_GUIDE(brand)}
 
-${brand.writerNotes ? `CONSIGNES PROPRES À CE COMPTE (prioritaires) :\n${brand.writerNotes}\n\n` : ""}ÉTIQUETTE DE COUVERTURE (category), affichée en petit en haut à gauche : le THÈME du post en 1 ou 2 mots, parmi ${(brand.categories || ["Actu"]).map((c) => `« ${c} »`).join(", ")}. « Classement » seulement pour un classement. Si l'éditeur impose une étiquette, reprends-la telle quelle.`;
+${brand.writerNotes ? `CONSIGNES PROPRES À CE COMPTE (prioritaires) :\n${brand.writerNotes}\n\n` : ""}ÉTIQUETTE DE COUVERTURE (category), affichée en petit en haut à gauche : le THÈME du post en 1 ou 2 mots, parmi ${(brand.categories || ["Actu"]).map((c) => `« ${c} »`).join(", ")}. « Classement » seulement pour un classement. Si l'éditeur impose une étiquette, reprends-la telle quelle.${learned ? `
+
+${learned}` : ""}`;
 }
 
 /** Erreur « Claude indisponible » (pas de clé, crédit épuisé, clé invalide) : on ne publie rien plutôt qu'un carousel au rabais. */

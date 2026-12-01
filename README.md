@@ -19,7 +19,7 @@ Il n'y a plus de collecte automatique d'actus : rien n'est proposé, c'est toi q
 
 ### Mise en page (template `templates/story.mjs`)
 - **Toutes les photos remplissent la page entière** (recadrées sur le sujet), avec un dégradé sombre en bas pour poser le texte.
-- **Couverture** : **type du carousel en haut à gauche** (petite étiquette : BOURSE, CRYPTO, IMMOBILIER…), **accroche centrée** en bas en grandes lettres à empattements (police Noto Serif Display, style magazine, sans gras), et le sigle **LMI** (ou le logo 21m2) en bas au centre. Plus de flèche.
+- **Couverture** : **type du carousel en haut à gauche** (petite étiquette : BOURSE, CRYPTO, IMMOBILIER…), **accroche centrée** en bas en grandes lettres épaisses (police Poppins Bold, pour bien ressortir sur la photo), et le sigle **LMI** (ou le logo 21m2) en bas au centre. Plus de flèche.
 - **Pages intérieures** : **aucune page de texte seul**, chaque page a une photo ou un graphique.
   - *photo* : photo plein cadre, avec l'étiquette, le titre et un texte court en bas ;
   - *chiffre* : un gros chiffre, en jauge si c'est un pourcentage (avec un repère de comparaison) ;
@@ -38,6 +38,17 @@ Il n'y a plus de collecte automatique d'actus : rien n'est proposé, c'est toi q
 2. Claude cherche les infos sur le web (l'article donné, puis d'autres sources), rédige le carousel et choisit les photos. La carte est dans l'onglet **En cours**.
 3. 4 à 6 minutes plus tard, le carousel est dans **Prêts** (et une notification arrive) : les **images JPG (1080×1350)**, un **PDF** (pour LinkedIn) et la **description du post**.
 4. Dans **Prêts** : « 🚀 Publier » (Instagram / Facebook, tout de suite ou programmé), « 📲 Enregistrer les images », « 📋 Copier » la description, ou « ↻ Refaire » (autre nombre de pages, autre type, consignes).
+
+## 🎓 Apprentissage par captures d'écran
+
+Dashboard → onglet **🎓 Apprentissage** → **📷 Ajouter des captures** : envoie des captures de posts que tu aimes (ou à éviter), par exemple des couvertures de médias concurrents, avec un mot sur ce qui te plaît.
+- Claude analyse chaque capture : accroches (recopiées mot pour mot), structure, ton, choix des photos, mise en page.
+- Puis il réunit toutes les leçons dans un **guide de style** (`data/style-guide.json`), visible dans l'onglet (« Ce que j'ai appris »).
+- Ce guide est donné au rédacteur à **chaque nouveau carousel**, et ses consignes sur les photos servent au choix des images.
+- Les remarques de mise en page (police, couleurs, placement) sont affichées mais **ne changent pas le template toutes seules** : elles servent à le faire évoluer avec Claude Code.
+- Une capture se retire avec 🗑 ; le guide est alors refait sans elle.
+
+Les captures sont enregistrées dans `data/inspirations/` (le dépôt est public : elles y sont visibles). Pour les envoyer **en pleine qualité**, donne au jeton GitHub du dashboard la permission **Contents : Read and write** ; sinon elles sont envoyées réduites (environ 600 à 900 px), ce qui suffit pour une couverture mais moins pour une grille de profil.
 
 ## Mise en route (≈ 10 minutes, une seule fois)
 
@@ -65,7 +76,7 @@ Modèle utilisé par défaut : `claude-opus-5-5` (modifiable via la variable `CL
 Le dashboard a besoin d'un jeton pour lancer la génération :
 *github.com → Settings (de votre compte) → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token*
 - *Repository access* : **Only select repositories → carousel**
-- *Permissions* : **Actions : Read and write**, **Contents : Read-only**
+- *Permissions* : **Actions : Read and write**, **Contents : Read-only** (ou **Read and write** pour envoyer les captures de l'onglet Apprentissage en pleine qualité)
 
 Collez-le dans le dashboard (⚙︎ Réglages). Il est stocké uniquement dans le navigateur de votre téléphone.
 
@@ -137,8 +148,8 @@ Le workflow **LinkedIn (statistiques)** lit le fichier (posts, impressions, enga
 | Couleurs, polices, ton éditorial, phrase d'appel à l'action | `config/brands.json` |
 | Sigle en bas des images (« LMI ») | `config/brands.json` → `wordmark` (21m2 : son logo, `logo`) |
 | Types proposés en haut à gauche (Bourse, Crypto…) | `config/brands.json` → `categories` (et la liste `CATS` de `dashboard/index.html`) |
-| Mise en page des slides | `templates/story.mjs` (couleurs par compte : `theme.tag` pour l'étiquette, `theme.pop`, `theme.storyBg` ; police des titres : `theme.serifFont` et `theme.serifStretch`, Noto Serif Display à 87,5 % par défaut) |
-| Consignes de rédaction données à Claude | `scripts/lib/writer.mjs` |
+| Mise en page des slides | `templates/story.mjs` (couleurs par compte : `theme.tag` pour l'étiquette, `theme.pop`, `theme.storyBg` ; police des titres : `theme.headFont` et `theme.headWeight`, Poppins 700 par défaut) |
+| Consignes de rédaction données à Claude | `scripts/lib/writer.mjs` (+ le guide appris des captures : `data/style-guide.json`, consignes d'analyse dans `scripts/lib/learn.mjs`) |
 | Memes LinkedIn : profil, sujets, style | `config/linkedin.json` (consignes détaillées : `scripts/lib/memes.mjs`) |
 | Lecture de l'export LinkedIn, consignes d'analyse | `scripts/lib/linkedin-stats.mjs` |
 
@@ -163,6 +174,7 @@ scripts/         generate.mjs, publish-social.mjs, scheduler.mjs, publish.sh + l
 templates/       story.mjs (template HTML des slides), demo.json
 dashboard/       index.html (dashboard mobile, publié sur GitHub Pages)
 data/news.json   les carousels demandés et leur statut (mis à jour par les workflows)
+data/inspirations/  les captures envoyées pour l'apprentissage (+ leur analyse) ; data/style-guide.json : le guide appris
 carousels/       les carousels générés : AAAA-MM-JJ/<compte>-<titre>-<id>/
 ```
 

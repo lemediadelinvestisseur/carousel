@@ -4,6 +4,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod/v4";
+import { photoTaste } from "./learn.mjs";
 
 const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
@@ -155,6 +156,8 @@ export async function download(candidate, minSide = 600, minSize = null) {
   if (Math.min(info.width, info.height) < minSide) throw new Error(`trop petite (${info.width}x${info.height})`);
   if (minSize && (info.width < minSize.width || info.height < minSize.height)) throw new Error(`trop petite (${info.width}x${info.height})`);
   if (minSize?.landscape && info.width / info.height < minSize.landscape) throw new Error(`pas au format paysage (${info.width}x${info.height})`);
+  // Plein cadre 1080x1350 : on refuse une photo qu'il faudrait trop agrandir (elle serait floue).
+  if (minSize?.maxUpscale && Math.max(1080 / info.width, 1350 / info.height) > minSize.maxUpscale) throw new Error(`trop petite pour le plein cadre (${info.width}x${info.height})`);
   return { ...candidate, ...info, buf, dataUri: `data:${info.type};base64,${buf.toString("base64")}` };
 }
 
@@ -219,9 +222,9 @@ Ce que la slide doit montrer : ${subject}
 Choisis la meilleure image. Critères ÉLIMINATOIRES : image générée par IA ou illustration (rendu lisse, détails incohérents, texte déformé), infographie, carte, graphique, tableau, visuel avec du texte ou des titres incrustés (bannière d'article, miniature YouTube), filigrane (Adobe Stock, Shutterstock…), publicité ou visuel marketing, logo ou nom d'un autre média incrusté, montage ou collage, capture d'écran, image floue. On veut une VRAIE photo, de presse ou de magazine.
 Critères de qualité : représente clairement le sujet (la personne, l'entreprise, l'objet, la ville), photo réelle nette et esthétique, cadrage compatible avec un format vertical 4:5 (le bas de l'image sera assombri pour y poser le texte)${strict ? ", personne ou entreprise du sujet clairement reconnaissable" : ""}.
 ${strict ? "La photo doit illustrer DIRECTEMENT le sujet de l'accroche : si elle parle d'une personne, c'est cette personne qu'on doit voir (portrait, conférence, interview). Sont ÉLIMINATOIRES : produits dérivés et goodies (t-shirt, sac, mug, casquette), photos de stand ou de salon, objets sans rapport direct, personnes qui ne sont pas le sujet. Mieux vaut répondre 0 qu'une photo hors sujet.\n" : ""}
-BEAUTÉ AVANT TOUT : choisis la photo la plus belle, digne d'une carte postale ou d'un magazine : lumière dorée ou coucher de soleil, ciel coloré, couleurs vives, composition soignée, vue dégagée ou panorama pour une ville ou un monument. Pour une ville, préfère une VUE D'ENSEMBLE (skyline, panorama, vue aérienne, quais, toits) à un gros plan sur un bâtiment.
-Écarte les photos ternes (ciel gris ou blanc, lumière plate), les photos d'amateur prises au téléphone (premier plan encombré par des branches ou des feuilles, image floue ou de travers, éclairage de nuit sale), les cadrages serrés sans contexte, même si elles montrent le bon sujet. Mieux vaut répondre 0 qu'accepter une photo moyenne.
-Réponds 0 si aucune image n'est acceptable. Donne aussi le cadre (focus) du sujet principal dans l'image choisie : il servira à cadrer la photo.`,
+${isCover ? "C'EST LA COUVERTURE : elle doit arrêter le scroll. Choisis la photo la plus FORTE et la plus BELLE, lisible même en petit dans la grille Instagram : sujet grand et net, vu de près (visage du dirigeant, logo de l'entreprise en gros plan sur une enseigne ou une façade, produit), couleurs vives et contrastées. Écarte une vue lointaine, voilée ou terne d'un bâtiment où le logo est minuscule dès qu'il y a mieux.\n" : ""}BEAUTÉ AVANT TOUT : choisis la photo la plus belle, digne d'une carte postale ou d'un magazine : lumière dorée ou coucher de soleil, ciel coloré, couleurs vives, composition soignée, vue dégagée ou panorama pour une ville ou un monument. Pour une ville, préfère une VUE D'ENSEMBLE (skyline, panorama, vue aérienne, quais, toits) à un gros plan sur un bâtiment.
+Écarte les photos ternes (ciel gris ou blanc, lumière plate, image voilée ou délavée, faible contraste), les photos d'amateur prises au téléphone (premier plan encombré par des branches ou des feuilles, image floue ou de travers, éclairage de nuit sale), les cadrages serrés sans contexte, même si elles montrent le bon sujet. Mieux vaut répondre 0 qu'accepter une photo moyenne.
+${photoTaste() ? `${photoTaste()}\n` : ""}Réponds 0 si aucune image n'est acceptable. Donne aussi le cadre (focus) du sujet principal dans l'image choisie : il servira à cadrer la photo.`,
   });
   try {
     const client = new Anthropic();
@@ -266,7 +269,7 @@ function broader(query, entity) {
  * Retourne un tableau aligné sur les slides : { src, width, height, focus } ou null.
  * Les pages graphiques (stat, bars) et le cta n'ont pas de photo propre : le template met la couverture floutée en fond.
  */
-export async function illustrate({ slides, item }) {
+export async function illustrate({ slides, item, coverQueries = [] }) {
   const used = new Set();
   const result = new Array(slides.length).fill(null);
   for (let i = 0; i < slides.length; i++) {
@@ -279,9 +282,14 @@ export async function illustrate({ slides, item }) {
     const what = String(s.kind === "rank" ? name : s.title || item.title).replace(/\*\*/g, "");
     for (let attempt = 0; attempt < 2 && !result[i] && (query || entity); attempt++) {
       try {
-        const cands = await gather({ query, entity, articleUrl: item.link, includeArticle: isCover && attempt === 0 && !!item.link });
-        // Plein cadre vertical (1080x1350) : assez haute pour ne pas être trop agrandie (≥ 1000x800).
-        const imgs = await downloadSome(cands, 8, used, 540, { width: 1000, height: 800 });
+        // Couverture : plusieurs idées de photo (personne, logo en gros plan, lieu…) cherchées en parallèle,
+        // pour que Claude choisisse la plus belle parmi plus de candidates.
+        const queries = isCover && attempt === 0 ? [...new Set([query, ...coverQueries.map((q) => String(q || "").trim())].filter(Boolean))].slice(0, 4) : [query];
+        const lists = await Promise.all(queries.map((q, k) => gather({ query: q, entity: k === 0 ? entity : "", articleUrl: item.link, includeArticle: k === 0 && isCover && attempt === 0 && !!item.link })));
+        const cands = [];
+        for (let r = 0; r < 20; r++) for (const l of lists) if (l[r] && !cands.some((c) => c.url === l[r].url)) cands.push(l[r]);
+        // Plein cadre vertical (1080x1350) : la photo ne doit pas être agrandie plus de 1,6 fois.
+        const imgs = await downloadSome(cands, isCover ? 12 : 8, used, 540, { maxUpscale: 1.6 });
         const subject = `${what} (sujet à montrer : ${entity || query}) — photo affichée en plein cadre vertical`;
         const pick = await chooseWithClaude(imgs, { subject, isCover, strict: isCover || s.kind === "rank" });
         if (pick) {

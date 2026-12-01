@@ -1,0 +1,82 @@
+name: Apprentissage (captures)
+
+# Captures d'écran envoyées depuis le dashboard (onglet « 🎓 Apprentissage ») : Claude analyse chaque capture,
+# puis refait le guide de style (data/style-guide.json) utilisé pour rédiger et illustrer les carousels.
+run-name: "apprentissage: ${{ inputs.mode }} ${{ inputs.id }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "ajouter (nouvelle capture), supprimer (une capture) ou analyser (refaire le guide de style)"
+        required: true
+        default: "analyser"
+        type: choice
+        options: [ajouter, supprimer, analyser]
+      id:
+        description: "Identifiant de la capture"
+        required: false
+        default: ""
+      data:
+        description: "Capture en base64 (JPEG compressé par le dashboard)"
+        required: false
+        default: ""
+      path:
+        description: "Ou : chemin de la capture déjà déposée (data/inspirations/<id>.jpg)"
+        required: false
+        default: ""
+      kind:
+        description: "aime (exemple à suivre) ou evite (exemple à éviter)"
+        required: false
+        default: "aime"
+      brand:
+        description: "Compte concerné : investisseur, 21m2 ou all"
+        required: false
+        default: "all"
+      note:
+        description: "Commentaire de l'éditeur (ce qu'il aime ou n'aime pas)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+# Une file par capture : plusieurs captures envoyées d'affilée sont toutes traitées.
+concurrency:
+  group: learn-${{ inputs.id || inputs.mode }}
+  cancel-in-progress: false
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Analyse
+        run: node scripts/learn.mjs
+        env:
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_ID: ${{ inputs.id }}
+          INPUT_DATA: ${{ inputs.data }}
+          INPUT_PATH: ${{ inputs.path }}
+          INPUT_KIND: ${{ inputs.kind }}
+          INPUT_BRAND: ${{ inputs.brand }}
+          INPUT_NOTE: ${{ inputs.note }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+      - name: Enregistrement
+        if: always()
+        run: |
+          ./scripts/publish.sh "apprentissage: $INPUT_MODE $INPUT_ID"
+        env:
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_ID: ${{ inputs.id }}
