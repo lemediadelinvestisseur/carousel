@@ -6,16 +6,16 @@
       "brand": "investisseur",
       "status": "done",
       "manual": true,
-      "title": "Le smic passe à 1 501,94 € net, premier coup de pouce depuis 2012.",
+      "title": "Dès aujourd'hui, le smic augmente de 1,6 % et passe à 1 501,90 € net.",
       "topic": "Je veux juste un carrousel d'une page sur ce sujet : \n\nLe smic revalorisé de 1,6 %\nConformément à ce qu’avait annoncé le ministre du travail, Jean-Pierre Farandou, le 9 novembre, le smic est rehaussé de 1,6 % dès mardi 1er décembre. Un « coup de pouce » portant son montant total net mensuel à 1 501,90 euros, contre 1 477,90 euros auparavant, selon le gouvernement.",
       "summary": "",
       "link": "",
       "source": "Sujet libre",
       "pages": 1,
       "category": "Économie",
-      "generatedAt": "2026-12-01T22:22:11.600Z",
+      "generatedAt": "2026-12-01T22:27:30.097Z",
       "carousel": {
-        "dir": "carousels/2026-12-01/investisseur-le-smic-passe-a-1-501-94-net-premier-cou-987e5937db",
+        "dir": "carousels/2026-12-01/investisseur-des-aujourd-hui-le-smic-augmente-de-1-6-987e5937db",
         "files": [
           "slide-01.jpg",
           "carousel.pdf"
@@ -25,14 +25,15 @@
         "slides": 1,
         "category": "Économie",
         "hooks": [
-          "Le smic gagne 24 € net par mois dès ce 1er décembre.",
-          "Pour la première fois depuis 2012, le gouvernement donne un coup de pouce au smic.",
-          "Le smic monte de 24 € net, mais le vrai gain tomberait à 14 €."
+          "Le smic grimpe de 1,6 % : 24 € net de plus par mois.",
+          "Le smic augmente de 1,6 % et dépasse les 1 500 € net.",
+          "Le smic prend 1,6 %, un mois plus tôt que d'habitude."
         ],
         "coverPhoto": true
       },
-      "error": null
+      "error": null,
+      "instructions": "L'image est bonne mais pas besoin du \"premier coup de pousse..\" et faut indiquer le % d'augmentation \n\nJ'aurais plutôt mis quelque de connu en photo genre Macron "
     }
   ],
-  "updatedAt": "2026-12-01T22:22:11.600Z"
+  "updatedAt": "2026-12-01T22:27:30.097Z"
 }
