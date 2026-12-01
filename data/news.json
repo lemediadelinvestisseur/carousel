@@ -1,4 +1,38 @@
 {
-  "items": [],
-  "updatedAt": "2026-12-01T21:34:25.813Z"
+  "items": [
+    {
+      "id": "987e5937db",
+      "publishedAt": "2026-12-01T22:20:02.792Z",
+      "brand": "investisseur",
+      "status": "done",
+      "manual": true,
+      "title": "Le smic passe à 1 501,94 € net, premier coup de pouce depuis 2012.",
+      "topic": "Je veux juste un carrousel d'une page sur ce sujet : \n\nLe smic revalorisé de 1,6 %\nConformément à ce qu’avait annoncé le ministre du travail, Jean-Pierre Farandou, le 9 novembre, le smic est rehaussé de 1,6 % dès mardi 1er décembre. Un « coup de pouce » portant son montant total net mensuel à 1 501,90 euros, contre 1 477,90 euros auparavant, selon le gouvernement.",
+      "summary": "",
+      "link": "",
+      "source": "Sujet libre",
+      "pages": 1,
+      "category": "Économie",
+      "generatedAt": "2026-12-01T22:22:11.600Z",
+      "carousel": {
+        "dir": "carousels/2026-12-01/investisseur-le-smic-passe-a-1-501-94-net-premier-cou-987e5937db",
+        "files": [
+          "slide-01.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "single",
+        "slides": 1,
+        "category": "Économie",
+        "hooks": [
+          "Le smic gagne 24 € net par mois dès ce 1er décembre.",
+          "Pour la première fois depuis 2012, le gouvernement donne un coup de pouce au smic.",
+          "Le smic monte de 24 € net, mais le vrai gain tomberait à 14 €."
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    }
+  ],
+  "updatedAt": "2026-12-01T22:22:11.600Z"
 }
