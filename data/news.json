@@ -1,6 +1,47 @@
 {
   "items": [
     {
+      "id": "b7a5b612cb",
+      "publishedAt": "2026-12-01T22:29:13.187Z",
+      "brand": "investisseur",
+      "status": "done",
+      "manual": true,
+      "title": "Sur le march&eacute; de l'immobilier, pr&egrave;s de huit biens sur dix sont vendus en France &agrave; un prix plus bas que celui affich&eacute; au d&eacute;part",
+      "summary": "Selon le barom&egrave;tre du site d'annonces immobili&egrave;res SeLoger, cette part des biens vendus moins chers que leur prix de d&eacute;part a augment&eacute; de dix points en quatre ans.",
+      "link": "https://www.franceinfo.fr/economie/sur-le-marche-de-l-immobilier-pres-de-huit-biens-sur-dix-sont-vendus-en-france-a-un-prix-plus-bas-que-celui-affiche-au-depart_8308011.html",
+      "source": "franceinfo.fr",
+      "instructions": "Simple, efficace et avec un look incroyable.",
+      "pages": null,
+      "category": "Immobilier",
+      "generatedAt": "2026-12-01T22:32:40.300Z",
+      "carousel": {
+        "dir": "carousels/2026-12-01/investisseur-sur-le-march-eacute-de-l-immobilier-pr-e-b7a5b612cb",
+        "files": [
+          "slide-01.jpg",
+          "slide-02.jpg",
+          "slide-03.jpg",
+          "slide-04.jpg",
+          "slide-05.jpg",
+          "slide-06.jpg",
+          "slide-07.jpg",
+          "slide-08.jpg",
+          "slide-09.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "carousel",
+        "slides": 9,
+        "category": "Immobilier",
+        "hooks": [
+          "En immobilier, les acheteurs obtiennent un rabais record de 4,6 %.",
+          "À Bordeaux, un bien affiché 139 000 € s'est vendu 108 500 €.",
+          "Négocier le prix d'un logement est devenu la norme en France."
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    },
+    {
       "id": "1db18ab93e",
       "publishedAt": "2026-12-01T22:24:01.956Z",
       "brand": "investisseur",
@@ -78,5 +119,5 @@
       "instructions": "L'image est bonne mais pas besoin du \"premier coup de pousse..\" et faut indiquer le % d'augmentation \n\nJ'aurais plutôt mis quelque de connu en photo genre Macron "
     }
   ],
-  "updatedAt": "2026-12-01T22:28:07.590Z"
+  "updatedAt": "2026-12-01T22:32:40.300Z"
 }
