@@ -1,101 +1,115 @@
 {
-  "generatedAt": "2026-11-30T19:46:18.759Z",
+  "generatedAt": "2026-12-01T21:19:07.095Z",
   "period": {
-    "from": "2025-11-10",
-    "to": "2026-11-09"
+    "from": "2025-12-02",
+    "to": "2026-12-01"
   },
   "summary": {
-    "generatedAt": "2026-11-30T19:45:01.427Z",
-    "followers": 1123,
+    "generatedAt": "2026-12-01T21:17:47.918Z",
+    "followers": 1256,
     "last30": {
-      "days": 10,
-      "impressions": 9789,
-      "engagements": 115,
-      "newFollowers": 37
+      "days": 31,
+      "impressions": 461894,
+      "engagements": 794,
+      "newFollowers": 228
     },
     "last90": {
-      "days": 70,
-      "impressions": 14667,
-      "engagements": 192,
-      "newFollowers": 88
+      "days": 91,
+      "impressions": 467228,
+      "engagements": 877,
+      "newFollowers": 280
     },
-    "posts": 50,
-    "postsWithText": 50,
-    "medianImpressions": 838,
-    "medianEngagements": 13.5,
-    "medianRate": 1.21,
+    "posts": 64,
+    "postsWithText": 64,
+    "medianImpressions": 862,
+    "medianEngagements": 12.5,
+    "medianRate": 1.07,
     "byWeekday": [
-      {
-        "key": "mercredi",
-        "posts": 9,
-        "medianImpressions": 1781,
-        "medianEngagements": 18,
-        "medianRate": 0.96
-      },
       {
         "key": "samedi",
         "posts": 8,
-        "medianImpressions": 1517.5,
+        "medianImpressions": 1518.5,
         "medianEngagements": 12.5,
         "medianRate": 0.98
       },
       {
-        "key": "vendredi",
-        "posts": 4,
-        "medianImpressions": 1378,
-        "medianEngagements": 26.5,
-        "medianRate": 1.93
+        "key": "mercredi",
+        "posts": 13,
+        "medianImpressions": 1337,
+        "medianEngagements": 14,
+        "medianRate": 0.65
       },
       {
         "key": "lundi",
-        "posts": 4,
-        "medianImpressions": 1129,
-        "medianEngagements": 13.5,
-        "medianRate": 1.1
+        "posts": 6,
+        "medianImpressions": 1327.5,
+        "medianEngagements": 16,
+        "medianRate": 1.04
       },
       {
         "key": "dimanche",
         "posts": 12,
-        "medianImpressions": 835,
-        "medianEngagements": 8.5,
+        "medianImpressions": 862,
+        "medianEngagements": 10,
         "medianRate": 1.11
       },
       {
-        "key": "mardi",
+        "key": "vendredi",
         "posts": 6,
-        "medianImpressions": 658.5,
-        "medianEngagements": 13.5,
-        "medianRate": 1.51
+        "medianImpressions": 846.5,
+        "medianEngagements": 20.5,
+        "medianRate": 1.93
+      },
+      {
+        "key": "mardi",
+        "posts": 10,
+        "medianImpressions": 780.5,
+        "medianEngagements": 9.5,
+        "medianRate": 1.1
       },
       {
         "key": "jeudi",
-        "posts": 7,
-        "medianImpressions": 473,
-        "medianEngagements": 8,
-        "medianRate": 1.55
+        "posts": 9,
+        "medianImpressions": 615,
+        "medianEngagements": 6,
+        "medianRate": 1.43
       }
     ],
     "byHour": [
       {
         "key": "13 h",
-        "posts": 1,
-        "medianImpressions": 148409,
-        "medianEngagements": 1504,
-        "medianRate": 1.01
+        "posts": 2,
+        "medianImpressions": 74508,
+        "medianEngagements": 755.5,
+        "medianRate": 1.13
+      },
+      {
+        "key": "01 h",
+        "posts": 2,
+        "medianImpressions": 30323.5,
+        "medianEngagements": 19,
+        "medianRate": 0.36
       },
       {
         "key": "21 h",
         "posts": 1,
-        "medianImpressions": 5441,
+        "medianImpressions": 5444,
         "medianEngagements": 52,
         "medianRate": 0.96
       },
       {
         "key": "14 h",
+        "posts": 2,
+        "medianImpressions": 2390.5,
+        "medianEngagements": 25,
+        "medianRate": 0.74
+      },
+      {
+        "key": "06 h",
         "posts": 1,
-        "medianImpressions": 4141,
-        "medianEngagements": 48,
-        "medianRate": 1.16
+        "medianImpressions": 1940,
+        "medianEngagements": 22,
+        "medianRate": 1.13
       },
       {
         "key": "09 h",
@@ -106,59 +120,66 @@
       },
       {
         "key": "15 h",
-        "posts": 2,
-        "medianImpressions": 1833,
-        "medianEngagements": 5.5,
-        "medianRate": 0.32
-      },
-      {
-        "key": "06 h",
-        "posts": 1,
-        "medianImpressions": 1809,
-        "medianEngagements": 22,
-        "medianRate": 1.22
+        "posts": 5,
+        "medianImpressions": 1635,
+        "medianEngagements": 7,
+        "medianRate": 0.42
       },
       {
         "key": "00 h",
-        "posts": 5,
-        "medianImpressions": 1781,
-        "medianEngagements": 30,
-        "medianRate": 2.56
+        "posts": 8,
+        "medianImpressions": 1404,
+        "medianEngagements": 29.5,
+        "medianRate": 1.18
       },
       {
         "key": "10 h",
         "posts": 4,
-        "medianImpressions": 1192,
-        "medianEngagements": 20.5,
+        "medianImpressions": 1348.5,
+        "medianEngagements": 21.5,
         "medianRate": 1.04
-      },
-      {
-        "key": "16 h",
-        "posts": 1,
-        "medianImpressions": 1011,
-        "medianEngagements": 3,
-        "medianRate": 0.3
       },
       {
         "key": "17 h",
         "posts": 7,
         "medianImpressions": 861,
-        "medianEngagements": 17,
+        "medianEngagements": 19,
         "medianRate": 1.27
       },
       {
-        "key": "12 h",
+        "key": "11 h",
         "posts": 2,
-        "medianImpressions": 810.5,
-        "medianEngagements": 21,
-        "medianRate": 2.6
+        "medianImpressions": 833,
+        "medianEngagements": 11,
+        "medianRate": 1.5
       },
       {
         "key": "07 h",
         "posts": 3,
-        "medianImpressions": 803,
+        "medianImpressions": 825,
         "medianEngagements": 8,
-        "medianRate": 1
+        "medianRate": 0.97
+      },
+      {
+        "key": "12 h",
+        "posts": 2,
+        "medianImpressions": 819.5,
+        "medianEngagements": 21,
+        "medianRate": 2.57
+      },
+      {
+        "key": "16 h",
+        "posts": 2,
+        "medianImpressions": 809.5,
+        "medianEngagements": 2,
+        "medianRate": 0.23
+      },
+      {
+        "key": "23 h",
+        "posts": 8,
+        "medianImpressions": 798,
+        "medianEngagements": 7.5,
+        "medianRate": 1.1
       },
       {
         "key": "18 h",
@@ -168,13 +189,6 @@
         "medianRate": 1.96
       },
       {
-        "key": "11 h",
-        "posts": 1,
-        "medianImpressions": 628,
-        "medianEngagements": 14,
-        "medianRate": 2.23
-      },
-      {
         "key": "20 h",
         "posts": 1,
         "medianImpressions": 628,
@@ -182,25 +196,11 @@
         "medianRate": 1.43
       },
       {
-        "key": "01 h",
-        "posts": 1,
-        "medianImpressions": 613,
-        "medianEngagements": 4,
-        "medianRate": 0.65
-      },
-      {
         "key": "08 h",
         "posts": 4,
         "medianImpressions": 488,
         "medianEngagements": 6.5,
         "medianRate": 1.3
-      },
-      {
-        "key": "23 h",
-        "posts": 5,
-        "medianImpressions": 484,
-        "medianEngagements": 7,
-        "medianRate": 1.2
       },
       {
         "key": "02 h",
@@ -213,25 +213,25 @@
     "byMemeFormat": [],
     "byLength": [
       {
-        "key": "moyen (400-1000 car.)",
-        "posts": 34,
-        "medianImpressions": 856,
-        "medianEngagements": 13.5,
-        "medianRate": 1.19
+        "key": "long (> 1000 car.)",
+        "posts": 16,
+        "medianImpressions": 951,
+        "medianEngagements": 17.5,
+        "medianRate": 1.23
       },
       {
-        "key": "long (> 1000 car.)",
-        "posts": 13,
-        "medianImpressions": 809,
-        "medianEngagements": 17,
-        "medianRate": 1.26
+        "key": "moyen (400-1000 car.)",
+        "posts": 44,
+        "medianImpressions": 856,
+        "medianEngagements": 12,
+        "medianRate": 1.07
       },
       {
         "key": "court (< 400 car.)",
-        "posts": 3,
-        "medianImpressions": 454,
-        "medianEngagements": 3,
-        "medianRate": 0.52
+        "posts": 4,
+        "medianImpressions": 736,
+        "medianEngagements": 5.5,
+        "medianRate": 0.41
       }
     ],
     "topByEngagements": [
@@ -240,7 +240,7 @@
         "publishedAt": "2026-04-05T11:39:36.395Z",
         "title": "Anthony bourbon veut devenir milliardaire",
         "type": null,
-        "impressions": 148409,
+        "impressions": 148453,
         "engagements": 1504,
         "rate": 1.01,
         "reactions": null,
@@ -252,11 +252,27 @@
         "text": "J'ai enquêté sur les clubs d'investissement d'Anthony Bourbon, Eric Larchevêque, Jean-Pierre Nadir et Jonathan Anguelov.\n\nJ’ai passé plusieurs heures à analyser les frais, la fiscalité et les rendements réels des clubs d’investissement d’Anthony Bourbon, Eric Larchevêque, Jean-Pi"
       },
       {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_leuphorie-a-dur%C3%A9-3-jours-la-d%C3%A9sillusion-share-7531136527314165760-1XEc",
+        "publishedAt": "2026-11-24T23:27:49.862Z",
+        "title": "Leuphorie a duré 3 jours la désillusion",
+        "type": null,
+        "impressions": 363685,
+        "engagements": 466,
+        "rate": 0.13,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "L'euphorie a duré 3 jours. La désillusion, elle, commence à peine. Courage à ceux qui ont acheté l'ATH.\n\nAnthropic a fait la plus grosse introduction en Bourse de l'histoire.\n\n📈 Prix d'introduction : 83 $\n🚀 Premier jour : ouverture à plus de 111 $ (+34 %)\n📉 4 séances plus tard"
+      },
+      {
         "url": "https://www.linkedin.com/posts/plunianalexandre_arr%C3%AAtons-de-nous-voiler-la-face-la-share-7448288118723563520-OVyK",
         "publishedAt": "2026-04-10T08:37:50.005Z",
         "title": "Arrêtons de nous voiler la face la",
         "type": null,
-        "impressions": 48388,
+        "impressions": 48390,
         "engagements": 107,
         "rate": 0.22,
         "reactions": null,
@@ -272,7 +288,7 @@
         "publishedAt": "2026-04-15T07:06:01.343Z",
         "title": "Les banques traditionnelles sont vouées",
         "type": null,
-        "impressions": 47508,
+        "impressions": 47525,
         "engagements": 83,
         "rate": 0.17,
         "reactions": null,
@@ -288,9 +304,9 @@
         "publishedAt": "2026-03-31T22:31:40.275Z",
         "title": "Je profite de ce bel article duouest france",
         "type": null,
-        "impressions": 1781,
+        "impressions": 1785,
         "engagements": 57,
-        "rate": 3.2,
+        "rate": 3.19,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -304,7 +320,7 @@
         "publishedAt": "2026-01-07T20:05:34.013Z",
         "title": "Personne ne le voit mais je fais tout ça",
         "type": null,
-        "impressions": 5441,
+        "impressions": 5444,
         "engagements": 52,
         "rate": 0.96,
         "reactions": null,
@@ -348,6 +364,22 @@
         "text": "L’erreur que j’ai faite avec mes investissements : être all-in.\n\nJe vais être honnête : 99% de mon patrimoine est en Bitcoin.\n\n\nSur le papier, ça fait rêver.\n\nMais je prends de plein fouet chaque baisse…\n\nMon patrimoine peut être :\n\n👉 multiplié par 5\n👉 ou divisé par 2 d’une ann"
       },
       {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_son-fonds-dinvestissement-vient-de-perdre-share-7533321339902820353-pyWW",
+        "publishedAt": "2026-12-01T00:09:29.775Z",
+        "title": "Son fonds dinvestissement vient de perdre",
+        "type": "Image",
+        "impressions": 60034,
+        "engagements": 34,
+        "rate": 0.06,
+        "reactions": 13,
+        "comments": 15,
+        "reposts": 0,
+        "membersReached": 38886,
+        "followersGained": 8,
+        "angle": null,
+        "text": "Son fonds d'investissement vient de perdre 65 % en un mois.\n\nLeopold Aschenbrenner, ex-chercheur chez OpenAI, avait fait de son fonds spéculatif dédié à l'IA un monstre de 45 milliards de dollars.\n\nEn juillet, tout s'est effondré et il a tout perdu à cause de l'effet de levier. E"
+      },
+      {
         "url": "https://www.linkedin.com/posts/plunianalexandre_en-2026-je-veux-quon-me-voie-partout-share-7423035574594437120-dK38",
         "publishedAt": "2026-01-30T16:13:14.315Z",
         "title": "En 2026 je veux quon me voie partout",
@@ -362,47 +394,31 @@
         "followersGained": null,
         "angle": null,
         "text": "En 2026, je veux qu’on me voie partout.\n\nPas par ego, mais par stratégie.\n\n\nJ’ai passé des années à construire dans l’ombre avec le SEO : bosser, tester, apprendre et recommencer.\nMais aujourd’hui, je veux passer un nouveau cap avec le format vidéo.\n\nMes 3 gros objectifs de l’ann"
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_2025-a-%C3%A9t%C3%A9-ma-meilleure-ann%C3%A9e-depuis-que-share-7414087353633234944-hWvd",
-        "publishedAt": "2026-01-05T23:36:12.188Z",
-        "title": "2025 a été ma meilleure année depuis que",
-        "type": null,
-        "impressions": 1013,
-        "engagements": 30,
-        "rate": 2.96,
-        "reactions": null,
-        "comments": null,
-        "reposts": null,
-        "membersReached": null,
-        "followersGained": null,
-        "angle": null,
-        "text": "2025 a été ma meilleure année depuis que je me suis lancé.\n\nJ'entreprends depuis 3 ans et pourtant… j’ai l’impression d’être encore au tout début.\n\nCes derniers mois ont été incroyables :\nDe la traction, des opportunités et un sentiment de “ça y est, ça décolle”.\n\nMais plus ça av"
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_en-2025-jai-gagn%C3%A939-436-%C3%A0-c%C3%B4t%C3%A9-de-mon-share-7426300020057927680-651C",
-        "publishedAt": "2026-02-08T16:24:58.764Z",
-        "title": "En 2025 jai gagné39 436 à côté de mon",
-        "type": null,
-        "impressions": 2294,
-        "engagements": 29,
-        "rate": 1.26,
-        "reactions": null,
-        "comments": null,
-        "reposts": null,
-        "membersReached": null,
-        "followersGained": null,
-        "angle": null,
-        "text": "En 2025, j’ai gagné 39 436 € à côté de mon CDI.\n\nJe le partage parce que c’est une des choses dont je suis le plus fier.\n\n\nEn 2025, j’ai multiplié les revenus du média par 2,4.\n\nLe début d’année était plutôt stable. Le milieu d’année aussi.\n\nEt puis à partir de septembre, grosse "
       }
     ],
     "topByImpressions": [
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_leuphorie-a-dur%C3%A9-3-jours-la-d%C3%A9sillusion-share-7531136527314165760-1XEc",
+        "publishedAt": "2026-11-24T23:27:49.862Z",
+        "title": "Leuphorie a duré 3 jours la désillusion",
+        "type": null,
+        "impressions": 363685,
+        "engagements": 466,
+        "rate": 0.13,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "L'euphorie a duré 3 jours. La désillusion, elle, commence à peine. Courage à ceux qui ont acheté l'ATH.\n\nAnthropic a fait la plus grosse introduction en Bourse de l'histoire.\n\n📈 Prix d'introduction : 83 $\n🚀 Premier jour : ouverture à plus de 111 $ (+34 %)\n📉 4 séances plus tard"
+      },
       {
         "url": "https://www.linkedin.com/posts/plunianalexandre_anthony-bourbon-veut-devenir-milliardaire-share-7446521924110675968-xp3N",
         "publishedAt": "2026-04-05T11:39:36.395Z",
         "title": "Anthony bourbon veut devenir milliardaire",
         "type": null,
-        "impressions": 148409,
+        "impressions": 148453,
         "engagements": 1504,
         "rate": 1.01,
         "reactions": null,
@@ -414,11 +430,27 @@
         "text": "J'ai enquêté sur les clubs d'investissement d'Anthony Bourbon, Eric Larchevêque, Jean-Pierre Nadir et Jonathan Anguelov.\n\nJ’ai passé plusieurs heures à analyser les frais, la fiscalité et les rendements réels des clubs d’investissement d’Anthony Bourbon, Eric Larchevêque, Jean-Pi"
       },
       {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_son-fonds-dinvestissement-vient-de-perdre-share-7533321339902820353-pyWW",
+        "publishedAt": "2026-12-01T00:09:29.775Z",
+        "title": "Son fonds dinvestissement vient de perdre",
+        "type": "Image",
+        "impressions": 60034,
+        "engagements": 34,
+        "rate": 0.06,
+        "reactions": 13,
+        "comments": 15,
+        "reposts": 0,
+        "membersReached": 38886,
+        "followersGained": 8,
+        "angle": null,
+        "text": "Son fonds d'investissement vient de perdre 65 % en un mois.\n\nLeopold Aschenbrenner, ex-chercheur chez OpenAI, avait fait de son fonds spéculatif dédié à l'IA un monstre de 45 milliards de dollars.\n\nEn juillet, tout s'est effondré et il a tout perdu à cause de l'effet de levier. E"
+      },
+      {
         "url": "https://www.linkedin.com/posts/plunianalexandre_arr%C3%AAtons-de-nous-voiler-la-face-la-share-7448288118723563520-OVyK",
         "publishedAt": "2026-04-10T08:37:50.005Z",
         "title": "Arrêtons de nous voiler la face la",
         "type": null,
-        "impressions": 48388,
+        "impressions": 48390,
         "engagements": 107,
         "rate": 0.22,
         "reactions": null,
@@ -434,7 +466,7 @@
         "publishedAt": "2026-04-15T07:06:01.343Z",
         "title": "Les banques traditionnelles sont vouées",
         "type": null,
-        "impressions": 47508,
+        "impressions": 47525,
         "engagements": 83,
         "rate": 0.17,
         "reactions": null,
@@ -450,7 +482,7 @@
         "publishedAt": "2026-01-20T23:12:07.668Z",
         "title": "Le coût caché du cdi ce nest pas le salaire",
         "type": null,
-        "impressions": 19633,
+        "impressions": 19638,
         "engagements": 29,
         "rate": 0.15,
         "reactions": null,
@@ -462,11 +494,27 @@
         "text": "Le coût caché du CDI : ce n’est pas le salaire… c’est le temps.\n\nDepuis 3 ans, j’entreprends à côté d’un CDI.\nEt mes journées commencent à 18h.\n\n\nAvant 18h, je travaille pour mon CDI.\nAprès 18h, je “commence” enfin ma vraie journée : mes projets et mes clients.\n\nLe problème, ce n"
       },
       {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_jai-bien-fait-dinvestir-dans-nvidia-pendant-share-7530642146891046914-aIYz",
+        "publishedAt": "2026-11-23T14:43:20.384Z",
+        "title": "Jai bien fait dinvestir dans nvidia pendant",
+        "type": null,
+        "impressions": 11834,
+        "engagements": 26,
+        "rate": 0.22,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "J’ai bien fait d’investir dans Nvidia pendant que tout le monde paniquait \n\nLa manipulation est folle 🤫\n\nNvidia vient d'annoncer le retour de Jensen Huang en tant que PDG seulement 2 semaines après sa démission..\n\nL’action a baissé de 40 % entre le 26 octobre et le 20 novembre.\n"
+      },
+      {
         "url": "https://www.linkedin.com/posts/plunianalexandre_je-gagne-90-000-par-an-et-ma-banque-a-refus%C3%A9-share-7496947371189166080-f4c6",
         "publishedAt": "2026-08-22T15:12:19.838Z",
         "title": "Je gagne 90 000 par an et ma banque a refusé",
         "type": null,
-        "impressions": 8861,
+        "impressions": 8863,
         "engagements": 26,
         "rate": 0.29,
         "reactions": null,
@@ -498,7 +546,7 @@
         "publishedAt": "2026-01-07T20:05:34.013Z",
         "title": "Personne ne le voit mais je fais tout ça",
         "type": null,
-        "impressions": 5441,
+        "impressions": 5444,
         "engagements": 52,
         "rate": 0.96,
         "reactions": null,
@@ -508,54 +556,6 @@
         "followersGained": null,
         "angle": null,
         "text": "Personne ne le voit, mais je fais tout ça à côté d’un CDI.\n\nPas de miracle. Pas de routine instagrammable.\n\nJuste :\n\n•⁠ ⁠du travail le soir (et beaucoup la nuit)\n•⁠ ⁠des week-ends sacrifiés\n•⁠ ⁠et des périodes où tu doutes parce que tu avances moins vite que prévu\n\nÇa fait mainte"
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_qui-veut-%C3%AAtre-mon-associ%C3%A9-14-millions-deuros-share-7453777171489406978-VHci",
-        "publishedAt": "2026-04-25T12:09:22.166Z",
-        "title": "Qui veut être mon associé 14 millions deuros",
-        "type": null,
-        "impressions": 4141,
-        "engagements": 48,
-        "rate": 1.16,
-        "reactions": null,
-        "comments": null,
-        "reposts": null,
-        "membersReached": null,
-        "followersGained": null,
-        "angle": null,
-        "text": "Il y a 3 semaines, je publiais une vidéo sur les clubs d'investissement des membres du jury de QVEMA. Vous avez été des centaines à réagir.\n\nMais je ne me suis pas arrêté là et j'ai creusé encore plus loin.. \n\nJ'ai enquêté sur les coulisses de l'émission Qui veut être mon associé"
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_en-2025-jai-gagn%C3%A939-436-%C3%A0-c%C3%B4t%C3%A9-de-mon-share-7426300020057927680-651C",
-        "publishedAt": "2026-02-08T16:24:58.764Z",
-        "title": "En 2025 jai gagné39 436 à côté de mon",
-        "type": null,
-        "impressions": 2294,
-        "engagements": 29,
-        "rate": 1.26,
-        "reactions": null,
-        "comments": null,
-        "reposts": null,
-        "membersReached": null,
-        "followersGained": null,
-        "angle": null,
-        "text": "En 2025, j’ai gagné 39 436 € à côté de mon CDI.\n\nJe le partage parce que c’est une des choses dont je suis le plus fier.\n\n\nEn 2025, j’ai multiplié les revenus du média par 2,4.\n\nLe début d’année était plutôt stable. Le milieu d’année aussi.\n\nEt puis à partir de septembre, grosse "
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_je-commence-lann%C3%A9e-avec-un-gros-d%C3%A9g%C3%A2t-share-7424706923628978176-I3Xl",
-        "publishedAt": "2026-02-04T06:54:34.977Z",
-        "title": "Je commence lannée avec un gros dégât",
-        "type": null,
-        "impressions": 2242,
-        "engagements": 14,
-        "rate": 0.62,
-        "reactions": null,
-        "comments": null,
-        "reposts": null,
-        "membersReached": null,
-        "followersGained": null,
-        "angle": null,
-        "text": "Je commence l’année… avec un (gros) dégât des eaux dans ma colocation.\n\nSur le papier, l’immobilier c’est simple : tu rénoves, tu loues et tu encaisses.\n\n\nMais quand tu commences à investir dans l'immobilier, tu te rends compte que c’est un vrai métier.\n\nLe pire, c'est que je vie"
       }
     ],
     "topByRate": [
@@ -574,22 +574,6 @@
         "followersGained": null,
         "angle": null,
         "text": "Bonjour à tous,\n\nDepuis 3 ans, je partage ici du contenu autour de l'investissement. Merci pour chaque message, chaque échange et chaque retour. \n\nAu fil de ces années, je me suis de plus en plus orienté vers l'immobilier et je me suis heurté à deux problèmes : comment trouver de"
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_quand-tu-d%C3%A9veloppes-un-m%C3%A9dia-depuis-la-bretagne-share-7524141846382428160-cVfp",
-        "publishedAt": "2026-11-05T16:13:27.973Z",
-        "title": "Quand tu développes un média depuis la bretagne",
-        "type": null,
-        "impressions": 473,
-        "engagements": 17,
-        "rate": 3.59,
-        "reactions": null,
-        "comments": null,
-        "reposts": null,
-        "membersReached": null,
-        "followersGained": null,
-        "angle": null,
-        "text": "Quand tu développes un média depuis la Bretagne, tu es obligé d'aller à Paris régulièrement. \n\nCette semaine, j’étais à la Paris Creator Week.\n\nEt je le redis : le business du média et de la création de contenu se joue en grande partie à Paris. Les marques, les agences, les plate"
       },
       {
         "url": "https://www.linkedin.com/posts/plunianalexandre_le-truc-le-plus-important-pour-r%C3%A9ussir-share-7429425397609439232-BYYW",
@@ -612,9 +596,9 @@
         "publishedAt": "2026-03-31T22:31:40.275Z",
         "title": "Je profite de ce bel article duouest france",
         "type": null,
-        "impressions": 1781,
+        "impressions": 1785,
         "engagements": 57,
-        "rate": 3.2,
+        "rate": 3.19,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -624,13 +608,45 @@
         "text": "Je profite de ce bel article du Ouest-France pour vous annoncer officiellement le lancement de ma conciergerie immobilière dans le Pays de Lorient !\n\nC’est un projet qui me tient énormément à cœur.\n\nJ’adore l’immobilier, j’adore ma région et j’avais envie d’entreprendre ici, loca"
       },
       {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_quand-tu-d%C3%A9veloppes-un-m%C3%A9dia-depuis-la-bretagne-share-7524141846382428160-cVfp",
+        "publishedAt": "2026-11-05T16:13:27.973Z",
+        "title": "Quand tu développes un média depuis la bretagne",
+        "type": null,
+        "impressions": 615,
+        "engagements": 19,
+        "rate": 3.09,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "Quand tu développes un média depuis la Bretagne, tu es obligé d'aller à Paris régulièrement. \n\nCette semaine, j’étais à la Paris Creator Week.\n\nEt je le redis : le business du média et de la création de contenu se joue en grande partie à Paris. Les marques, les agences, les plate"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_une-vid%C3%A9o-youtube-par-semaine-ce-nest-pas-share-7529321792558108672-Y_Kw",
+        "publishedAt": "2026-11-19T23:16:43.380Z",
+        "title": "Une vidéo youtube par semaine ce nest pas",
+        "type": null,
+        "impressions": 672,
+        "engagements": 20,
+        "rate": 2.98,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "Une vidéo YouTube par semaine, ce n’est pas assez.\n\nJ’ai trop de sujets à traiter pour me limiter à 52 vidéos par an. Et soyons honnêtes : comment rattraper les concurrents sans en faire plus ?\n\nDepuis plusieurs semaines, je publie 2 vidéos par semaine. Ça représente des dizaines"
+      },
+      {
         "url": "https://www.linkedin.com/posts/plunianalexandre_2025-a-%C3%A9t%C3%A9-ma-meilleure-ann%C3%A9e-depuis-que-share-7414087353633234944-hWvd",
         "publishedAt": "2026-01-05T23:36:12.188Z",
         "title": "2025 a été ma meilleure année depuis que",
         "type": null,
-        "impressions": 1013,
+        "impressions": 1023,
         "engagements": 30,
-        "rate": 2.96,
+        "rate": 2.93,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -660,9 +676,9 @@
         "publishedAt": "2026-10-30T11:48:00.779Z",
         "title": "Jai sous estimé le travail que ça demandait",
         "type": null,
-        "impressions": 796,
+        "impressions": 814,
         "engagements": 21,
-        "rate": 2.64,
+        "rate": 2.58,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -670,22 +686,6 @@
         "followersGained": null,
         "angle": null,
         "text": "J’ai sous-estimé le travail que ça demandait de lancer un SaaS seul.\n\nIl y a un mois, je lançais 21m2.fr.\n\n21m2 aide les investisseurs à :\n\n1. Trouver des biens rentables sur le marché\n2. Automatiser leur gestion locative\n\nBilan après 30 jours :\n→ 71 inscrits\n→ 4 utilisateurs pay"
-      },
-      {
-        "url": "https://www.linkedin.com/posts/plunianalexandre_mon-plus-gros-point-faible-sur-youtube-share-7525338605247066112-ArII",
-        "publishedAt": "2026-11-08T23:28:57.521Z",
-        "title": "Mon plus gros point faible sur youtube",
-        "type": "Image",
-        "impressions": 391,
-        "engagements": 10,
-        "rate": 2.56,
-        "reactions": 7,
-        "comments": 3,
-        "reposts": 0,
-        "membersReached": 241,
-        "followersGained": 0,
-        "angle": null,
-        "text": "Mon plus gros point faible sur YouTube ?\n\nC'est la durée moyenne de visionnage. Pendant presque deux ans, j'ai plafonné autour de 3 min 30.\n\nPeu importe le sujet, peu importe le travail mis dans la vidéo.. j'étais incapable de faire rester la personne sur la vidéo.\n\nEt c'est frus"
       },
       {
         "url": "https://www.linkedin.com/posts/plunianalexandre_mon-objectif-1-million-deuros-de-cr%C3%A9dits-ugcPost-7488536409528623105-tyr5",
@@ -725,7 +725,7 @@
         "scope": "audience",
         "category": "Entreprise",
         "value": "NAVAL GROUP",
-        "percent": 2
+        "percent": 1
       },
       {
         "scope": "audience",
@@ -754,25 +754,25 @@
       {
         "scope": "audience",
         "category": "Lieu",
-        "value": "Nantes et périphérie",
-        "percent": 3
-      },
-      {
-        "scope": "audience",
-        "category": "Lieu",
         "value": "Bordeaux et périphérie",
         "percent": 3
       },
       {
         "scope": "audience",
         "category": "Lieu",
-        "value": "Rennes et périphérie",
-        "percent": 2
+        "value": "Nantes et périphérie",
+        "percent": 3
       },
       {
         "scope": "audience",
         "category": "Lieu",
         "value": "Toulouse et périphérie",
+        "percent": 2
+      },
+      {
+        "scope": "audience",
+        "category": "Lieu",
+        "value": "Rennes et périphérie",
         "percent": 2
       },
       {
@@ -790,14 +790,14 @@
       {
         "scope": "audience",
         "category": "Lieu",
-        "value": "Vannes",
+        "value": "Nice et périphérie",
         "percent": 1
       },
       {
         "scope": "audience",
         "category": "Taille de l’entreprise",
         "value": "2 - 10 employés",
-        "percent": 29
+        "percent": 28
       },
       {
         "scope": "audience",
@@ -809,7 +809,7 @@
         "scope": "audience",
         "category": "Taille de l’entreprise",
         "value": "Plus de 10 001 employés",
-        "percent": 8
+        "percent": 9
       },
       {
         "scope": "audience",
@@ -820,13 +820,13 @@
       {
         "scope": "audience",
         "category": "Taille de l’entreprise",
-        "value": "0 - 1 employés",
+        "value": "1 001 - 5 000 employés",
         "percent": 7
       },
       {
         "scope": "audience",
         "category": "Taille de l’entreprise",
-        "value": "1 001 - 5 000 employés",
+        "value": "0 - 1 employés",
         "percent": 7
       },
       {
@@ -887,13 +887,13 @@
         "scope": "audience",
         "category": "Niveau hiérarchique",
         "value": "Manager",
-        "percent": 4
+        "percent": 5
       },
       {
         "scope": "audience",
         "category": "Niveau hiérarchique",
         "value": "VP",
-        "percent": 2
+        "percent": 1
       },
       {
         "scope": "audience",
@@ -905,19 +905,19 @@
         "scope": "audience",
         "category": "Poste",
         "value": "Fondateur",
-        "percent": 10
+        "percent": 11
       },
       {
         "scope": "audience",
         "category": "Poste",
         "value": "Co-fondateur",
-        "percent": 9
+        "percent": 8
       },
       {
         "scope": "audience",
         "category": "Poste",
         "value": "PDG",
-        "percent": 5
+        "percent": 4
       },
       {
         "scope": "audience",
@@ -928,19 +928,25 @@
       {
         "scope": "audience",
         "category": "Poste",
-        "value": "Responsable de projet",
-        "percent": 0.5
-      },
-      {
-        "scope": "audience",
-        "category": "Poste",
-        "value": "Membre du conseil",
-        "percent": 0.5
-      },
-      {
-        "scope": "audience",
-        "category": "Poste",
         "value": "Entrepreneur",
+        "percent": 0.5
+      },
+      {
+        "scope": "audience",
+        "category": "Poste",
+        "value": "Développement commercial",
+        "percent": 0.5
+      },
+      {
+        "scope": "audience",
+        "category": "Poste",
+        "value": "Gestionnaire d'affaires",
+        "percent": 0.5
+      },
+      {
+        "scope": "audience",
+        "category": "Poste",
+        "value": "Responsable de projet",
         "percent": 0.5
       },
       {
@@ -953,12 +959,6 @@
         "scope": "audience",
         "category": "Poste",
         "value": "Procureur",
-        "percent": 0.5
-      },
-      {
-        "scope": "audience",
-        "category": "Poste",
-        "value": "Développement commercial",
         "percent": 0.5
       },
       {
@@ -977,7 +977,7 @@
         "scope": "audience",
         "category": "Secteur",
         "value": "Technologie, information et Internet",
-        "percent": 7
+        "percent": 8
       },
       {
         "scope": "audience",
@@ -1012,13 +1012,13 @@
       {
         "scope": "audience",
         "category": "Secteur",
-        "value": "Commerce de détail",
+        "value": "Services bancaires",
         "percent": 2
       },
       {
         "scope": "audience",
         "category": "Secteur",
-        "value": "Services bancaires",
+        "value": "Fabrication de machines industrielles",
         "percent": 2
       },
       {
@@ -1030,7 +1030,7 @@
       {
         "scope": "contenu",
         "category": "Entreprise",
-        "value": "LCL",
+        "value": "Safran",
         "percent": 0.5
       },
       {
@@ -1042,7 +1042,13 @@
       {
         "scope": "contenu",
         "category": "Entreprise",
-        "value": "Deloitte",
+        "value": "Thales",
+        "percent": 0.5
+      },
+      {
+        "scope": "contenu",
+        "category": "Entreprise",
+        "value": "TotalEnergies",
         "percent": 0.5
       },
       {
@@ -1054,32 +1060,32 @@
       {
         "scope": "contenu",
         "category": "Entreprise",
-        "value": "Safran",
+        "value": "EDF",
         "percent": 0.5
       },
       {
         "scope": "contenu",
         "category": "Entreprise",
-        "value": "Crédit Agricole CIB",
-        "percent": 0.5
-      },
-      {
-        "scope": "contenu",
-        "category": "Entreprise",
-        "value": "NAVAL GROUP",
+        "value": "LCL",
         "percent": 0.5
       },
       {
         "scope": "contenu",
         "category": "Lieu",
         "value": "Paris et périphérie",
-        "percent": 44
+        "percent": 40
       },
       {
         "scope": "contenu",
         "category": "Lieu",
         "value": "Lyon et périphérie",
         "percent": 5
+      },
+      {
+        "scope": "contenu",
+        "category": "Lieu",
+        "value": "Toulouse et périphérie",
+        "percent": 2
       },
       {
         "scope": "contenu",
@@ -1102,7 +1108,7 @@
       {
         "scope": "contenu",
         "category": "Lieu",
-        "value": "Toulouse et périphérie",
+        "value": "Bruxelles et périphérie",
         "percent": 2
       },
       {
@@ -1114,37 +1120,31 @@
       {
         "scope": "contenu",
         "category": "Lieu",
-        "value": "Bruxelles et périphérie",
-        "percent": 2
-      },
-      {
-        "scope": "contenu",
-        "category": "Lieu",
-        "value": "Rennes et périphérie",
+        "value": "Genève et périphérie",
         "percent": 2
       },
       {
         "scope": "contenu",
         "category": "Taille de l’entreprise",
         "value": "Plus de 10 001 employés",
-        "percent": 17
+        "percent": 18
       },
       {
         "scope": "contenu",
         "category": "Taille de l’entreprise",
         "value": "11 - 50 employés",
-        "percent": 14
-      },
-      {
-        "scope": "contenu",
-        "category": "Taille de l’entreprise",
-        "value": "2 - 10 employés",
-        "percent": 14
+        "percent": 13
       },
       {
         "scope": "contenu",
         "category": "Taille de l’entreprise",
         "value": "1 001 - 5 000 employés",
+        "percent": 13
+      },
+      {
+        "scope": "contenu",
+        "category": "Taille de l’entreprise",
+        "value": "2 - 10 employés",
         "percent": 12
       },
       {
@@ -1157,7 +1157,7 @@
         "scope": "contenu",
         "category": "Taille de l’entreprise",
         "value": "201 - 500 employés",
-        "percent": 6
+        "percent": 7
       },
       {
         "scope": "contenu",
@@ -1169,25 +1169,25 @@
         "scope": "contenu",
         "category": "Taille de l’entreprise",
         "value": "5 001 - 10 000 employés",
-        "percent": 4
+        "percent": 5
       },
       {
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "Expérimenté",
-        "percent": 31
+        "percent": 32
       },
       {
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "Premier emploi",
-        "percent": 18
+        "percent": 21
       },
       {
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "Directeur",
-        "percent": 12
+        "percent": 11
       },
       {
         "scope": "contenu",
@@ -1199,13 +1199,13 @@
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "PDG",
-        "percent": 8
+        "percent": 6
       },
       {
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "Propriétaire",
-        "percent": 6
+        "percent": 5
       },
       {
         "scope": "contenu",
@@ -1217,25 +1217,25 @@
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "Partenaire",
-        "percent": 3
+        "percent": 2
       },
       {
         "scope": "contenu",
         "category": "Niveau hiérarchique",
         "value": "Stagiaire",
-        "percent": 1
-      },
-      {
-        "scope": "contenu",
-        "category": "Poste",
-        "value": "Co-fondateur",
-        "percent": 4
+        "percent": 2
       },
       {
         "scope": "contenu",
         "category": "Poste",
         "value": "Fondateur",
-        "percent": 4
+        "percent": 3
+      },
+      {
+        "scope": "contenu",
+        "category": "Poste",
+        "value": "Co-fondateur",
+        "percent": 3
       },
       {
         "scope": "contenu",
@@ -1246,19 +1246,13 @@
       {
         "scope": "contenu",
         "category": "Poste",
+        "value": "Ingénieur logiciel",
+        "percent": 1
+      },
+      {
+        "scope": "contenu",
+        "category": "Poste",
         "value": "Président",
-        "percent": 1
-      },
-      {
-        "scope": "contenu",
-        "category": "Poste",
-        "value": "Directeur général",
-        "percent": 1
-      },
-      {
-        "scope": "contenu",
-        "category": "Poste",
-        "value": "Gestionnaire d'affaires",
         "percent": 1
       },
       {
@@ -1270,26 +1264,26 @@
       {
         "scope": "contenu",
         "category": "Poste",
-        "value": "Ingénieur logiciel",
+        "value": "Gestionnaire d'affaires",
+        "percent": 1
+      },
+      {
+        "scope": "contenu",
+        "category": "Poste",
+        "value": "Directeur général",
         "percent": 0.5
       },
       {
         "scope": "contenu",
         "category": "Secteur",
         "value": "Services financiers",
-        "percent": 10
+        "percent": 9
       },
       {
         "scope": "contenu",
         "category": "Secteur",
         "value": "Services et conseil en informatique",
-        "percent": 6
-      },
-      {
-        "scope": "contenu",
-        "category": "Secteur",
-        "value": "Services bancaires",
-        "percent": 6
+        "percent": 7
       },
       {
         "scope": "contenu",
@@ -1300,13 +1294,19 @@
       {
         "scope": "contenu",
         "category": "Secteur",
-        "value": "Technologie, information et Internet",
-        "percent": 5
+        "value": "Services bancaires",
+        "percent": 4
       },
       {
         "scope": "contenu",
         "category": "Secteur",
         "value": "Développement de logiciels",
+        "percent": 4
+      },
+      {
+        "scope": "contenu",
+        "category": "Secteur",
+        "value": "Technologie, information et Internet",
         "percent": 4
       },
       {
@@ -1318,19 +1318,19 @@
       {
         "scope": "contenu",
         "category": "Secteur",
-        "value": "Assurances",
-        "percent": 2
-      },
-      {
-        "scope": "contenu",
-        "category": "Secteur",
         "value": "Construction",
         "percent": 2
       },
       {
         "scope": "contenu",
         "category": "Secteur",
-        "value": "Commerce de détail",
+        "value": "Enseignement supérieur",
+        "percent": 2
+      },
+      {
+        "scope": "contenu",
+        "category": "Secteur",
+        "value": "Assurances",
         "percent": 2
       }
     ],
@@ -1340,2566 +1340,2944 @@
         43,
         1,
         0,
-        16
+        -43
       ],
       [
         "2025-11-11",
         17,
         0,
         0,
-        16
+        -43
       ],
       [
         "2025-11-12",
         25,
         0,
         2,
-        18
+        -41
       ],
       [
         "2025-11-13",
         3,
         0,
         0,
-        18
+        -41
       ],
       [
         "2025-11-14",
         3,
         0,
         0,
-        18
+        -41
       ],
       [
         "2025-11-15",
         42,
         5,
         0,
-        18
+        -41
       ],
       [
         "2025-11-16",
         26,
         0,
         0,
-        18
+        -41
       ],
       [
         "2025-11-17",
         4,
         0,
         0,
-        18
+        -41
       ],
       [
         "2025-11-18",
         22,
         0,
         1,
-        19
+        -40
       ],
       [
         "2025-11-19",
         6,
         0,
         0,
-        19
+        -40
       ],
       [
         "2025-11-20",
         5,
         0,
         0,
-        19
+        -40
       ],
       [
         "2025-11-21",
         0,
         0,
         1,
-        20
+        -39
       ],
       [
         "2025-11-22",
         4,
         0,
         1,
-        21
+        -38
       ],
       [
         "2025-11-23",
         13,
         0,
         0,
-        21
+        -38
       ],
       [
         "2025-11-24",
         14,
         0,
         0,
-        21
+        -38
       ],
       [
         "2025-11-25",
         8,
         0,
         2,
-        23
+        -36
       ],
       [
         "2025-11-26",
         3,
         0,
         0,
-        23
+        -36
       ],
       [
         "2025-11-27",
         11,
         0,
         0,
-        23
+        -36
       ],
       [
         "2025-11-28",
         9,
         0,
         0,
-        23
+        -36
       ],
       [
         "2025-11-29",
         1,
         0,
         0,
-        23
+        -36
       ],
       [
         "2025-11-30",
         2,
         0,
         0,
-        23
+        -36
       ],
       [
         "2025-12-01",
         7,
         0,
         2,
-        25
+        -34
       ],
       [
         "2025-12-02",
         3,
         0,
         0,
-        25
+        -34
       ],
       [
         "2025-12-03",
         2,
         0,
         1,
-        26
+        -33
       ],
       [
         "2025-12-04",
         3,
         0,
         0,
-        26
+        -33
       ],
       [
         "2025-12-05",
         2,
         0,
         0,
-        26
+        -33
       ],
       [
         "2025-12-06",
         0,
         0,
         0,
-        26
+        -33
       ],
       [
         "2025-12-07",
         2,
         0,
         0,
-        26
+        -33
       ],
       [
         "2025-12-08",
         0,
         0,
         0,
-        26
+        -33
       ],
       [
         "2025-12-09",
         3,
         0,
         2,
-        28
+        -31
       ],
       [
         "2025-12-10",
         1,
         0,
         2,
-        30
+        -29
       ],
       [
         "2025-12-11",
         3,
         0,
         0,
-        30
+        -29
       ],
       [
         "2025-12-12",
         1,
         0,
         1,
-        31
+        -28
       ],
       [
         "2025-12-13",
         40,
         0,
         0,
-        31
+        -28
       ],
       [
         "2025-12-14",
         13,
         0,
         1,
-        32
+        -27
       ],
       [
         "2025-12-15",
         4,
         0,
         0,
-        32
+        -27
       ],
       [
         "2025-12-16",
         7,
         0,
         1,
-        33
+        -26
       ],
       [
         "2025-12-17",
         3,
         0,
         0,
-        33
+        -26
       ],
       [
         "2025-12-18",
         1,
         0,
         0,
-        33
+        -26
       ],
       [
         "2025-12-19",
         1,
         0,
         0,
-        33
+        -26
       ],
       [
         "2025-12-20",
         1,
         0,
         0,
-        33
+        -26
       ],
       [
         "2025-12-21",
         1,
         0,
         0,
-        33
+        -26
       ],
       [
         "2025-12-22",
         3,
         0,
         0,
-        33
+        -26
       ],
       [
         "2025-12-23",
         2,
         0,
         2,
-        35
+        -24
       ],
       [
         "2025-12-24",
         2,
         0,
         1,
-        36
+        -23
       ],
       [
         "2025-12-25",
         0,
         0,
         0,
-        36
+        -23
       ],
       [
         "2025-12-26",
         54,
         0,
         2,
-        38
+        -21
       ],
       [
         "2025-12-27",
         58,
         0,
         1,
-        39
+        -20
       ],
       [
         "2025-12-28",
         0,
         0,
         0,
-        39
+        -20
       ],
       [
         "2025-12-29",
         3,
         0,
         0,
-        39
+        -20
       ],
       [
         "2025-12-30",
         1,
         0,
         4,
-        43
+        -16
       ],
       [
         "2025-12-31",
         2,
         0,
         2,
-        45
+        -14
       ],
       [
         "2026-01-01",
         8,
         0,
         2,
-        47
+        -12
       ],
       [
         "2026-01-02",
         3,
         0,
         0,
-        47
+        -12
       ],
       [
         "2026-01-03",
         1,
         0,
         0,
-        47
+        -12
       ],
       [
         "2026-01-04",
         218,
         0,
         0,
-        47
+        -12
       ],
       [
         "2026-01-05",
         16,
         0,
         4,
-        51
+        -8
       ],
       [
         "2026-01-06",
         391,
         19,
         1,
-        52
+        -7
       ],
       [
         "2026-01-07",
         104,
         5,
         0,
-        52
+        -7
       ],
       [
         "2026-01-08",
         2076,
         34,
         14,
-        66
+        7
       ],
       [
         "2026-01-09",
         718,
         6,
         8,
-        74
+        15
       ],
       [
         "2026-01-10",
         1284,
         14,
         0,
-        74
+        15
       ],
       [
         "2026-01-11",
         741,
         5,
         2,
-        76
+        17
       ],
       [
         "2026-01-12",
         941,
         10,
         0,
-        76
+        17
       ],
       [
         "2026-01-13",
         483,
         1,
         3,
-        79
+        20
       ],
       [
         "2026-01-14",
         901,
         10,
         5,
-        84
+        25
       ],
       [
         "2026-01-15",
         386,
         5,
         2,
-        86
+        27
       ],
       [
         "2026-01-16",
         446,
         7,
         0,
-        86
+        27
       ],
       [
         "2026-01-17",
         255,
         2,
         5,
-        91
+        32
       ],
       [
         "2026-01-18",
         692,
         9,
         0,
-        91
+        32
       ],
       [
         "2026-01-19",
         1509,
         7,
         2,
-        93
+        34
       ],
       [
         "2026-01-20",
         485,
         4,
         0,
-        93
+        34
       ],
       [
         "2026-01-21",
         1928,
         21,
         7,
-        100
+        41
       ],
       [
         "2026-01-22",
         9425,
         3,
         2,
-        102
+        43
       ],
       [
         "2026-01-23",
         4871,
         3,
         5,
-        107
+        48
       ],
       [
         "2026-01-24",
         2352,
         4,
         0,
-        107
+        48
       ],
       [
         "2026-01-25",
         1376,
         2,
         0,
-        107
+        48
       ],
       [
         "2026-01-26",
         437,
         0,
         1,
-        108
+        49
       ],
       [
         "2026-01-27",
         334,
         2,
         0,
-        108
+        49
       ],
       [
         "2026-01-28",
         335,
         3,
         3,
-        111
+        52
       ],
       [
         "2026-01-29",
         175,
         1,
         0,
-        111
+        52
       ],
       [
         "2026-01-30",
         362,
         8,
         1,
-        112
+        53
       ],
       [
         "2026-01-31",
         204,
         4,
         0,
-        112
+        53
       ],
       [
         "2026-02-01",
         165,
         2,
         0,
-        112
+        53
       ],
       [
         "2026-02-02",
         249,
         2,
         3,
-        115
+        56
       ],
       [
         "2026-02-03",
         4179,
         22,
         5,
-        120
+        61
       ],
       [
         "2026-02-04",
         2467,
         18,
         0,
-        120
+        61
       ],
       [
         "2026-02-05",
         1757,
         11,
         1,
-        121
+        62
       ],
       [
         "2026-02-06",
         746,
         2,
         1,
-        122
+        63
       ],
       [
         "2026-02-07",
         459,
         2,
         1,
-        123
+        64
       ],
       [
         "2026-02-08",
         670,
         -5,
         0,
-        123
+        64
       ],
       [
         "2026-02-09",
         1617,
         15,
         3,
-        126
+        67
       ],
       [
         "2026-02-10",
         573,
         1,
         1,
-        127
+        68
       ],
       [
         "2026-02-11",
         840,
         15,
         0,
-        127
+        68
       ],
       [
         "2026-02-12",
         670,
         3,
         1,
-        128
+        69
       ],
       [
         "2026-02-13",
         548,
         7,
         0,
-        128
+        69
       ],
       [
         "2026-02-14",
         295,
         3,
         0,
-        128
+        69
       ],
       [
         "2026-02-15",
         173,
         1,
         0,
-        128
+        69
       ],
       [
         "2026-02-16",
         130,
         1,
         1,
-        129
+        70
       ],
       [
         "2026-02-17",
         387,
         17,
         5,
-        134
+        75
       ],
       [
         "2026-02-18",
         306,
         8,
         0,
-        134
+        75
       ],
       [
         "2026-02-19",
         116,
         0,
         0,
-        134
+        75
       ],
       [
         "2026-02-20",
         113,
         1,
         2,
-        136
+        77
       ],
       [
         "2026-02-21",
         75,
         0,
         0,
-        136
+        77
       ],
       [
         "2026-02-22",
         59,
         0,
         0,
-        136
+        77
       ],
       [
         "2026-02-23",
         99,
         1,
         0,
-        136
+        77
       ],
       [
         "2026-02-24",
         87,
         1,
         0,
-        136
+        77
       ],
       [
         "2026-02-25",
         224,
         9,
         2,
-        138
+        79
       ],
       [
         "2026-02-26",
         313,
         5,
         1,
-        139
+        80
       ],
       [
         "2026-02-27",
         190,
         2,
         2,
-        141
+        82
       ],
       [
         "2026-02-28",
         54,
         0,
         0,
-        141
+        82
       ],
       [
         "2026-03-01",
         32,
         0,
         0,
-        141
+        82
       ],
       [
         "2026-03-02",
         50,
         0,
         0,
-        141
+        82
       ],
       [
         "2026-03-03",
         51,
         2,
         0,
-        141
+        82
       ],
       [
         "2026-03-04",
         16,
         44,
         0,
-        141
+        82
       ],
       [
         "2026-03-05",
         37,
         0,
         0,
-        141
+        82
       ],
       [
         "2026-03-06",
         14,
         0,
         0,
-        141
+        82
       ],
       [
         "2026-03-07",
         35,
         1,
         0,
-        141
+        82
       ],
       [
         "2026-03-08",
         13,
         0,
         0,
-        141
+        82
       ],
       [
         "2026-03-09",
         257,
         3,
         2,
-        143
+        84
       ],
       [
         "2026-03-10",
         115,
         0,
         0,
-        143
+        84
       ],
       [
         "2026-03-11",
         41,
         0,
         0,
-        143
+        84
       ],
       [
         "2026-03-12",
         39,
         0,
         0,
-        143
+        84
       ],
       [
         "2026-03-13",
         15,
         0,
         0,
-        143
+        84
       ],
       [
         "2026-03-14",
         2,
         0,
         2,
-        145
+        86
       ],
       [
         "2026-03-15",
         2,
         0,
         3,
-        148
+        89
       ],
       [
         "2026-03-16",
         11,
         0,
         0,
-        148
+        89
       ],
       [
         "2026-03-17",
         8,
         0,
         5,
-        153
+        94
       ],
       [
         "2026-03-18",
         5,
         0,
         0,
-        153
+        94
       ],
       [
         "2026-03-19",
         15,
         0,
         3,
-        156
+        97
       ],
       [
         "2026-03-20",
         14,
         0,
         2,
-        158
+        99
       ],
       [
         "2026-03-21",
         0,
         0,
         0,
-        158
+        99
       ],
       [
         "2026-03-22",
         2,
         0,
         0,
-        158
+        99
       ],
       [
         "2026-03-23",
         8,
         0,
         3,
-        161
+        102
       ],
       [
         "2026-03-24",
         6,
         0,
         2,
-        163
+        104
       ],
       [
         "2026-03-25",
         17,
         1,
         2,
-        165
+        106
       ],
       [
         "2026-03-26",
         9,
         0,
         1,
-        166
+        107
       ],
       [
         "2026-03-27",
         6,
         0,
         0,
-        166
+        107
       ],
       [
         "2026-03-28",
         1,
         0,
         0,
-        166
+        107
       ],
       [
         "2026-03-29",
         0,
         0,
         0,
-        166
+        107
       ],
       [
         "2026-03-30",
         2,
         0,
         4,
-        170
+        111
       ],
       [
         "2026-03-31",
         4,
         0,
         0,
-        170
+        111
       ],
       [
         "2026-04-01",
         699,
         30,
         3,
-        173
+        114
       ],
       [
         "2026-04-02",
         122,
         3,
         0,
-        173
+        114
       ],
       [
         "2026-04-03",
         57,
         1,
         0,
-        173
+        114
       ],
       [
         "2026-04-04",
         40,
         0,
         0,
-        173
+        114
       ],
       [
         "2026-04-05",
         593,
         10,
         2,
-        175
+        116
       ],
       [
         "2026-04-06",
         37069,
         455,
         169,
-        344
+        285
       ],
       [
         "2026-04-07",
         47956,
         476,
         149,
-        493
+        434
       ],
       [
         "2026-04-08",
         13105,
         98,
         61,
-        554
+        495
       ],
       [
         "2026-04-09",
         10329,
         101,
         33,
-        587
+        528
       ],
       [
         "2026-04-10",
         17579,
         77,
         50,
-        637
+        578
       ],
       [
         "2026-04-11",
         27143,
         90,
         63,
-        700
+        641
       ],
       [
         "2026-04-12",
         16208,
         101,
         37,
-        737
+        678
       ],
       [
         "2026-04-13",
         12151,
         63,
         16,
-        753
+        694
       ],
       [
         "2026-04-14",
         4807,
         20,
         6,
-        759
+        700
       ],
       [
         "2026-04-15",
         4420,
         32,
         11,
-        770
+        711
       ],
       [
         "2026-04-16",
         15962,
         27,
         11,
-        781
+        722
       ],
       [
         "2026-04-17",
         12321,
         28,
         3,
-        784
+        725
       ],
       [
         "2026-04-18",
         4719,
         10,
         4,
-        788
+        729
       ],
       [
         "2026-04-19",
         11343,
         26,
         8,
-        796
+        737
       ],
       [
         "2026-04-20",
         6870,
         13,
         5,
-        801
+        742
       ],
       [
         "2026-04-21",
         609,
         6,
         6,
-        807
+        748
       ],
       [
         "2026-04-22",
         472,
         6,
         6,
-        813
+        754
       ],
       [
         "2026-04-23",
         333,
         0,
         2,
-        815
+        756
       ],
       [
         "2026-04-24",
         175,
         1,
         13,
-        828
+        769
       ],
       [
         "2026-04-25",
         1509,
         21,
         3,
-        831
+        772
       ],
       [
         "2026-04-26",
         2144,
         17,
         8,
-        839
+        780
       ],
       [
         "2026-04-27",
         663,
         7,
         1,
-        840
+        781
       ],
       [
         "2026-04-28",
         186,
         41,
         3,
-        843
+        784
       ],
       [
         "2026-04-29",
         97,
         13,
         5,
-        848
+        789
       ],
       [
         "2026-04-30",
         51,
         1,
         4,
-        852
+        793
       ],
       [
         "2026-05-01",
         38,
         0,
         8,
-        860
+        801
       ],
       [
         "2026-05-02",
         841,
         5,
         4,
-        864
+        805
       ],
       [
         "2026-05-03",
         478,
         0,
         4,
-        868
+        809
       ],
       [
         "2026-05-04",
         210,
         4,
         5,
-        873
+        814
       ],
       [
         "2026-05-05",
         75,
         0,
         1,
-        874
+        815
       ],
       [
         "2026-05-06",
         57,
         21,
         2,
-        876
+        817
       ],
       [
         "2026-05-07",
         140,
         2,
         4,
-        880
+        821
       ],
       [
         "2026-05-08",
         242,
         5,
         4,
-        884
+        825
       ],
       [
         "2026-05-09",
         57,
         4,
         2,
-        886
+        827
       ],
       [
         "2026-05-10",
         43,
         0,
         0,
-        886
+        827
       ],
       [
         "2026-05-11",
         53,
         0,
         8,
-        894
+        835
       ],
       [
         "2026-05-12",
         44,
         0,
         0,
-        894
+        835
       ],
       [
         "2026-05-13",
         11,
         0,
         4,
-        898
+        839
       ],
       [
         "2026-05-14",
         41,
         0,
         0,
-        898
+        839
       ],
       [
         "2026-05-15",
         34,
         2,
         2,
-        900
+        841
       ],
       [
         "2026-05-16",
         23,
         1,
         0,
-        900
+        841
       ],
       [
         "2026-05-17",
         20,
         0,
         0,
-        900
+        841
       ],
       [
         "2026-05-18",
         29,
         0,
         0,
-        900
+        841
       ],
       [
         "2026-05-19",
         82,
         0,
         4,
-        904
+        845
       ],
       [
         "2026-05-20",
         13,
         0,
         4,
-        908
+        849
       ],
       [
         "2026-05-21",
         19,
         0,
         1,
-        909
+        850
       ],
       [
         "2026-05-22",
         12,
         1,
         1,
-        910
+        851
       ],
       [
         "2026-05-23",
         38,
         0,
         2,
-        912
+        853
       ],
       [
         "2026-05-24",
         9,
         1,
         0,
-        912
+        853
       ],
       [
         "2026-05-25",
         14,
         0,
         1,
-        913
+        854
       ],
       [
         "2026-05-26",
         13,
         0,
         4,
-        917
+        858
       ],
       [
         "2026-05-27",
         30,
         0,
         7,
-        924
+        865
       ],
       [
         "2026-05-28",
         12,
         -1,
         5,
-        929
+        870
       ],
       [
         "2026-05-29",
         10,
         0,
         0,
-        929
+        870
       ],
       [
         "2026-05-30",
         16,
         0,
         2,
-        931
+        872
       ],
       [
         "2026-05-31",
         3,
         0,
         0,
-        931
+        872
       ],
       [
         "2026-06-01",
         6,
         0,
         1,
-        932
+        873
       ],
       [
         "2026-06-02",
         5,
         0,
         0,
-        932
+        873
       ],
       [
         "2026-06-03",
         14,
         0,
         8,
-        940
+        881
       ],
       [
         "2026-06-04",
         5,
         -1,
         0,
-        940
+        881
       ],
       [
         "2026-06-05",
         19,
         0,
         0,
-        940
+        881
       ],
       [
         "2026-06-06",
         11,
         0,
         0,
-        940
+        881
       ],
       [
         "2026-06-07",
         295,
         1,
         0,
-        940
+        881
       ],
       [
         "2026-06-08",
         332,
         2,
         2,
-        942
+        883
       ],
       [
         "2026-06-09",
         68,
         0,
         0,
-        942
+        883
       ],
       [
         "2026-06-10",
         34,
         0,
         1,
-        943
+        884
       ],
       [
         "2026-06-11",
         44,
         0,
         0,
-        943
+        884
       ],
       [
         "2026-06-12",
         23,
         1,
         0,
-        943
+        884
       ],
       [
         "2026-06-13",
         7,
         0,
         0,
-        943
+        884
       ],
       [
         "2026-06-14",
         212,
         1,
         0,
-        943
+        884
       ],
       [
         "2026-06-15",
         59,
         1,
         1,
-        944
+        885
       ],
       [
         "2026-06-16",
         15,
         0,
         3,
-        947
+        888
       ],
       [
         "2026-06-17",
         10,
         0,
         0,
-        947
+        888
       ],
       [
         "2026-06-18",
         22,
         0,
         2,
-        949
+        890
       ],
       [
         "2026-06-19",
         18,
         0,
         0,
-        949
+        890
       ],
       [
         "2026-06-20",
         6,
         0,
         1,
-        950
+        891
       ],
       [
         "2026-06-21",
         13,
         0,
         0,
-        950
+        891
       ],
       [
         "2026-06-22",
         26,
         0,
         3,
-        953
+        894
       ],
       [
         "2026-06-23",
         19,
         0,
         0,
-        953
+        894
       ],
       [
         "2026-06-24",
         12,
         0,
         6,
-        959
+        900
       ],
       [
         "2026-06-25",
         4,
         -1,
         0,
-        959
+        900
       ],
       [
         "2026-06-26",
         9,
         0,
         0,
-        959
+        900
       ],
       [
         "2026-06-27",
         7,
         0,
         0,
-        959
+        900
       ],
       [
         "2026-06-28",
         15,
         0,
         0,
-        959
+        900
       ],
       [
         "2026-06-29",
         11,
         0,
         0,
-        959
+        900
       ],
       [
         "2026-06-30",
         13,
         0,
         2,
-        961
+        902
       ],
       [
         "2026-07-01",
         11,
         0,
         2,
-        963
+        904
       ],
       [
         "2026-07-02",
         5,
         0,
         0,
-        963
+        904
       ],
       [
         "2026-07-03",
         5,
         0,
         0,
-        963
+        904
       ],
       [
         "2026-07-04",
         2,
         0,
         0,
-        963
+        904
       ],
       [
         "2026-07-05",
         1,
         0,
         0,
-        963
+        904
       ],
       [
         "2026-07-06",
         3,
         0,
         4,
-        967
+        908
       ],
       [
         "2026-07-07",
         12,
         0,
         2,
-        969
+        910
       ],
       [
         "2026-07-08",
         7,
         0,
         0,
-        969
+        910
       ],
       [
         "2026-07-09",
         10,
         0,
         1,
-        970
+        911
       ],
       [
         "2026-07-10",
         2,
         0,
         0,
-        970
+        911
       ],
       [
         "2026-07-11",
         8,
         0,
         2,
-        972
+        913
       ],
       [
         "2026-07-12",
         15,
         0,
         4,
-        976
+        917
       ],
       [
         "2026-07-13",
         10,
         0,
         2,
-        978
+        919
       ],
       [
         "2026-07-14",
         2,
         0,
         0,
-        978
+        919
       ],
       [
         "2026-07-15",
         5,
         0,
         0,
-        978
+        919
       ],
       [
         "2026-07-16",
         10,
         0,
         1,
-        979
+        920
       ],
       [
         "2026-07-17",
         10,
         0,
         3,
-        982
+        923
       ],
       [
         "2026-07-18",
         0,
         0,
         1,
-        983
+        924
       ],
       [
         "2026-07-19",
         4,
         0,
         0,
-        983
+        924
       ],
       [
         "2026-07-20",
         32,
         0,
         4,
-        987
+        928
       ],
       [
         "2026-07-21",
         2,
         0,
         2,
-        989
+        930
       ],
       [
         "2026-07-22",
         3,
         0,
         0,
-        989
+        930
       ],
       [
         "2026-07-23",
         22,
         0,
         0,
-        989
+        930
       ],
       [
         "2026-07-24",
         6,
         0,
         0,
-        989
+        930
       ],
       [
         "2026-07-25",
         8,
         0,
         2,
-        991
+        932
       ],
       [
         "2026-07-26",
         2,
         0,
         0,
-        991
+        932
       ],
       [
         "2026-07-27",
         2,
         0,
         0,
-        991
+        932
       ],
       [
         "2026-07-28",
         1,
         0,
         0,
-        991
+        932
       ],
       [
         "2026-07-29",
         2,
         0,
         0,
-        991
+        932
       ],
       [
         "2026-07-30",
         285,
         7,
         2,
-        993
+        934
       ],
       [
         "2026-07-31",
         279,
         5,
         2,
-        995
+        936
       ],
       [
         "2026-08-01",
         95,
         2,
         0,
-        995
+        936
       ],
       [
         "2026-08-02",
         84,
         8,
         1,
-        996
+        937
       ],
       [
         "2026-08-03",
         90,
         3,
         4,
-        1000
+        941
       ],
       [
         "2026-08-04",
         45,
         0,
         0,
-        1000
+        941
       ],
       [
         "2026-08-05",
         55,
         1,
         0,
-        1000
+        941
       ],
       [
         "2026-08-06",
         44,
         0,
         0,
-        1000
+        941
       ],
       [
         "2026-08-07",
         42,
         0,
         1,
-        1001
+        942
       ],
       [
         "2026-08-08",
         49,
         0,
         1,
-        1002
+        943
       ],
       [
         "2026-08-09",
         183,
         0,
         0,
-        1002
+        943
       ],
       [
         "2026-08-10",
         162,
         6,
         4,
-        1006
+        947
       ],
       [
         "2026-08-11",
         98,
         0,
         0,
-        1006
+        947
       ],
       [
         "2026-08-12",
         62,
         0,
         0,
-        1006
+        947
       ],
       [
         "2026-08-13",
         24,
         0,
         3,
-        1009
+        950
       ],
       [
         "2026-08-14",
         10,
         0,
         2,
-        1011
+        952
       ],
       [
         "2026-08-15",
         51,
         3,
         0,
-        1011
+        952
       ],
       [
         "2026-08-16",
         61,
         3,
         0,
-        1011
+        952
       ],
       [
         "2026-08-17",
         42,
         0,
         0,
-        1011
+        952
       ],
       [
         "2026-08-18",
         53,
         0,
         0,
-        1011
+        952
       ],
       [
         "2026-08-19",
         26,
         3,
         0,
-        1011
+        952
       ],
       [
         "2026-08-20",
         33,
         0,
         0,
-        1011
+        952
       ],
       [
         "2026-08-21",
         32,
         0,
         2,
-        1013
+        954
       ],
       [
         "2026-08-22",
         1491,
         9,
         5,
-        1018
+        959
       ],
       [
         "2026-08-23",
         4264,
         11,
         14,
-        1032
+        973
       ],
       [
         "2026-08-24",
         2364,
         1,
         2,
-        1034
+        975
       ],
       [
         "2026-08-25",
         514,
         5,
         1,
-        1035
+        976
       ],
       [
         "2026-08-26",
         187,
         0,
         0,
-        1035
+        976
       ],
       [
         "2026-08-27",
         36,
         0,
         0,
-        1035
+        976
       ],
       [
         "2026-08-28",
         28,
         0,
         0,
-        1035
+        976
       ],
       [
         "2026-08-29",
         126,
         1,
         0,
-        1035
+        976
       ],
       [
         "2026-08-30",
         44,
         0,
         0,
-        1035
+        976
       ],
       [
         "2026-08-31",
         38,
         1,
         0,
-        1035
+        976
       ],
       [
         "2026-09-01",
         30,
         1,
         0,
-        1035
+        976
       ],
       [
         "2026-09-02",
         56,
         1,
         5,
-        1040
+        981
       ],
       [
         "2026-09-03",
         140,
         0,
         3,
-        1043
+        984
       ],
       [
         "2026-09-04",
         95,
         1,
         2,
-        1045
+        986
       ],
       [
         "2026-09-05",
         151,
         4,
         0,
-        1045
+        986
       ],
       [
         "2026-09-06",
         48,
         1,
         0,
-        1045
+        986
       ],
       [
         "2026-09-07",
         37,
         0,
         0,
-        1045
+        986
       ],
       [
         "2026-09-08",
         42,
         0,
         2,
-        1047
+        988
       ],
       [
         "2026-09-09",
         43,
         1,
         1,
-        1048
+        989
       ],
       [
         "2026-09-10",
         24,
         0,
         0,
-        1048
+        989
       ],
       [
         "2026-09-11",
         20,
         0,
         0,
-        1048
+        989
       ],
       [
         "2026-09-12",
         21,
         0,
         0,
-        1048
+        989
       ],
       [
         "2026-09-13",
         14,
         1,
         2,
-        1050
+        991
       ],
       [
         "2026-09-14",
         218,
         3,
         2,
-        1052
+        993
       ],
       [
         "2026-09-15",
         48,
         -1,
         0,
-        1052
+        993
       ],
       [
         "2026-09-16",
         39,
         0,
         0,
-        1052
+        993
       ],
       [
         "2026-09-17",
         42,
         0,
         2,
-        1054
+        995
       ],
       [
         "2026-09-18",
         5,
         0,
         5,
-        1059
+        1000
       ],
       [
         "2026-09-19",
         4,
         0,
         1,
-        1060
+        1001
       ],
       [
         "2026-09-20",
         12,
         0,
         0,
-        1060
+        1001
       ],
       [
         "2026-09-21",
         5,
         0,
         0,
-        1060
+        1001
       ],
       [
         "2026-09-22",
         22,
         0,
         2,
-        1062
+        1003
       ],
       [
         "2026-09-23",
         184,
         7,
         0,
-        1062
+        1003
       ],
       [
         "2026-09-24",
         114,
         4,
         2,
-        1064
+        1005
       ],
       [
         "2026-09-25",
         65,
         6,
         0,
-        1064
+        1005
       ],
       [
         "2026-09-26",
         141,
         4,
         0,
-        1064
+        1005
       ],
       [
         "2026-09-27",
         58,
         0,
         2,
-        1066
+        1007
       ],
       [
         "2026-09-28",
         136,
         3,
         1,
-        1067
+        1008
       ],
       [
         "2026-09-29",
         181,
         1,
         1,
-        1068
+        1009
       ],
       [
         "2026-09-30",
         136,
         1,
         2,
-        1070
+        1011
       ],
       [
         "2026-10-01",
         81,
         2,
         0,
-        1070
+        1011
       ],
       [
         "2026-10-02",
         20,
         0,
         3,
-        1073
+        1014
       ],
       [
         "2026-10-03",
         18,
         2,
         0,
-        1073
+        1014
       ],
       [
         "2026-10-04",
         5,
         0,
         0,
-        1073
+        1014
       ],
       [
         "2026-10-05",
         35,
         3,
         0,
-        1073
+        1014
       ],
       [
         "2026-10-06",
         16,
         0,
         2,
-        1075
+        1016
       ],
       [
         "2026-10-07",
         22,
         0,
         2,
-        1077
+        1018
       ],
       [
         "2026-10-08",
         18,
         0,
         1,
-        1078
+        1019
       ],
       [
         "2026-10-09",
         18,
         0,
         0,
-        1078
+        1019
       ],
       [
         "2026-10-10",
         26,
         0,
         1,
-        1079
+        1020
       ],
       [
         "2026-10-11",
         6,
         0,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-12",
         13,
         0,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-13",
         1,
         0,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-14",
         15,
         1,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-15",
         178,
         2,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-16",
         299,
         0,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-17",
         169,
         0,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-18",
         120,
         0,
         0,
-        1079
+        1020
       ],
       [
         "2026-10-19",
         203,
         0,
         1,
-        1080
+        1021
       ],
       [
         "2026-10-20",
         39,
         0,
         0,
-        1080
+        1021
       ],
       [
         "2026-10-21",
         24,
         0,
         0,
-        1080
+        1021
       ],
       [
         "2026-10-22",
         14,
         0,
         0,
-        1080
+        1021
       ],
       [
         "2026-10-23",
         9,
         0,
         0,
-        1080
+        1021
       ],
       [
         "2026-10-24",
         10,
         0,
         0,
-        1080
+        1021
       ],
       [
         "2026-10-25",
         4,
         0,
         0,
-        1080
+        1021
       ],
       [
         "2026-10-26",
         2,
         0,
         1,
-        1081
+        1022
       ],
       [
         "2026-10-27",
         6,
         0,
         0,
-        1081
+        1022
       ],
       [
         "2026-10-28",
         637,
         6,
         2,
-        1083
+        1024
       ],
       [
         "2026-10-29",
         229,
         8,
         1,
-        1084
+        1025
       ],
       [
         "2026-10-30",
         510,
         15,
         2,
-        1086
+        1027
       ],
       [
         "2026-10-31",
         486,
         7,
         1,
-        1087
+        1028
       ],
       [
         "2026-11-01",
         1671,
         5,
         1,
-        1088
+        1029
       ],
       [
         "2026-11-02",
         1526,
         21,
         3,
-        1091
+        1032
       ],
       [
         "2026-11-03",
         1801,
         18,
         11,
-        1102
+        1043
       ],
       [
         "2026-11-04",
         567,
         2,
         4,
-        1106
+        1047
       ],
       [
         "2026-11-05",
         414,
         3,
         4,
-        1110
+        1051
       ],
       [
         "2026-11-06",
         603,
         13,
         2,
-        1112
+        1053
       ],
       [
         "2026-11-07",
         485,
         7,
         2,
-        1114
+        1055
       ],
       [
         "2026-11-08",
         904,
         23,
         8,
-        1122
+        1063
       ],
       [
         "2026-11-09",
-        1332,
+        1379,
         16,
         1,
-        1123
+        1064
+      ],
+      [
+        "2026-11-10",
+        1134,
+        24,
+        5,
+        1069
+      ],
+      [
+        "2026-11-11",
+        1237,
+        4,
+        13,
+        1082
+      ],
+      [
+        "2026-11-12",
+        1995,
+        10,
+        7,
+        1089
+      ],
+      [
+        "2026-11-13",
+        738,
+        4,
+        1,
+        1090
+      ],
+      [
+        "2026-11-14",
+        422,
+        5,
+        0,
+        1090
+      ],
+      [
+        "2026-11-15",
+        536,
+        5,
+        3,
+        1093
+      ],
+      [
+        "2026-11-16",
+        625,
+        8,
+        1,
+        1094
+      ],
+      [
+        "2026-11-17",
+        773,
+        10,
+        9,
+        1103
+      ],
+      [
+        "2026-11-18",
+        697,
+        10,
+        2,
+        1105
+      ],
+      [
+        "2026-11-19",
+        1184,
+        6,
+        6,
+        1111
+      ],
+      [
+        "2026-11-20",
+        729,
+        17,
+        4,
+        1115
+      ],
+      [
+        "2026-11-21",
+        432,
+        2,
+        0,
+        1115
+      ],
+      [
+        "2026-11-22",
+        347,
+        8,
+        2,
+        1117
+      ],
+      [
+        "2026-11-23",
+        2711,
+        18,
+        13,
+        1130
+      ],
+      [
+        "2026-11-24",
+        8509,
+        12,
+        9,
+        1139
+      ],
+      [
+        "2026-11-25",
+        309225,
+        407,
+        86,
+        1225
+      ],
+      [
+        "2026-11-26",
+        39244,
+        50,
+        10,
+        1235
+      ],
+      [
+        "2026-11-27",
+        13710,
+        15,
+        1,
+        1236
+      ],
+      [
+        "2026-11-28",
+        3381,
+        16,
+        2,
+        1238
+      ],
+      [
+        "2026-11-29",
+        1723,
+        3,
+        4,
+        1242
+      ],
+      [
+        "2026-11-30",
+        847,
+        3,
+        1,
+        1243
+      ],
+      [
+        "2026-12-01",
+        62345,
+        49,
+        13,
+        1256
       ]
     ],
     "ranking": [
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_en-3-semaines-nvidia-a-perdu-son-pdg-la-share-7533544485994168320-aEbe",
+        "publishedAt": "2026-12-01T14:56:11.949Z",
+        "title": "En 3 semaines nvidia a perdu son pdg la",
+        "type": "Image",
+        "impressions": 710,
+        "engagements": 3,
+        "rate": 0.42,
+        "reactions": 2,
+        "comments": 1,
+        "reposts": 0,
+        "membersReached": 464,
+        "followersGained": 0,
+        "angle": null,
+        "text": "En 3 semaines, Nvidia a perdu son PDG, l'a récupéré… et pourrait gagner un nouvel actionnaire : l'État américain 🇺🇸\n\nRetour sur les 3 semaines les plus folles de l'histoire de Nvidia 👇\n\n📍 12 novembre : Jensen Huang démissionne avec effet immédiat. Il reconnaît avoir eu une li"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_9080-cest-ce-que-youtube-ma-vers%C3%A9-en-share-7533484879624335360-fHcV",
+        "publishedAt": "2026-12-01T10:59:20.683Z",
+        "title": "9080 cest ce que youtube ma versé en",
+        "type": "Image",
+        "impressions": 1038,
+        "engagements": 8,
+        "rate": 0.77,
+        "reactions": 6,
+        "comments": 2,
+        "reposts": 0,
+        "membersReached": 649,
+        "followersGained": 0,
+        "angle": null,
+        "text": "90,80 €. C'est ce que YouTube m'a versé en novembre.\n\nEt pourtant, c'est l’un de mes meilleurs mois sur YouTube.\n\n6 vidéos publiées, dont 2 qui ont vraiment cartonné :\n\n👉 J'arrête le LMNP : pourquoi je n'investirai plus jamais en nom propre\n👉 Le bitcoin, c'est terminé pour moi "
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_son-fonds-dinvestissement-vient-de-perdre-share-7533321339902820353-pyWW",
+        "publishedAt": "2026-12-01T00:09:29.775Z",
+        "title": "Son fonds dinvestissement vient de perdre",
+        "type": "Image",
+        "impressions": 60034,
+        "engagements": 34,
+        "rate": 0.06,
+        "reactions": 13,
+        "comments": 15,
+        "reposts": 0,
+        "membersReached": 38886,
+        "followersGained": 8,
+        "angle": null,
+        "text": "Son fonds d'investissement vient de perdre 65 % en un mois.\n\nLeopold Aschenbrenner, ex-chercheur chez OpenAI, avait fait de son fonds spéculatif dédié à l'IA un monstre de 45 milliards de dollars.\n\nEn juillet, tout s'est effondré et il a tout perdu à cause de l'effet de levier. E"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_jai-pass%C3%A9-10h-sur-une-seule-vid%C3%A9o-de-20-share-7532083332768010240-VAY_",
+        "publishedAt": "2026-11-27T14:10:05.873Z",
+        "title": "Jai passé 10h sur une seule vidéo de 20",
+        "type": null,
+        "impressions": 879,
+        "engagements": 12,
+        "rate": 1.37,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "J'ai passé 10h sur une seule vidéo de 20 minutes pour qu'elle fasse 300 vues... sans compter les centaines d'euros dépensés dans le montage\n\nSe lancer sur YouTube, ce n'est pas l'exercice le plus facile.\n\nTu passes des mois avant de trouver un format qui marche. Et une fois que t"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_jai-perdu-plus-de-100-000-avec-le-bitcoin-share-7531743961363693569-PVZl",
+        "publishedAt": "2026-11-26T15:41:33.425Z",
+        "title": "Jai perdu plus de 100 000 avec le bitcoin",
+        "type": null,
+        "impressions": 601,
+        "engagements": 1,
+        "rate": 0.17,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "J'ai perdu plus de 100 000 € avec le Bitcoin cette année. Et c'est devenu ma meilleure vidéo YouTube.\n\nQuand j'ai lancé ma chaîne, je me suis fait une promesse : toujours montrer la réalité et ne jamais rentrer dans le bullshit des influenceurs.\n\nSur les réseaux, on ne voit que d"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_leuphorie-a-dur%C3%A9-3-jours-la-d%C3%A9sillusion-share-7531136527314165760-1XEc",
+        "publishedAt": "2026-11-24T23:27:49.862Z",
+        "title": "Leuphorie a duré 3 jours la désillusion",
+        "type": null,
+        "impressions": 363685,
+        "engagements": 466,
+        "rate": 0.13,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "L'euphorie a duré 3 jours. La désillusion, elle, commence à peine. Courage à ceux qui ont acheté l'ATH.\n\nAnthropic a fait la plus grosse introduction en Bourse de l'histoire.\n\n📈 Prix d'introduction : 83 $\n🚀 Premier jour : ouverture à plus de 111 $ (+34 %)\n📉 4 séances plus tard"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_jai-bien-fait-dinvestir-dans-nvidia-pendant-share-7530642146891046914-aIYz",
+        "publishedAt": "2026-11-23T14:43:20.384Z",
+        "title": "Jai bien fait dinvestir dans nvidia pendant",
+        "type": null,
+        "impressions": 11834,
+        "engagements": 26,
+        "rate": 0.22,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "J’ai bien fait d’investir dans Nvidia pendant que tout le monde paniquait \n\nLa manipulation est folle 🤫\n\nNvidia vient d'annoncer le retour de Jensen Huang en tant que PDG seulement 2 semaines après sa démission..\n\nL’action a baissé de 40 % entre le 26 octobre et le 20 novembre.\n"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_une-vid%C3%A9o-youtube-par-semaine-ce-nest-pas-share-7529321792558108672-Y_Kw",
+        "publishedAt": "2026-11-19T23:16:43.380Z",
+        "title": "Une vidéo youtube par semaine ce nest pas",
+        "type": null,
+        "impressions": 672,
+        "engagements": 20,
+        "rate": 2.98,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "Une vidéo YouTube par semaine, ce n’est pas assez.\n\nJ’ai trop de sujets à traiter pour me limiter à 52 vidéos par an. Et soyons honnêtes : comment rattraper les concurrents sans en faire plus ?\n\nDepuis plusieurs semaines, je publie 2 vidéos par semaine. Ça représente des dizaines"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_les-7-fondateurs-danthropic-vont-se-share-7528966441690206208-2mJu",
+        "publishedAt": "2026-11-18T23:44:41.131Z",
+        "title": "Les 7 fondateurs danthropic vont se",
+        "type": null,
+        "impressions": 899,
+        "engagements": 3,
+        "rate": 0.33,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "🇺🇸 Les 7 fondateurs d’Anthropic vont se partager 140 milliards de dollars \n\nIl y a 5 ans, ces 7 fondateurs quittaient OpenAI pour monter une entreprise concurrente. Et aujourd’hui, cette entreprise réalise son introduction en bourse.\n\nChaque fondateur va vendre 3,38 millions d’"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_10-730-heures-de-visionnage-et-238-000-vues-share-7528434362959331328-HVqH",
+        "publishedAt": "2026-11-17T12:30:23.676Z",
+        "title": "10 730 heures de visionnage et 238 000 vues",
+        "type": null,
+        "impressions": 563,
+        "engagements": 7,
+        "rate": 1.24,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "10 730 heures de visionnage et 238 000 vues.\n\nC'est ce qu'a fait ma chaîne YouTube depuis le début de l'année.\n\nEt ce qui m'étonne le plus, c'est que les anciennes vidéos ne meurent jamais.\n\nMes enquêtes sur Trade Republic et sur Qui veut être mon associé ont été publiées il y a "
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_17h-cest-lheure-o%C3%B9-commence-ma-deuxi%C3%A8me-share-7526413164146769921-bP6K",
+        "publishedAt": "2026-11-11T22:38:52.327Z",
+        "title": "17h cest lheure où commence ma deuxième",
+        "type": null,
+        "impressions": 544,
+        "engagements": 4,
+        "rate": 0.74,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "17h. C’est l’heure où commence ma deuxième journée.\n\nDepuis 3 ans, j’ai plusieurs activités à côté de mon CDI. Voici 3 règles que j’aurais aimé connaître dès le premier jour.\n\n1️⃣ Bloque tes créneaux comme des rendez-vous clients\n\nSi tu travailles sur ton business « quand tu as l"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_combien-la-france-a-t-elle-de-licornes-share-7526410309742362624-X_dP",
+        "publishedAt": "2026-11-11T22:27:31.784Z",
+        "title": "Combien la france a t elle de licornes",
+        "type": null,
+        "impressions": 1337,
+        "engagements": 3,
+        "rate": 0.22,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "🇫🇷 Combien la France a-t-elle de licornes ? Personne n’est capable de répondre.\n\nSelon la source, la réponse peut varier entre 24 et 33 licornes. Presque 40 % d’écart.\n\nComment c’est possible ? En creusant, j’ai compris pourquoi.\n\nUne licorne, ce n’est pas une entreprise qui va"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_anthropic-valoris%C3%A9e-1-800-milliards-de-dollars-share-7526274806091096064-6c5R",
+        "publishedAt": "2026-11-11T13:29:05.196Z",
+        "title": "Anthropic valorisée 1 800 milliards de dollars",
+        "type": null,
+        "impressions": 640,
+        "engagements": 2,
+        "rate": 0.31,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "Anthropic valorisée 1 800 milliards de dollars ? Je n’y crois pas une seule seconde.\n\nAu moment où j’écris ces lignes, la valorisation avant l’IPO tourne autour de 1 820 milliards de dollars.\n\nPour remettre ça en perspective :\n→ En février 2026, Anthropic valait 380 milliards.\n→ "
+      },
+      {
+        "url": "https://www.linkedin.com/posts/plunianalexandre_jai-raison-de-tout-miser-sur-youtube-pour-share-7525692882238750721-O-kY",
+        "publishedAt": "2026-11-09T22:56:43.738Z",
+        "title": "Jai raison de tout miser sur youtube pour",
+        "type": null,
+        "impressions": 787,
+        "engagements": 15,
+        "rate": 1.91,
+        "reactions": null,
+        "comments": null,
+        "reposts": null,
+        "membersReached": null,
+        "followersGained": null,
+        "angle": null,
+        "text": "J’ai raison de tout miser sur YouTube pour les prochaines années.\n\nQu'est-ce que je retiens de la PCW26 ?\n\n1. Que YouTube est devenu le premier canal de distribution des marques modernes dans ma niche.\n2. Qu’on pourrait croire que le marché est saturé par les gros créateurs… alor"
+      },
       {
         "url": "https://www.linkedin.com/posts/plunianalexandre_mon-plus-gros-point-faible-sur-youtube-share-7525338605247066112-ArII",
         "publishedAt": "2026-11-08T23:28:57.521Z",
         "title": "Mon plus gros point faible sur youtube",
         "type": "Image",
-        "impressions": 391,
-        "engagements": 10,
-        "rate": 2.56,
+        "impressions": 863,
+        "engagements": 15,
+        "rate": 1.74,
         "reactions": 7,
         "comments": 3,
         "reposts": 0,
@@ -3913,9 +4291,9 @@
         "publishedAt": "2026-11-08T22:52:57.909Z",
         "title": "5 apéros 2 potes un seul est devenu propriétaire",
         "type": "Image",
-        "impressions": 484,
-        "engagements": 4,
-        "rate": 0.83,
+        "impressions": 2566,
+        "engagements": 11,
+        "rate": 0.43,
         "reactions": 4,
         "comments": 0,
         "reposts": 0,
@@ -3929,9 +4307,9 @@
         "publishedAt": "2026-11-07T09:25:13.479Z",
         "title": "Jai trouvé la solution pour faire des vues",
         "type": "Image",
-        "impressions": 982,
-        "engagements": 23,
-        "rate": 2.34,
+        "impressions": 1295,
+        "engagements": 25,
+        "rate": 1.93,
         "reactions": 17,
         "comments": 5,
         "reposts": 0,
@@ -3945,9 +4323,9 @@
         "publishedAt": "2026-11-05T16:13:27.973Z",
         "title": "Quand tu développes un média depuis la bretagne",
         "type": null,
-        "impressions": 473,
-        "engagements": 17,
-        "rate": 3.59,
+        "impressions": 615,
+        "engagements": 19,
+        "rate": 3.09,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -3961,9 +4339,9 @@
         "publishedAt": "2026-11-02T17:53:02.563Z",
         "title": "11 repas de noël 2 sœurs une seule a gagné",
         "type": null,
-        "impressions": 1748,
+        "impressions": 1792,
         "engagements": 17,
-        "rate": 0.97,
+        "rate": 0.95,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -3977,9 +4355,9 @@
         "publishedAt": "2026-11-02T05:09:24.274Z",
         "title": "En 2023 emilien bidet et moi étions deux",
         "type": null,
-        "impressions": 1809,
+        "impressions": 1940,
         "engagements": 22,
-        "rate": 1.22,
+        "rate": 1.13,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -3993,9 +4371,9 @@
         "publishedAt": "2026-10-31T14:15:44.044Z",
         "title": "Je mapprête à signer un nouveau crédit avec",
         "type": null,
-        "impressions": 2033,
+        "impressions": 2060,
         "engagements": 4,
-        "rate": 0.2,
+        "rate": 0.19,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -4025,9 +4403,9 @@
         "publishedAt": "2026-10-30T11:48:00.779Z",
         "title": "Jai sous estimé le travail que ça demandait",
         "type": null,
-        "impressions": 796,
+        "impressions": 814,
         "engagements": 21,
-        "rate": 2.64,
+        "rate": 2.58,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -4041,9 +4419,9 @@
         "publishedAt": "2026-10-28T06:25:33.630Z",
         "title": "10 074 heures de visionnage 216 509 vues",
         "type": null,
-        "impressions": 803,
+        "impressions": 825,
         "engagements": 8,
-        "rate": 1,
+        "rate": 0.97,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -4057,9 +4435,9 @@
         "publishedAt": "2026-10-15T14:42:49.771Z",
         "title": "Arnaque à la française duralex les",
         "type": null,
-        "impressions": 1011,
+        "impressions": 1018,
         "engagements": 3,
-        "rate": 0.3,
+        "rate": 0.29,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -4121,7 +4499,7 @@
         "publishedAt": "2026-08-22T15:12:19.838Z",
         "title": "Je gagne 90 000 par an et ma banque a refusé",
         "type": null,
-        "impressions": 8861,
+        "impressions": 8863,
         "engagements": 26,
         "rate": 0.29,
         "reactions": null,
@@ -4233,7 +4611,7 @@
         "publishedAt": "2026-05-02T13:34:34.739Z",
         "title": "Devenir propriétaire est la pire chose que",
         "type": null,
-        "impressions": 1633,
+        "impressions": 1635,
         "engagements": 7,
         "rate": 0.43,
         "reactions": null,
@@ -4281,7 +4659,7 @@
         "publishedAt": "2026-04-15T07:06:01.343Z",
         "title": "Les banques traditionnelles sont vouées",
         "type": null,
-        "impressions": 47508,
+        "impressions": 47525,
         "engagements": 83,
         "rate": 0.17,
         "reactions": null,
@@ -4297,7 +4675,7 @@
         "publishedAt": "2026-04-10T08:37:50.005Z",
         "title": "Arrêtons de nous voiler la face la",
         "type": null,
-        "impressions": 48388,
+        "impressions": 48390,
         "engagements": 107,
         "rate": 0.22,
         "reactions": null,
@@ -4313,7 +4691,7 @@
         "publishedAt": "2026-04-05T11:39:36.395Z",
         "title": "Anthony bourbon veut devenir milliardaire",
         "type": null,
-        "impressions": 148409,
+        "impressions": 148453,
         "engagements": 1504,
         "rate": 1.01,
         "reactions": null,
@@ -4329,9 +4707,9 @@
         "publishedAt": "2026-03-31T22:31:40.275Z",
         "title": "Je profite de ce bel article duouest france",
         "type": null,
-        "impressions": 1781,
+        "impressions": 1785,
         "engagements": 57,
-        "rate": 3.2,
+        "rate": 3.19,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -4553,7 +4931,7 @@
         "publishedAt": "2026-01-20T23:12:07.668Z",
         "title": "Le coût caché du cdi ce nest pas le salaire",
         "type": null,
-        "impressions": 19633,
+        "impressions": 19638,
         "engagements": 29,
         "rate": 0.15,
         "reactions": null,
@@ -4665,7 +5043,7 @@
         "publishedAt": "2026-01-07T20:05:34.013Z",
         "title": "Personne ne le voit mais je fais tout ça",
         "type": null,
-        "impressions": 5441,
+        "impressions": 5444,
         "engagements": 52,
         "rate": 0.96,
         "reactions": null,
@@ -4681,9 +5059,9 @@
         "publishedAt": "2026-01-05T23:36:12.188Z",
         "title": "2025 a été ma meilleure année depuis que",
         "type": null,
-        "impressions": 1013,
+        "impressions": 1023,
         "engagements": 30,
-        "rate": 2.96,
+        "rate": 2.93,
         "reactions": null,
         "comments": null,
         "reposts": null,
@@ -4698,27 +5076,27 @@
   "analysisAt": null,
   "examples": [
     {
+      "text": "L'euphorie a duré 3 jours. La désillusion, elle, commence à peine. Courage à ceux qui ont acheté l'ATH.\n\nAnthropic a fait la plus grosse introduction en Bourse de l'histoire.\n\n📈 Prix d'introduction : 83 $\n🚀 Premier jour : ouverture à plus de 111 $ (+34 %)\n📉 4 séances plus tard : retour sous les 83 $\n\nJe suis sur les marchés depuis 2019 et j'ai rarement vu une IPO bien se passer pour ceux qui achètent dans l'euphorie.\n\nMême s'il faut avouer qu'Anthropic est arrivée sur le marché au pire moment..\n\nEt une fois de plus, ce sont les petits investisseurs qui sont entrés au plus haut, poussés par le FOMO, qui se retrouvent piégés.\n\nRègle d'or pour la prochaine fois : ne jamais acheter une IPO le premier jour.",
+      "impressions": 363685,
+      "engagements": 466,
+      "meme": null
+    },
+    {
       "text": "J'ai enquêté sur les clubs d'investissement d'Anthony Bourbon, Eric Larchevêque, Jean-Pierre Nadir et Jonathan Anguelov.\n\nJ’ai passé plusieurs heures à analyser les frais, la fiscalité et les rendements réels des clubs d’investissement d’Anthony Bourbon, Eric Larchevêque, Jean-Pierre Nadir et Jonathan Anguelov.\n\nSur le papier, la promesse est séduisante : investir dans des #startups aux côtés de grands entrepreneurs, à partir de 1 000€.\n\n⚠️ Dans la réalité ? Les frais sont tellement élevés que même dans un scénario optimiste (avec une startup qui fait x10 dans votre portefeuille) vous perdez quand même de l’argent.\n\nJ'ai tout décortiqué dans ma dernière vidéo avec des chiffres à l'appui :\n\nhttps://lnkd.in/eTThZ6MU",
-      "impressions": 148409,
+      "impressions": 148453,
       "engagements": 1504,
       "meme": null
     },
     {
+      "text": "Son fonds d'investissement vient de perdre 65 % en un mois.\n\nLeopold Aschenbrenner, ex-chercheur chez OpenAI, avait fait de son fonds spéculatif dédié à l'IA un monstre de 45 milliards de dollars.\n\nEn juillet, tout s'est effondré et il a tout perdu à cause de l'effet de levier. Et aujourd'hui, il revient avec une nouvelle thèse :\n\n1. La fin des talents rares. Les ingénieurs et analystes, qui pendant longtemps ont été le vrai capital d'une entreprise, sont totalement remplaçables par l'IA.\n2. Le PDG humain n'est plus le meilleur choix. Selon lui, une IA aux capacités surhumaines dirigerait mieux une entreprise qu'un humain.\n3. Construire ne coûtera presque plus rien. Si des robots bâtissent usines et immeubles à bas coût, une usine peut s'implanter n'importe où, pour pas cher.\n\nÀ court terme, je le trouve beaucoup trop optimiste sur l'IA.\n\nMais une chose est sûre : nos certitudes actuelles sont bien plus fragiles qu'il n'y paraît.\n\nLe plus drôle dans cette histoire ? Après avoir vu son fonds s'effondrer, il nous explique maintenant que ce sont les actions tech qui vont s'écrouler.",
+      "impressions": 60034,
+      "engagements": 34,
+      "meme": null
+    },
+    {
       "text": "🇫🇷 Arrêtons de nous voiler la face. La France a 23 licornes. Pas 40. \n\nOn a longtemps célébré les \"presque 40 licornes françaises\" comme une fierté nationale. Mais la réalité est bien plus sombre.\n\n🔴 Sorare : -94 % (240M€ aujourd'hui contre 3,9 milliards au dernier tour de table)\n🔴 ManoMano : -78 % (480M€ aujourd'hui contre 2,2 milliards) et cette semaine, les deux fondateurs ont annoncé qu'ils quittaient leurs fonctions opérationnelles.\n🔴 PayFit : -65 % (625M€ aujourd'hui contre 1,8 milliard)\n\nCes chiffres montrent une réalité que personne n'ose assumer. Le vrai problème, ce n'est pas de ne plus être une licorne. C'est de faire semblant de l'être encore.\n\n⚠️ Comptes non publiés. Pas de levée de fonds depuis des années. Des valorisations sur le papier qui ne reflètent plus la réalité.\n\nEt un écosystème qui préfère le silence à la vérité.\n\nL'objectif de Macron : 100 licornes d'ici 2030. Le score aujourd'hui : 23.\n\nOn peut rater un objectif. Ça arrive. Ce qui est inacceptable, c'est de ne pas l'admettre. Les startups qui échouent en apprenant, qui communiquent, qui font preuve d'honnêteté, elles font avancer l'écosystème. Celles qui jouent à cache-cache avec leurs chiffres, elles le plombent.\n\nJe prépare une vidéo à ce sujet. Parce que ce sujet mérite mieux qu'un simple post LinkedIn.",
-      "impressions": 48388,
+      "impressions": 48390,
       "engagements": 107,
-      "meme": null
-    },
-    {
-      "text": "🇫🇷 Les banques traditionnelles sont vouées à disparaître \n\nEntre 2021 et 2025, les banques en ligne et les fintechs (dont Revolut et BoursoBank) ont conquis 15 millions de nouveaux clients en France.\n\n⚠️ Et pendant ce temps-là, les banques traditionnelles perdent du terrain.\n\nPourquoi ? Parce que les banques en ligne permettent :\n\n1. d’avoir un compte sans frais\n2. d’investir en quelques clics (actions, ETF, crypto selon les acteurs)\n3. d’éviter le “conseiller” qui essaie de te vendre des produits incompréhensibles avec des frais exorbitants \n\nLe problème des banques traditionnelles est structurel : normes, contraintes, architecture lourde… tu ne peux pas pivoter en 6 mois quand ton modèle date de 30 ans.\n\nAujourd’hui, on ne choisit plus une banque pour la vie. On choisit une app qui fait gagner du temps.",
-      "impressions": 47508,
-      "engagements": 83,
-      "meme": null
-    },
-    {
-      "text": "Le coût caché du CDI : ce n’est pas le salaire… c’est le temps.\n\nDepuis 3 ans, j’entreprends à côté d’un CDI.\nEt mes journées commencent à 18h.\n\n\nAvant 18h, je travaille pour mon CDI.\nAprès 18h, je “commence” enfin ma vraie journée : mes projets et mes clients.\n\nLe problème, ce n’est pas la motivation.\n\nC’est la réalité :\n👉 je manque constamment de temps, parce que je n’ai pas une vraie journée de travail pour mon business\n👉 je suis “dans le jus”, parce qu’il faut répondre à tout : messages, demandes, suivi, imprévus\n👉 et parfois, je sens que je passe à côté d’opportunités… juste parce que je ne peux pas être disponible\n\n\nJe ne dis pas ça pour me plaindre.\nJe dis ça parce que c’est la vérité du “CDI + entrepreneuriat” qu’on ne montre pas souvent.\n\nLe CDI m’a beaucoup aidé à démarrer.\nMais plus ça avance, plus je comprends : la sécurité te protège… et le manque de temps te freine.",
-      "impressions": 19633,
-      "engagements": 29,
       "meme": null
     }
   ]
