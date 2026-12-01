@@ -17,6 +17,7 @@
   :root{--bg:#0D1117;--card:#161B22;--text:#E8ECF2;--muted:#9AA4B2;--line:#2A313C;--chart:#5B93F0;--mark:#B88200}
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;padding-bottom:90px}
 button,select,textarea,input{font:inherit;color:inherit}
 header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 0}
@@ -142,6 +143,17 @@ details summary{cursor:pointer}
 .q.full .bar div{background:var(--ok)}
 .cat{font-weight:700;font-size:11px;padding:3px 8px;border-radius:6px;background:#E8323C;color:#fff;text-transform:uppercase;letter-spacing:.04em}
 .cat.c-21m2{background:#2F5CFF}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:10px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.shot img{width:100%;max-height:300px;object-fit:cover;object-position:top;background:var(--line);cursor:zoom-in;display:block}
+.shot .sb{padding:8px 10px;font-size:13px;display:flex;flex-direction:column;gap:4px;flex:1}
+.shot .sb p{display:block;-webkit-line-clamp:unset;color:var(--muted);font-size:12px}
+.shot .sb .row{margin-top:auto;padding-top:6px}
+.kind{font-weight:700;font-size:11px;padding:3px 8px;border-radius:6px;background:#E7F6EC;color:#1F7A44;align-self:flex-start}
+.kind.evite{background:#FDECEA;color:#B3261E}
+.guide h4{margin:14px 0 4px;font-size:14px}.guide ul{margin:0;padding-left:18px;font-size:14px}.guide li{margin:3px 0}
+.guide p{display:block;-webkit-line-clamp:unset;color:var(--text)}
+.card p.full{display:block;-webkit-line-clamp:unset}
 .meta a{color:var(--muted)}
 .runs div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
 </style>
@@ -228,6 +240,21 @@ details summary{cursor:pointer}
 </form></dialog>
 <datalist id="catList"></datalist>
 
+<dialog id="dlgShot"><form method="dialog" class="sheet" id="formShot">
+  <h2>📷 Ajouter des captures</h2>
+  <div class="hint">Des posts que tu aimes (ou à éviter) : couvertures, pages, grilles de profil… J'en tire des règles pour les prochains carousels.</div>
+  <label for="shFiles">Captures d'écran</label>
+  <input id="shFiles" type="file" accept="image/*" multiple>
+  <div class="two">
+    <div><label for="shKind">C'est…</label><select id="shKind"><option value="aime">👍 À suivre</option><option value="evite">👎 À éviter</option></select></div>
+    <div><label for="shBrand">Pour</label><select id="shBrand"><option value="all">Les deux comptes</option><option value="investisseur">LMI</option><option value="21m2">21m2</option></select></div>
+  </div>
+  <label for="shNote">Ce que tu aimes ou pas (facultatif, mais ça m'aide beaucoup)</label>
+  <textarea id="shNote" placeholder="Ex : la photo prend toute la page, l'accroche est courte et intrigante, le logo est en gros plan…"></textarea>
+  <div class="hint">Analyse en 1 à 2 minutes par capture. Le dépôt est public : les captures y sont visibles.</div>
+  <div class="row"><button class="btn ghost" value="cancel" formnovalidate>Annuler</button><button class="btn primary" value="ok">Envoyer</button></div>
+</form></dialog>
+
 <dialog id="dlgIdea"><form method="dialog" class="sheet">
   <h2 id="iTitle">💡 Une idée de meme</h2>
   <div id="iIdeaWrap"><label for="iIdea">Ton idée</label>
@@ -267,7 +294,7 @@ details summary{cursor:pointer}
   </details>
   <label for="sToken">Jeton GitHub (fine-grained)</label>
   <input id="sToken" type="password" autocomplete="off" placeholder="github_pat_…">
-  <div class="hint">Créez-le sur github.com → Settings → Developer settings → Fine-grained tokens, limité à ce dépôt, avec les permissions <b>Actions : Read and write</b> et <b>Contents : Read-only</b>. Il reste uniquement dans ce navigateur.</div>
+  <div class="hint">Créez-le sur github.com → Settings → Developer settings → Fine-grained tokens, limité à ce dépôt, avec les permissions <b>Actions : Read and write</b> et <b>Contents : Read-only</b> (ou <b>Read and write</b> pour envoyer les captures de l'onglet Apprentissage en pleine qualité). Il reste uniquement dans ce navigateur.</div>
   <div class="row"><button class="btn ghost" value="cancel">Fermer</button><button class="btn primary" value="ok">Enregistrer</button></div>
 </form></dialog>
 
@@ -285,6 +312,7 @@ const TABS = [
   { key: "scheduled", label: "Programmés", match: (i) => i.status === "done" && !inProgress(i) && schedulesOf(i).length > 0 },
   { key: "published", label: "Publiés", match: (i) => i.status === "done" && !inProgress(i) && isPublished(i) && !schedulesOf(i).length },
   { key: "error", label: "Erreurs", match: (i) => i.status === "error" && !inProgress(i) },
+  { key: "learn", label: "🎓 Apprentissage", special: true },
 ];
 const STATUS = { validated: "Demandé", generating: "En génération", done: "Prêt", error: "Erreur" };
 const QUOTA = { min: 2, max: 5 };
@@ -414,6 +442,7 @@ async function load() {
       data = await (await fetch(raw("data/news.json") + `?t=${Date.now()}`)).json();
     }
     state.items = withRequests(applyGone(data.items || []));
+    state.guide = await fetchData("data/style-guide.json").catch(() => state.guide || null);
     render();
     loadRuns();
   } catch (e) {
@@ -441,7 +470,7 @@ async function loadRuns() {
 function syncProject() {
   document.querySelectorAll("[data-proj]").forEach((b) => b.classList.toggle("on", b.dataset.proj === state.project));
   const isLi = state.project === "linkedin";
-  $("quota").hidden = $("chips").hidden = isLi;
+  $("quota").hidden = $("chips").hidden = isLi || state.tab === "learn";
   $("openAdd").textContent = "+ Nouveau carousel";
   $("openAdd").hidden = isLi;
   document.title = isLi ? "LinkedIn — Dashboard" : "Carousels — Dashboard";
@@ -453,7 +482,7 @@ function render() {
   syncLocal();
   const inBrand = (i) => state.brand === "all" || i.brand === state.brand;
   const items = state.items.filter(inBrand);
-  $("tabs").innerHTML = TABS.map((t) => `<button class="tab ${t.key === state.tab ? "on" : ""}" data-tab="${t.key}">${t.label}<span class="n">${items.filter(t.match).length}</span></button>`).join("");
+  $("tabs").innerHTML = TABS.map((t) => `<button class="tab ${t.key === state.tab ? "on" : ""}" data-tab="${t.key}">${t.label}<span class="n">${t.special ? shotsList().length : items.filter(t.match).length}</span></button>`).join("");
   $("chips").innerHTML = [["all", "Tous"], ...Object.entries(BRANDS)].map(([k, v]) => `<button class="chip ${k === state.brand ? "on" : ""}" data-brand="${k}">${esc(v)}</button>`).join("");
   const today = parisDay(Date.now());
   $("quota").innerHTML = Object.entries(BRANDS).map(([k, v]) => {
@@ -464,6 +493,7 @@ function render() {
   $("banner").innerHTML = cfg.token ? "" : `<div class="banner">Ajoute ton jeton GitHub dans les réglages (⚙︎) pour pouvoir créer des carousels depuis ce téléphone.</div>`;
 
   const tab = TABS.find((t) => t.key === state.tab) || TABS[1];
+  if (tab.special) { $("list").innerHTML = renderLearn(); return; }
   let list = items.filter(tab.match);
   if (["wip", "error"].includes(state.tab)) list.sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
   if (state.tab === "done") list.sort((a, b) => (b.generatedAt || "").localeCompare(a.generatedAt || ""));
@@ -751,6 +781,7 @@ document.addEventListener("click", async (ev) => {
   if (t.dataset.tab) { state.tab = t.dataset.tab; state.focus = null; render(); window.scrollTo(0, 0); return; }
   if (t.dataset.brand) { state.brand = t.dataset.brand; store.set("brandFilter", state.brand); render(); return; }
   if (t.dataset.act === "new") return openAdd();
+  if (t.dataset.act && t.dataset.act.startsWith("shot-")) return shotAction(t);
   const item = state.items.find((i) => i.id === t.closest("[data-id]")?.dataset.id);
   if (!item) return;
   const act = t.dataset.act;
@@ -1163,14 +1194,133 @@ async function liAction(t) {
   } catch (e) { toast(e.message, 5000); }
 }
 
-// Ouverture depuis une notification « Carousel prêt » : ?item=<id> affiche ce carousel.
+// ===========================================================================
+// Apprentissage par captures d'écran : envoi, analyse par Claude (workflow learn.yml), guide de style.
+const shotPending = () => JSON.parse(store.get("shotPending", "{}"));
+const shotGone = () => JSON.parse(store.get("shotGone", "{}"));
+const KIND = { aime: "👍 À suivre", evite: "👎 À éviter" };
+const SHOT_BRAND = { all: "Les deux comptes", investisseur: "LMI", "21m2": "21m2" };
+// Captures connues + celles envoyées depuis ce téléphone et pas encore analysées (masquées : supprimées ici).
+function shotsList() {
+  const gone = shotGone(), known = (state.guide?.items || []).filter((x) => !gone[x.id]);
+  const p = shotPending(), now = Date.now();
+  for (const [id, x] of Object.entries(p)) if (now - x.at > 20 * 60e3 || known.some((k) => k.id === id)) delete p[id];
+  store.set("shotPending", JSON.stringify(p));
+  return [...Object.entries(p).map(([id, x]) => ({ id, ...x, pending: true })).sort((a, b) => b.at - a.at), ...known];
+}
+function renderLearn() {
+  const g = state.guide?.guide, shots = shotsList();
+  const ul = (title, arr) => (arr && arr.length ? `<h4>${title}</h4><ul>${arr.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : "");
+  const intro = `<div class="card"><h3>🎓 Montre-moi ce que tu aimes</h3>
+    <p class="hint full">Envoie des captures de posts qui te plaisent (ou à éviter), avec un mot sur ce qui te plaît. J'analyse chaque capture, puis j'en tire des règles appliquées à tous les prochains carousels : accroches, structure, ton et choix des photos.</p>
+    <div class="row"><button class="btn primary" data-act="shot-add">📷 Ajouter des captures</button>${shots.some((x) => !x.pending) ? `<button class="btn" data-act="shot-rebuild">🧠 Refaire la synthèse</button>` : ""}</div></div>`;
+  const guide = g ? `<div class="card guide"><h3>🧠 Ce que j'ai appris${state.guide.updatedAt ? ` <span class="hint">· ${ago(state.guide.updatedAt)}</span>` : ""}</h3>
+    ${g.resume ? `<p>${esc(g.resume)}</p>` : ""}${ul("✍️ Accroches", g.accroches)}${ul("🧱 Structure", g.structure)}${ul("🗣 Ton", g.ton)}${ul("📸 Photos", g.photos)}${ul("🚫 À éviter", g.a_eviter)}
+    ${g.exemples_accroches?.length ? `<h4>💡 Accroches modèles</h4><ul>${g.exemples_accroches.map((h) => `<li>« ${esc(h)} »</li>`).join("")}</ul>` : ""}
+    ${ul("🎨 Mise en page (à faire évoluer avec Claude Code, pas appliqué automatiquement)", g.design)}</div>` : "";
+  const cards = shots.map((x) => {
+    const img = x.pending ? x.thumb : raw(x.image);
+    return `<div class="shot">${img ? `<img src="${esc(img)}" alt="" ${x.pending ? "" : `data-act="shot-zoom" data-shot="${esc(x.id)}"`}>` : ""}<div class="sb">
+      <span class="kind ${x.kind === "evite" ? "evite" : ""}">${KIND[x.kind] || KIND.aime}</span><span class="hint">${esc(SHOT_BRAND[x.brand] || "")}${x.addedAt ? ` · ${ago(x.addedAt)}` : ""}</span>
+      ${x.note ? `<b>« ${esc(x.note)} »</b>` : ""}
+      ${x.pending ? `<p>⏳ Analyse en cours (1 à 2 minutes)…</p>` : x.error ? `<p class="puberr">⚠️ ${esc(x.error)}</p>` : `<p>${esc(x.summary || x.what || "")}</p>`}
+      ${x.pending ? "" : `<div class="row"><button class="btn sm danger" data-act="shot-del" data-shot="${esc(x.id)}">🗑 Retirer</button></div>`}</div></div>`;
+  }).join("");
+  return intro + guide + (shots.length ? `<h3>Tes captures (${shots.length})</h3><div class="shots">${cards}</div>` : `<div class="empty">Aucune capture pour l'instant.</div>`);
+}
+
+// Image → JPEG en base64, redimensionnée (le navigateur fait la conversion, PNG et HEIC compris).
+async function loadImage(file) {
+  const url = URL.createObjectURL(file);
+  try { const img = new Image(); img.src = url; await img.decode(); return img; }
+  finally { setTimeout(() => URL.revokeObjectURL(url), 5000); }
+}
+async function jpeg64(img, maxSide, quality) {
+  const k = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+  const c = document.createElement("canvas");
+  c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+  const ctx = c.getContext("2d"); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(img, 0, 0, c.width, c.height);
+  return c.toDataURL("image/jpeg", quality).split(",")[1];
+}
+// GitHub limite la taille d'une demande (≈ 65 000 caractères) : on réduit la capture jusqu'à ce qu'elle passe.
+async function fitJpeg(img, maxLen) {
+  for (const side of [1400, 1200, 1050, 900, 800, 700, 600, 500]) for (const q of [0.82, 0.68, 0.55]) {
+    const b = await jpeg64(img, side, q);
+    if (b.length <= maxLen) return b;
+  }
+  throw new Error("Capture trop lourde, même réduite");
+}
+let lowQuality = false; // dépôt direct refusé (jeton en lecture seule) : captures envoyées réduites
+async function sendShot(file, { kind, brand, note }) {
+  const img = await loadImage(file);
+  const id = newId(), path = `data/inspirations/${id}.jpg`;
+  const inputs = { mode: "ajouter", id, kind, brand, note: note.slice(0, 2000) };
+  try {
+    // Meilleure qualité : dépôt direct de la capture, si le jeton a « Contents : Read and write ».
+    await gh(`/repos/${cfg.repo}/contents/${path}`, { method: "PUT", body: JSON.stringify({ message: `apprentissage: capture ${id}`, content: await jpeg64(img, 1600, 0.85), branch: cfg.branch }) });
+    inputs.path = path;
+  } catch {
+    lowQuality = true;
+    // Sinon : capture compressée envoyée avec la demande.
+    inputs.data = await fitJpeg(img, 62000 - inputs.note.length * 3);
+  }
+  await gh(`/repos/${cfg.repo}/actions/workflows/learn.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: cfg.branch, inputs }) });
+  const p = shotPending(); p[id] = { at: Date.now(), kind, brand, note, thumb: "data:image/jpeg;base64," + (await jpeg64(img, 360, 0.7)) };
+  store.set("shotPending", JSON.stringify(p));
+}
+async function learnDispatch(inputs) {
+  if (!cfg.token) { $("dlgSettings").showModal(); throw new Error("Jeton GitHub manquant"); }
+  await gh(`/repos/${cfg.repo}/actions/workflows/learn.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: cfg.branch, inputs }) });
+  setTimeout(loadRuns, 4000);
+}
+async function shotAction(t) {
+  const act = t.dataset.act, id = t.dataset.shot;
+  const shot = (state.guide?.items || []).find((x) => x.id === id);
+  try {
+    if (act === "shot-add") {
+      if (!cfg.token) { $("dlgSettings").showModal(); return; }
+      $("shFiles").value = ""; $("shNote").value = ""; $("shKind").value = "aime"; $("shBrand").value = state.brand !== "all" ? state.brand : "all";
+      $("dlgShot").returnValue = ""; $("dlgShot").showModal(); return;
+    }
+    if (act === "shot-zoom" && shot) return openLightboxUrl(raw(shot.image), `capture-${id}.jpg`);
+    if (act === "shot-rebuild") { await learnDispatch({ mode: "analyser" }); toast("🧠 Nouvelle synthèse en cours (1 à 2 minutes)", 4000); return; }
+    if (act === "shot-del") {
+      if (!confirm("Retirer cette capture ? Je referai la synthèse sans elle.")) return;
+      await learnDispatch({ mode: "supprimer", id });
+      const g = shotGone(); g[id] = Date.now(); store.set("shotGone", JSON.stringify(g));
+      render(); toast("Capture retirée");
+    }
+  } catch (e) { toast(e.message, 5000); }
+}
+$("formShot").addEventListener("submit", (e) => {
+  if (e.submitter?.value === "ok" && !$("shFiles").files.length) { e.preventDefault(); toast("Choisis au moins une capture"); }
+});
+$("dlgShot").onclose = async () => {
+  if ($("dlgShot").returnValue !== "ok" || !$("shFiles").files.length) return;
+  const files = [...$("shFiles").files], opts = { kind: $("shKind").value, brand: $("shBrand").value, note: $("shNote").value.trim() };
+  let sent = 0;
+  for (const f of files) {
+    try { toast(`📤 Envoi ${sent + 1}/${files.length}…`, 1500); await sendShot(f, opts); sent++; }
+    catch (e) { toast(`${f.name} : ${e.message}`, 5000); }
+  }
+  if (sent) {
+    state.tab = "learn"; render();
+    toast(`🎓 ${sent} capture${sent > 1 ? "s" : ""} envoyée${sent > 1 ? "s" : ""} : analyse en 1 à 2 minutes${lowQuality ? ". Qualité réduite : donne au jeton GitHub l'accès « Contents : Read and write » pour envoyer en pleine qualité." : ""}`, lowQuality ? 8000 : 4500);
+    setTimeout(loadRuns, 4000); setTimeout(load, 90000);
+  }
+};
+// Captures retirées depuis ce téléphone : masquées 24 h (le temps que GitHub enregistre la suppression).
+{ const g = shotGone(), now = Date.now(); for (const [k, t] of Object.entries(g)) if (now - t > 24 * 3600e3) delete g[k]; store.set("shotGone", JSON.stringify(g)); }
+
+// Ouverture depuis une notification : ?item=<id> affiche ce carousel, ?onglet=apprentissage les captures.
 (async () => {
+  if (params.get("onglet") === "apprentissage") state.tab = "learn";
   await load();
   if (params.get("projet")) { store.set("project", state.project); history.replaceState(null, "", location.pathname); }
   if (params.get("item")) {
     const item = state.items.find((i) => i.id === params.get("item"));
-    if (item) { state.tab = TABS.find((t) => t.match(item))?.key || "done"; render(); }
-  } else if (state.items.some(TABS[0].match) && !state.items.some(TABS[1].match)) { state.tab = "wip"; render(); }
+    if (item) { state.tab = TABS.find((t) => t.match?.(item))?.key || "done"; render(); }
+  } else if (state.tab !== "learn" && state.items.some(TABS[0].match) && !state.items.some(TABS[1].match)) { state.tab = "wip"; render(); }
   setInterval(load, 120000);
 })();
 </script>

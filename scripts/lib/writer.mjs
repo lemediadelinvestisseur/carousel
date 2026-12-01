@@ -5,6 +5,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod/v4";
+import { guidePrompt } from "./learn.mjs";
 
 const MODEL = () => process.env.CLAUDE_MODEL || "claude-opus-5-5";
 const FALLBACK = { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
@@ -197,6 +198,7 @@ Tu as un compte Binance en France ? Retire ou transfère tes cryptos avant le 29
 🔖 Enregistre ce post et partage-le à quelqu'un de concerné. »`;
 
 function systemPrompt(brand) {
+  const learned = guidePrompt(); // consignes tirées des captures d'écran de l'éditeur (onglet « Apprentissage »)
   return `Tu es le rédacteur en chef des réseaux sociaux de « ${brand.name} » (${brand.handle}).
 Ligne éditoriale : ${brand.description}
 Public : ${brand.audience || "particuliers français"}
@@ -214,7 +216,9 @@ ${STYLE_GUIDE}
 
 ${CAPTION_GUIDE(brand)}
 
-${brand.writerNotes ? `CONSIGNES PROPRES À CE COMPTE (prioritaires) :\n${brand.writerNotes}\n\n` : ""}ÉTIQUETTE DE COUVERTURE (category), affichée en petit en haut à gauche : le THÈME du post en 1 ou 2 mots, parmi ${(brand.categories || ["Actu"]).map((c) => `« ${c} »`).join(", ")}. « Classement » seulement pour un classement. Si l'éditeur impose une étiquette, reprends-la telle quelle.`;
+${brand.writerNotes ? `CONSIGNES PROPRES À CE COMPTE (prioritaires) :\n${brand.writerNotes}\n\n` : ""}ÉTIQUETTE DE COUVERTURE (category), affichée en petit en haut à gauche : le THÈME du post en 1 ou 2 mots, parmi ${(brand.categories || ["Actu"]).map((c) => `« ${c} »`).join(", ")}. « Classement » seulement pour un classement. Si l'éditeur impose une étiquette, reprends-la telle quelle.${learned ? `
+
+${learned}` : ""}`;
 }
 
 /** Erreur « Claude indisponible » (pas de clé, crédit épuisé, clé invalide) : on ne publie rien plutôt qu'un carousel au rabais. */

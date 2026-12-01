@@ -4,6 +4,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod/v4";
+import { photoTaste } from "./learn.mjs";
 
 const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
@@ -223,7 +224,7 @@ Critères de qualité : représente clairement le sujet (la personne, l'entrepri
 ${strict ? "La photo doit illustrer DIRECTEMENT le sujet de l'accroche : si elle parle d'une personne, c'est cette personne qu'on doit voir (portrait, conférence, interview). Sont ÉLIMINATOIRES : produits dérivés et goodies (t-shirt, sac, mug, casquette), photos de stand ou de salon, objets sans rapport direct, personnes qui ne sont pas le sujet. Mieux vaut répondre 0 qu'une photo hors sujet.\n" : ""}
 ${isCover ? "C'EST LA COUVERTURE : elle doit arrêter le scroll. Choisis la photo la plus FORTE et la plus BELLE, lisible même en petit dans la grille Instagram : sujet grand et net, vu de près (visage du dirigeant, logo de l'entreprise en gros plan sur une enseigne ou une façade, produit), couleurs vives et contrastées. Écarte une vue lointaine, voilée ou terne d'un bâtiment où le logo est minuscule dès qu'il y a mieux.\n" : ""}BEAUTÉ AVANT TOUT : choisis la photo la plus belle, digne d'une carte postale ou d'un magazine : lumière dorée ou coucher de soleil, ciel coloré, couleurs vives, composition soignée, vue dégagée ou panorama pour une ville ou un monument. Pour une ville, préfère une VUE D'ENSEMBLE (skyline, panorama, vue aérienne, quais, toits) à un gros plan sur un bâtiment.
 Écarte les photos ternes (ciel gris ou blanc, lumière plate, image voilée ou délavée, faible contraste), les photos d'amateur prises au téléphone (premier plan encombré par des branches ou des feuilles, image floue ou de travers, éclairage de nuit sale), les cadrages serrés sans contexte, même si elles montrent le bon sujet. Mieux vaut répondre 0 qu'accepter une photo moyenne.
-Réponds 0 si aucune image n'est acceptable. Donne aussi le cadre (focus) du sujet principal dans l'image choisie : il servira à cadrer la photo.`,
+${photoTaste() ? `${photoTaste()}\n` : ""}Réponds 0 si aucune image n'est acceptable. Donne aussi le cadre (focus) du sujet principal dans l'image choisie : il servira à cadrer la photo.`,
   });
   try {
     const client = new Anthropic();
