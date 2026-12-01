@@ -41,6 +41,7 @@ export const CarouselSchema = z.object({
   category: z.string().describe("Étiquette affichée en haut à gauche de la couverture : le thème du post en 1 ou 2 mots, parmi les étiquettes autorisées"),
   slides: z.array(Slide).describe("single : uniquement la cover. carousel : cover, pages intérieures, cta — exactement le nombre de pages imposé par l'éditeur s'il y en a un"),
   hook_alternatives: z.array(z.string()).describe("3 autres accroches possibles, même format que le titre de couverture"),
+  cover_image_queries: z.array(z.string()).describe("2 ou 3 AUTRES recherches de photo pour la couverture, sur des idées différentes de image_query (ex : 'Patrick Pouyanné portrait', 'TotalEnergies logo sign close-up', 'TotalEnergies station Paris') : on cherche les deux et on garde la plus belle"),
   caption: z.string().describe("Description du post Instagram selon les règles DESCRIPTION DU POST, sans hashtags ni sources"),
   sources: z.array(z.string()).describe("Noms des médias utilisés comme sources (ex : Les Echos)"),
 });
@@ -128,7 +129,11 @@ const COVER_GUIDE = `COUVERTURE (elle décide de tout : on doit comprendre l'inf
   • « Ton Livret A pourra bientôt monter jusqu'à 30 000 €. »
   • « Même Jimmy Gressier est trop lent pour les minima des JO 2028. » (exemple d'un média sportif, pour le ton : concret, surprenant, une seule idée)
 - Un chiffre précis vaut mieux qu'un adjectif. Pas de question en couverture, pas de « découvrez », pas de point d'exclamation.
-- PHOTO DE COUVERTURE (image_query + image_entity) : la PERSONNE dont parle l'accroche (portrait de presse : conférence, interview, sortie officielle), sinon le lieu ou le bâtiment emblématique (siège, Bourse de Paris, Bercy, BCE à Francfort), sinon l'objet concret (pièce de monnaie, carte bancaire, immeuble, clés). Si l'accroche parle d'une mesure politique, montre la personnalité qui la porte. JAMAIS d'infographie, de carte, de graphique ou d'image avec du texte.
+- PHOTO DE COUVERTURE (image_query + image_entity, et 2 ou 3 autres idées dans cover_image_queries) : la plus belle et la plus FORTE possible, lisible même en petit dans la grille Instagram (sujet grand, net, vu de près). Par ordre de préférence :
+  1. la PERSONNE dont parle le sujet (portrait de presse net : conférence, interview, sortie officielle) ; pour une entreprise (résultats, dividende, stratégie), son PDG ;
+  2. le LOGO de l'entreprise en GROS PLAN, net et coloré : enseigne sur la façade du siège, station, magasin, produit phare ;
+  3. le lieu emblématique en photo de carte postale (Bourse de Paris, Bercy, BCE à Francfort), sinon l'objet concret (pièces, carte bancaire, clés).
+  Évite les vues lointaines d'un bâtiment où le logo est minuscule. Si l'accroche parle d'une mesure politique, montre la personnalité qui la porte. JAMAIS d'infographie, de carte, de graphique ou d'image avec du texte.
 - LIMITE JURIDIQUE (impérative) : n'affirme jamais comme un fait une accusation non prouvée contre une personne ou une entreprise réelle. Utilise « aurait », « accusé de », « selon <média> ». Aucun chiffre ni fait inventé.`;
 
 const INNER_GUIDE = `PAGES INTÉRIEURES (format carousel). RÈGLE D'OR : chaque page montre quelque chose — une photo OU un graphique. Jamais une page de texte seul.
