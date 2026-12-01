@@ -9,6 +9,18 @@ const text = (v) => {
   return v["#text"] != null ? String(v["#text"]) : "";
 };
 
+// Entités HTML nommées courantes (titres d'articles français : « march&eacute; » → « marché »).
+const ENTITIES = {
+  eacute: "é", Eacute: "É", egrave: "è", Egrave: "È", ecirc: "ê", Ecirc: "Ê", euml: "ë",
+  agrave: "à", Agrave: "À", acirc: "â", Acirc: "Â", auml: "ä", aacute: "á",
+  icirc: "î", Icirc: "Î", iuml: "ï", iacute: "í", ocirc: "ô", Ocirc: "Ô", ouml: "ö", oacute: "ó",
+  ucirc: "û", Ucirc: "Û", ugrave: "ù", Ugrave: "Ù", uuml: "ü", uacute: "ú", ccedil: "ç", Ccedil: "Ç",
+  oelig: "œ", OElig: "Œ", aelig: "æ", AElig: "Æ", ntilde: "ñ", szlig: "ß",
+  rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", laquo: "«", raquo: "»", sbquo: "‚", bdquo: "„",
+  hellip: "…", ndash: "–", mdash: "—", euro: "€", pound: "£", dollar: "$", deg: "°", percnt: "%",
+  copy: "©", reg: "®", trade: "™", times: "×", middot: "·", bull: "•", thinsp: " ", ensp: " ", emsp: " ", nnbsp: " ",
+};
+
 export function stripHtml(html) {
   return String(html || "")
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
@@ -20,7 +32,9 @@ export function stripHtml(html) {
     .replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
-    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&([a-z]+);/gi, (m, name) => ENTITIES[name] ?? ENTITIES[name.toLowerCase()] ?? m)
     .replace(/\s+/g, " ")
     .trim();
 }

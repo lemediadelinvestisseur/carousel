@@ -105,6 +105,9 @@ async function processItem(item, { save = true, demo = false } = {}) {
   const brand = brands[brandKey];
   if (!brand) throw new Error(`Marque inconnue : ${brandKey}`);
   item.brand = brandKey;
+  // Titres enregistrés avant le décodage des entités HTML (« march&eacute; ») : corrigés au passage.
+  if (/&[a-z#0-9]+;/i.test(item.title || "")) item.title = stripHtml(item.title);
+  if (/&[a-z#0-9]+;/i.test(item.summary || "")) item.summary = stripHtml(item.summary);
   item.status = "generating";
   touched.add(item.id);
   if (save) saveNews(db);
@@ -122,7 +125,7 @@ async function processItem(item, { save = true, demo = false } = {}) {
   const rel = path.posix.join("carousels", day, `${brandKey}-${slugify(item.title, 40)}-${item.id}`);
   const outDir = path.join(ROOT, rel);
   fs.rmSync(outDir, { recursive: true, force: true }); // « Refaire » : on repart d'un dossier propre
-  const images = ["photo", "story"].includes(brand.template) && !demo ? await illustrate({ slides: carousel.slides, item }) : [];
+  const images = ["photo", "story"].includes(brand.template) && !demo ? await illustrate({ slides: carousel.slides, item, coverQueries: carousel.cover_image_queries || [] }) : [];
   if (["photo", "story"].includes(brand.template) && !demo && !images[0]) throw new Error("Aucune photo de couverture correcte trouvée. Relance avec une consigne (ex : « photo de la Bourse de Paris »).");
   carousel.ctaThumbs = recentCovers(brandKey, item.id);
   const files = await renderCarousel({ carousel, brand, outDir, sourceLabel: item.source, images });

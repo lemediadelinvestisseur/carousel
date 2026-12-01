@@ -44,7 +44,7 @@ function fullPhoto(img) {
   const cx = (f.x + f.w / 2) * iw, cy = (f.y + f.h / 2) * ih;
   const left = Math.min(0, Math.max(W - iw, W / 2 - cx));
   const top = Math.min(0, Math.max(H - ih, H * 0.36 - cy, -f.y * ih + 40));
-  return `<img class="ph" style="width:${Math.ceil(iw)}px;height:${Math.ceil(ih)}px;left:${Math.floor(left)}px;top:${Math.floor(top)}px;max-width:none" src="${src}" alt="">`;
+  return `<img class="ph graded" style="width:${Math.ceil(iw)}px;height:${Math.ceil(ih)}px;left:${Math.floor(left)}px;top:${Math.floor(top)}px;max-width:none" src="${src}" alt="">`;
 }
 
 function logo(brand) {
@@ -213,6 +213,7 @@ body{background:#333;font-family:var(--fb);color:#fff}
 b{font-weight:800}
 .ph{position:absolute;object-fit:cover}
 .ph.full{inset:0;width:100%;height:100%}
+.ph.graded{filter:contrast(1.06) saturate(1.1)}
 .ph.full.empty{background:radial-gradient(circle at 70% 25%,#2a3350,var(--bg) 70%)}
 .ph.dim{filter:saturate(.9)}
 

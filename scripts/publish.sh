@@ -16,19 +16,20 @@ for attempt in 1 2 3 4 5; do
   echo "Push refusé (tentative $attempt), on intègre la version distante..."
   sleep $((attempt * 3))
   git fetch -q origin "$BRANCH"
-  # Nos propres fichiers de carousels (créés, modifiés ou supprimés par ce run) : ils doivent gagner,
-  # y compris quand on regénère un carousel existant (« Refaire » : mêmes noms de fichiers).
+  # Nos propres fichiers de carousels et de captures (créés, modifiés ou supprimés par ce run) : ils doivent
+  # gagner, y compris quand on regénère un carousel existant (« Refaire » : mêmes noms de fichiers).
   KEEP=$(mktemp -d)
-  git diff --name-only --diff-filter=AM HEAD~1 HEAD -- carousels | while read -r f; do
+  git diff --name-only --diff-filter=AM HEAD~1 HEAD -- carousels data/inspirations | while read -r f; do
     mkdir -p "$KEEP/$(dirname "$f")"; cp "$f" "$KEEP/$f"
   done
-  DELETED=$(git diff --name-only --diff-filter=D HEAD~1 HEAD -- carousels)
+  DELETED=$(git diff --name-only --diff-filter=D HEAD~1 HEAD -- carousels data/inspirations)
   # Repart de la version distante…
   git reset -q --mixed FETCH_HEAD
   # …récupère les fichiers distants (data + carousels des autres)…
   git checkout FETCH_HEAD -- data carousels
   # …puis remet nos fichiers par-dessus et ré-applique notre journal sur data/.
   [ -d "$KEEP/carousels" ] && cp -r "$KEEP/carousels/." carousels/
+  [ -d "$KEEP/data/inspirations" ] && mkdir -p data/inspirations && cp -r "$KEEP/data/inspirations/." data/inspirations/
   for f in $DELETED; do rm -f "$f"; done
   rm -rf "$KEEP"
   node scripts/apply-updates.mjs
