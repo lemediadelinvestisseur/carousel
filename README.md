@@ -116,7 +116,13 @@ Le jeton de publication (`w_member_social`) **ne peut pas lire les statistiques*
 1. Sur linkedin.com : **ton profil → Analytics → Exporter**, période **365 jours**. Tu obtiens un seul fichier `AggregateAnalytics_….xlsx` (découverte, interactions par jour, posts, abonnés, démographie).
 2. Dashboard → 💼 LinkedIn → **📥 Importer l'export** et choisir ce fichier. À refaire environ une fois par mois : les imports s'additionnent.
 
-Le dashboard affiche ensuite les **courbes** (impressions, interactions, abonnés sur 30 j, 90 j ou 12 mois, avec tes posts les plus vus repérés sur la courbe) et le **classement de tes posts** par impressions, interactions, taux d'engagement ou abonnés gagnés.
+Le dashboard affiche ensuite, pour la **période choisie** (raccourcis 30 j, 90 j, 6 mois, 12 mois, ou deux dates au choix) :
+- les **chiffres clés** et leur **croissance** par rapport à la période précédente de même durée (impressions, interactions, taux d'engagement, nouveaux abonnés) ;
+- les **courbes** par **jour, semaine ou mois** (semaines du lundi au dimanche, mois civils ; une semaine ou un mois incomplet est en pointillés), avec tes 5 posts les plus vus repérés sur la courbe. En **échelle ajustée** (par défaut), les pics hors norme sont coupés en haut du graphique avec leur vraie valeur, pour que les variations habituelles restent visibles ; **échelle complète** pour tout voir à l'échelle réelle ;
+- le tableau **semaine par semaine** (ou mois par mois, jour par jour) avec l'évolution d'une ligne à l'autre ;
+- le **classement des posts** publiés sur la période, par impressions, interactions ou taux d'engagement.
+
+Les nouveaux abonnés sont le chiffre de LinkedIn, qui ne déduit pas les désabonnements.
 
 Le workflow **LinkedIn (statistiques)** lit le fichier (posts, impressions, engagements, abonnés, démographie), retrouve l'heure exacte de chaque post grâce à son identifiant, essaie de récupérer le texte des posts publics, puis **Claude analyse** ce qui marche (accroches, longueur, format de meme, jours et heures). Résultats : `data/linkedin-stats.json` et `data/linkedin-insights.json`. Les **règles de rédaction** et tes **meilleurs posts** sont ensuite donnés automatiquement à Claude à chaque nouveau meme. Une nouvelle analyse tourne aussi chaque lundi matin.
 

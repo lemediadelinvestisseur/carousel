@@ -11,10 +11,10 @@
 :root{
   --bg:#F5F6F8;--card:#FFFFFF;--text:#121722;--muted:#5D6675;--line:#E3E6EB;
   --navy:#0B1F3A;--gold:#F5B700;--coral:#E4572E;--ok:#1F9D55;--danger:#C2362B;
-  --radius:16px;--chart:#2F6FDB;--mark:#E0A100;
+  --radius:16px;--chart:#2F6FDB;--mark:#E0A100;--up:#1F7A44;--down:#C2362B;
 }
 @media (prefers-color-scheme: dark){
-  :root{--bg:#0D1117;--card:#161B22;--text:#E8ECF2;--muted:#9AA4B2;--line:#2A313C;--chart:#5B93F0;--mark:#B88200}
+  :root{--bg:#0D1117;--card:#161B22;--text:#E8ECF2;--muted:#9AA4B2;--line:#2A313C;--chart:#5B93F0;--mark:#B88200;--up:#3FB950;--down:#F85149}
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;padding-bottom:90px}
@@ -28,7 +28,6 @@ header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding
 .tab.on{color:#fff;border-color:var(--gold)}
 .tab .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:99px;background:rgba(255,255,255,.15);font-size:12px}
 .wrap{max-width:1100px;margin:0 auto;padding:14px 16px}
-.chips{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}
 .chip.on{background:var(--text);color:var(--bg);border-color:var(--text)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:12px}
@@ -105,6 +104,15 @@ details summary{cursor:pointer}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
 .kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px}
 .kpi b{display:block;font-size:20px}.kpi span{font-size:12px;color:var(--muted)}
+.kpi em{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.35}
+.dl{font-weight:700;white-space:nowrap}.kpi .dl.up,.dl.up{color:var(--up)}.kpi .dl.down,.dl.down{color:var(--down)}
+.dates{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted);margin:0 0 6px}
+.dates label{display:flex;align-items:center;gap:6px}
+.dates input{padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);color-scheme:light dark}
+.ctrls{display:flex;gap:6px 18px;flex-wrap:wrap;margin:4px 0 4px}.ctrls>div{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.ctrls>div>span{font-size:12px;color:var(--muted);font-weight:600}
+.tbl{overflow-x:auto}
+.card p.hint{display:block;-webkit-line-clamp:unset;overflow:visible}
+.grp td{vertical-align:top}.grp td+td{white-space:nowrap}.grp small{display:block;font-size:11px;color:var(--muted);font-weight:400}
 .ins h4{margin:14px 0 4px;font-size:14px}.ins ul{margin:0;padding-left:18px;font-size:14px}.ins li{margin:3px 0}
 .ins p,.stp p{display:block;-webkit-line-clamp:unset;color:var(--text)}
 .tp{border-top:1px solid var(--line);padding:10px 0;font-size:13px}.tp a{font-weight:700;color:var(--text)}
@@ -118,6 +126,9 @@ details summary{cursor:pointer}
 .plot .yl{position:absolute;left:0;font-size:11px;color:var(--muted);transform:translateY(-100%);padding-bottom:1px}
 .xl{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px}
 .pm{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--mark);border:2px solid var(--card);transform:translate(-50%,-50%);pointer-events:none}
+.pp{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--card);border:2px solid var(--chart);transform:translate(-50%,-50%);pointer-events:none}
+.pk{position:absolute;top:2px;transform:translateX(8px);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-size:11px;font-weight:700;white-space:nowrap;pointer-events:none;z-index:1}
+.pk.r{transform:translateX(calc(-100% - 8px))}
 .hd{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--chart);border:2px solid var(--card);transform:translate(-50%,-50%);pointer-events:none;display:none}
 .hl-line{position:absolute;top:0;bottom:0;width:1px;background:var(--muted);opacity:.5;pointer-events:none;display:none}
 .tip{position:absolute;top:-6px;z-index:3;background:var(--text);color:var(--bg);font-size:12px;line-height:1.35;padding:7px 9px;border-radius:8px;pointer-events:none;display:none;max-width:220px;transform:translate(-50%,-100%)}
@@ -132,14 +143,6 @@ details summary{cursor:pointer}
 .adv{margin-top:14px}.adv summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--muted)}
 .hooks summary{font-weight:700;color:var(--muted);padding:6px 0}
 .hook-alt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;margin-top:6px;cursor:pointer;font-weight:600}
-.quota{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
-.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;color:var(--muted)}
-.q .badge{display:table;margin-bottom:6px}
-.q b{font-size:20px;color:var(--text);margin-right:2px}
-.bar{height:6px;background:var(--line);border-radius:9px;margin-top:6px;overflow:hidden}
-.bar div{height:100%;background:var(--danger)}
-.q.ok .bar div{background:var(--gold)}
-.q.full .bar div{background:var(--ok)}
 .cat{font-weight:700;font-size:11px;padding:3px 8px;border-radius:6px;background:#E8323C;color:#fff;text-transform:uppercase;letter-spacing:.04em}
 .cat.c-21m2{background:#2F5CFF}
 .meta a{color:var(--muted)}
@@ -158,8 +161,6 @@ details summary{cursor:pointer}
 
 <div class="wrap">
   <div id="banner"></div>
-  <div class="quota" id="quota"></div>
-  <div class="chips" id="chips"></div>
   <div id="list"></div>
   <div class="card" id="runsCard" hidden><h3>Activité récente</h3><div class="runs" id="runs"></div></div>
 </div>
@@ -287,8 +288,6 @@ const TABS = [
   { key: "error", label: "Erreurs", match: (i) => i.status === "error" && !inProgress(i) },
 ];
 const STATUS = { validated: "Demandé", generating: "En génération", done: "Prêt", error: "Erreur" };
-const QUOTA = { min: 2, max: 5 };
-const parisDay = (d) => new Date(d).toLocaleDateString("fr-CA", { timeZone: "Europe/Paris" });
 
 const store = {
   get(k, d) { try { return localStorage.getItem(k) ?? d; } catch { return d; } },
@@ -370,7 +369,7 @@ function syncLocal() {
 const newId = () => [...crypto.getRandomValues(new Uint8Array(5))].map((b) => b.toString(16).padStart(2, "0")).join("");
 
 const params = new URLSearchParams(location.search);
-let state = { items: [], tab: "done", brand: store.get("brandFilter", "all"), focus: params.get("item") || params.get("validate"),
+let state = { items: [], tab: "done", focus: params.get("item") || params.get("validate"),
   project: params.get("projet") || store.get("project", "carousels") };
 const li = { posts: [], tab: "ready", status: null, drafts: {} };
 const $ = (id) => document.getElementById(id);
@@ -441,7 +440,6 @@ async function loadRuns() {
 function syncProject() {
   document.querySelectorAll("[data-proj]").forEach((b) => b.classList.toggle("on", b.dataset.proj === state.project));
   const isLi = state.project === "linkedin";
-  $("quota").hidden = $("chips").hidden = isLi;
   $("openAdd").textContent = "+ Nouveau carousel";
   $("openAdd").hidden = isLi;
   document.title = isLi ? "LinkedIn — Dashboard" : "Carousels — Dashboard";
@@ -451,16 +449,8 @@ function render() {
   syncProject();
   if (state.project === "linkedin") return renderLi();
   syncLocal();
-  const inBrand = (i) => state.brand === "all" || i.brand === state.brand;
-  const items = state.items.filter(inBrand);
+  const items = state.items;
   $("tabs").innerHTML = TABS.map((t) => `<button class="tab ${t.key === state.tab ? "on" : ""}" data-tab="${t.key}">${t.label}<span class="n">${items.filter(t.match).length}</span></button>`).join("");
-  $("chips").innerHTML = [["all", "Tous"], ...Object.entries(BRANDS)].map(([k, v]) => `<button class="chip ${k === state.brand ? "on" : ""}" data-brand="${k}">${esc(v)}</button>`).join("");
-  const today = parisDay(Date.now());
-  $("quota").innerHTML = Object.entries(BRANDS).map(([k, v]) => {
-    const n = state.items.filter((i) => i.brand === k && i.status === "done" && i.generatedAt && parisDay(i.generatedAt) === today).length;
-    const cls = n >= QUOTA.max ? "full" : n >= QUOTA.min ? "ok" : "low";
-    return `<div class="q ${cls}"><span class="badge b-${k}">${esc(v)}</span><b>${n}</b>/${QUOTA.max} aujourd'hui<div class="bar"><div style="width:${Math.min(100, (n / QUOTA.max) * 100)}%"></div></div></div>`;
-  }).join("");
   $("banner").innerHTML = cfg.token ? "" : `<div class="banner">Ajoute ton jeton GitHub dans les réglages (⚙︎) pour pouvoir créer des carousels depuis ce téléphone.</div>`;
 
   const tab = TABS.find((t) => t.key === state.tab) || TABS[1];
@@ -617,7 +607,7 @@ function openValidate(item, instr = "") {
 
 function openAdd() {
   if (!cfg.token) { $("dlgSettings").showModal(); return; }
-  const brand = state.brand !== "all" ? state.brand : store.get("lastBrand", "investisseur");
+  const brand = store.get("lastBrand", "investisseur");
   $("aUrl").value = ""; $("aTopic").value = ""; $("aCat").value = "";
   brandOptions($("aBrand"), brand);
   pageOptions($("aPages"), store.get("lastPages", "auto"));
@@ -739,7 +729,7 @@ async function copyCaption(item) {
 }
 
 document.addEventListener("click", async (ev) => {
-  const t = ev.target.closest("[data-proj],[data-litab],[data-tab],[data-brand],[data-act]");
+  const t = ev.target.closest("[data-proj],[data-litab],[data-tab],[data-act]");
   if (!t) return;
   if (t.dataset.proj) {
     if (t.dataset.proj === state.project) return;
@@ -749,7 +739,6 @@ document.addEventListener("click", async (ev) => {
   if (t.dataset.litab) { li.tab = t.dataset.litab; render(); window.scrollTo(0, 0); return; }
   if (t.dataset.act && t.dataset.act.startsWith("li-")) return liAction(t);
   if (t.dataset.tab) { state.tab = t.dataset.tab; state.focus = null; render(); window.scrollTo(0, 0); return; }
-  if (t.dataset.brand) { state.brand = t.dataset.brand; store.set("brandFilter", state.brand); render(); return; }
   if (t.dataset.act === "new") return openAdd();
   const item = state.items.find((i) => i.id === t.closest("[data-id]")?.dataset.id);
   if (!item) return;
@@ -893,9 +882,65 @@ function liCard(p) {
 const fmtN = (n) => (n == null ? "–" : Number(n).toLocaleString("fr-FR"));
 const fmtPct = (n) => (n == null ? "–" : String(Math.round(n * 100) / 100).replace(".", ",") + " %");
 const fmtDay = (d, opt = { day: "numeric", month: "short" }) => new Date(d + "T12:00:00Z").toLocaleDateString("fr-FR", opt);
-const liView = { range: store.get("liRange", "90"), rank: store.get("liRank", "impressions") };
-const RANKS = { impressions: ["👀 Impressions", (p) => p.impressions], engagements: ["💬 Interactions", (p) => p.engagements], rate: ["🎯 Taux d'engagement", (p) => (p.impressions >= 300 ? p.rate : null)], followersGained: ["➕ Abonnés gagnés", (p) => p.followersGained] };
+const fmtLong = (d) => fmtDay(d, { day: "numeric", month: "short", year: "numeric" });
+// Dates « AAAA-MM-JJ » calculées en UTC (pas de décalage à l'heure d'été).
+const addDays = (d, n) => new Date(Date.parse(d + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+const dayDiff = (a, b) => Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 864e5);
+const RANKS = { impressions: ["👀 Impressions", (p) => p.impressions], engagements: ["💬 Interactions", (p) => p.engagements], rate: ["🎯 Taux d'engagement", (p) => (p.impressions >= 300 ? p.rate : null)] };
+const RANGES = [["30", "30 j"], ["90", "90 j"], ["180", "6 mois"], ["365", "12 mois"]];
+const GRAINS = [["day", "Jour"], ["week", "Semaine"], ["month", "Mois"]];
+const SCALES = [["fit", "Ajustée"], ["full", "Complète"]];
+const liView = {
+  range: ({ all: "365" })[store.get("liRange", "90")] || store.get("liRange", "90"),
+  from: store.get("liFrom", ""), to: store.get("liTo", ""),
+  grain: store.get("liGrain", "week"), scale: store.get("liScale", "fit"),
+  rank: RANKS[store.get("liRank", "")] ? store.get("liRank", "") : "impressions",
+};
 const postTitle = (p) => p.title || p.angle || (p.text ? p.text.slice(0, 80) : "Post");
+const postDay = (p) => (p.publishedAt || "").slice(0, 10);
+const median = (xs) => { const s = [...xs].sort((a, b) => a - b); return s.length ? (s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2) : null; };
+const pctChange = (c, b) => (b > 0 && c != null ? Math.round((100 * (c - b)) / b) : null);
+const arrow = (d, unit = " %") => (d == null ? "" : `<span class="dl ${d >= 0 ? "up" : "down"}">${d >= 0 ? "▲" : "▼"} ${fmtN(Math.abs(d))}${unit}</span>`);
+const signed = (n) => (n == null ? "–" : `${n < 0 ? "−" : "+"}${fmtN(Math.abs(n))}`);
+
+// Période affichée : un raccourci (les N derniers jours de l'export) ou deux dates choisies.
+function liPeriod(ser) {
+  const first = ser[0][0], last = ser.at(-1)[0];
+  let from, to;
+  if (liView.range === "custom" && liView.from && liView.to) ({ from, to } = liView);
+  else { to = last; from = addDays(last, 1 - (Number(liView.range) || 90)); }
+  if (from > to) [from, to] = [to, from];
+  const clamp = (d) => (d < first ? first : d > last ? last : d);
+  from = clamp(from); to = clamp(to);
+  return { from, to, days: dayDiff(from, to) + 1, first, last };
+}
+
+// Regroupement par jour, semaine (lundi → dimanche) ou mois civil. Une semaine ou un mois coupé
+// par la période (ou pas encore fini) est marqué « partiel ».
+function liBuckets(rows, grain, last) {
+  const weekStart = (d) => addDays(d, -((new Date(d + "T00:00:00Z").getUTCDay() + 6) % 7));
+  const out = [];
+  for (const r of rows) {
+    const key = grain === "month" ? r[0].slice(0, 7) : grain === "week" ? weekStart(r[0]) : r[0];
+    let b = out.at(-1);
+    if (!b || b.key !== key) out.push((b = { key, from: r[0], to: r[0], rows: [] }));
+    b.to = r[0]; b.rows.push(r);
+  }
+  for (const b of out) {
+    const start = grain === "month" ? b.key + "-01" : b.key;
+    const end = grain === "month" ? addDays(new Date(Date.UTC(+b.key.slice(0, 4), +b.key.slice(5, 7), 1)).toISOString().slice(0, 10), -1) : grain === "week" ? addDays(b.key, 6) : b.key;
+    b.days = dayDiff(b.from, b.to) + 1;
+    b.partial = b.from > start || b.to < end;
+    b.ongoing = b.partial && b.to === last && b.to < end;
+    const vals = (c) => b.rows.map((r) => r[c]).filter((v) => v != null);
+    const tot = (c) => (vals(c).length ? vals(c).reduce((x, y) => x + y, 0) : null);
+    b.v = { 1: tot(1), 2: tot(2), 3: tot(3) };
+    b.label = grain === "month" ? fmtDay(start, { month: "short", year: "numeric" }) : grain === "week" ? `sem. du ${fmtDay(b.key)}` : fmtDay(b.key, { weekday: "short", day: "numeric", month: "short" });
+    b.short = grain === "week" ? fmtDay(b.key) : b.label;
+    b.note = !b.partial ? "" : b.ongoing ? `en cours · ${b.days} j` : `${b.days} j sur la période`;
+  }
+  return out;
+}
 
 function renderLiStats() {
   const ins = li.insights, s = ins?.summary, a = ins?.analysis;
@@ -907,97 +952,148 @@ function renderLiStats() {
     ${waiting ? `<div class="wait" style="margin-top:10px">⏳ Import et analyse en cours (2 à 4 minutes)…</div>` : ""}`;
   if (!s) return `<div class="card stp"><h3>📊 Statistiques de ton profil</h3><p class="hint">LinkedIn ne laisse pas lire les statistiques d'un profil perso avec le jeton de publication : on passe par l'export officiel (2 minutes).</p>${steps}${buttons}</div>`;
   const head = `<div class="card stp"><h3>📊 Ton profil LinkedIn</h3>${buttons}
-    <p class="hint">Données ${ins.period ? `du ${fmtDay(ins.period.from, { day: "numeric", month: "short", year: "numeric" })} au ${fmtDay(ins.period.to, { day: "numeric", month: "short", year: "numeric" })}` : ""} · mises à jour ${ago(ins.generatedAt)}.</p>
+    <p class="hint">Données ${ins.period ? `du ${fmtLong(ins.period.from)} au ${fmtLong(ins.period.to)}` : ""} · mises à jour ${ago(ins.generatedAt)}.</p>
     <details class="adv"><summary>Comment mettre à jour ?</summary>${steps}</details></div>`;
 
-  // Chiffres clés sur la période choisie
   const ser = s.series || [];
-  const days = liView.range === "all" ? ser.length : Number(liView.range);
-  const win = ser.slice(-days), prev = ser.slice(-2 * days, -days);
-  const sum = (rows, k) => rows.reduce((t, r) => t + (r[k] || 0), 0);
-  const delta = (k) => { if (prev.length < days) return ""; const b = sum(prev, k), c = sum(win, k); if (!b) return ""; const d = Math.round((100 * (c - b)) / b); return ` <span class="sub">${d >= 0 ? "▲" : "▼"} ${Math.abs(d)} % vs période précédente</span>`; };
-  const rangeLabel = { 30: "30 jours", 90: "90 jours", all: "12 mois" }[liView.range] || `${days} jours`;
-  const seg = `<div class="seg">${[["30", "30 j"], ["90", "90 j"], ["all", "12 mois"]].map(([v, l]) => `<button class="chip ${liView.range === v ? "on" : ""}" data-act="li-range" data-v="${v}">${l}</button>`).join("")}</div>`;
-  const k = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
-  const kpis = `<div class="card"><h3>Tes chiffres · ${rangeLabel}</h3>${seg}<div class="kpis">
-    ${k(fmtN(s.followers), "abonnés aujourd'hui")}${k(fmtN(sum(win, 1)), "impressions")}${k(fmtN(sum(win, 2)), "interactions")}
-    ${k("+" + fmtN(sum(win, 3)), "nouveaux abonnés")}${k(fmtPct(sum(win, 1) ? (100 * sum(win, 2)) / sum(win, 1) : null), "taux d'engagement")}${k(fmtN(s.medianImpressions), "impressions / post (médiane)")}</div>`;
+  const ranking = s.ranking || [];
+  if (!ser.length) return head + rankHtml(ranking, null) + analysisHtml(ins, a);
 
-  // Courbes
-  const charts = ser.length ? `<h3 style="margin-top:14px">📈 Évolution</h3>
-    ${chartHtml("impr", "Impressions", win, 1, sum(win, 1), delta(1), s.ranking)}
-    ${chartHtml("eng", "Interactions", win, 2, sum(win, 2), delta(2), s.ranking)}
-    ${chartHtml("fol", "Abonnés", win, 4, win.at(-1)?.[4], ` <span class="sub">+${fmtN(sum(win, 3))} sur la période</span>`)}
-    <p class="hint">Touche ou glisse sur une courbe pour voir le détail. <span style="color:var(--mark)">●</span> = un de tes 5 posts les plus vus.${liView.range === "all" ? " Sur 12 mois, chaque point = une semaine." : ""}</p></div>` : "</div>";
+  // Période choisie et période précédente de même durée (pour la croissance).
+  const P = liPeriod(ser);
+  const win = ser.filter((r) => r[0] >= P.from && r[0] <= P.to);
+  const prevFrom = addDays(P.from, -P.days);
+  const prev = prevFrom >= P.first ? ser.filter((r) => r[0] >= prevFrom && r[0] < P.from) : null;
+  const sum = (rows, c) => rows.reduce((t, r) => t + (r[c] || 0), 0);
+  const I = sum(win, 1), E = sum(win, 2), gained = sum(win, 3);
+  const rate = I ? (100 * E) / I : null;
+  const prevRate = prev && sum(prev, 1) ? (100 * sum(prev, 2)) / sum(prev, 1) : null;
+  const vsPrev = prev ? ` vs les ${fmtN(P.days)} j d'avant` : "";
+  const inPeriod = ranking.filter((p) => postDay(p) >= P.from && postDay(p) <= P.to);
+  const perPost = median(inPeriod.filter((p) => p.impressions != null).map((p) => p.impressions));
 
-  // Classement des posts
+  const chip = (act, cur) => ([v, l]) => `<button class="chip ${cur === v ? "on" : ""}" data-act="${act}" data-v="${v}">${l}</button>`;
+  const period = `<div class="seg">${RANGES.map(chip("li-range", liView.range)).join("")}</div>
+    <div class="dates"><label>Du <input type="date" data-li-date="from" value="${P.from}" min="${P.first}" max="${P.last}"></label><label>au <input type="date" data-li-date="to" value="${P.to}" min="${P.first}" max="${P.last}"></label></div>`;
+  const k = (v, l, sub = "") => `<div class="kpi"><b>${v}</b><span>${l}</span>${sub ? `<em>${sub}</em>` : ""}</div>`;
+  const kpis = `<div class="card"><h3>Tes chiffres · du ${esc(fmtLong(P.from))} au ${esc(fmtLong(P.to))}</h3>${period}<div class="kpis">
+    ${k(fmtN(s.followers), "abonnés aujourd'hui", `<span class="dl ${gained >= 0 ? "up" : "down"}">${signed(gained)}</span> nouveaux sur la période${prev ? ` ${arrow(pctChange(gained, sum(prev, 3)))}${vsPrev}` : ""}`)}
+    ${k(fmtN(I), "impressions", prev ? arrow(pctChange(I, sum(prev, 1))) + vsPrev : "")}
+    ${k(fmtN(E), "interactions", prev ? arrow(pctChange(E, sum(prev, 2))) + vsPrev : "")}
+    ${k(fmtPct(rate), "taux d'engagement", rate != null && prevRate != null ? arrow(Math.round((rate - prevRate) * 100) / 100, " pt") + vsPrev : "")}
+    ${k(fmtN(perPost), "impressions / post (médiane)", inPeriod.length ? `${inPeriod.length} post${inPeriod.length > 1 ? "s" : ""} sur la période` : "aucun post sur la période")}</div>`;
+
+  // Courbes, par jour, semaine ou mois.
+  const buckets = liBuckets(win, liView.grain, P.last);
+  const grainName = { day: "jour", week: "semaine", month: "mois" }[liView.grain];
+  const ctrl = `<div class="ctrls"><div><span>Par</span>${GRAINS.map(chip("li-grain", liView.grain)).join("")}</div><div><span>Échelle</span>${SCALES.map(chip("li-scale", liView.scale)).join("")}</div></div>`;
+  const top5 = inPeriod.filter((p) => p.impressions != null).sort((x, y) => y.impressions - x.impressions).slice(0, 5);
+  const charts = `<h3 style="margin-top:14px">📈 Évolution</h3>${ctrl}
+    ${chartHtml("impr", "Impressions", buckets, 1, I, prev ? arrow(pctChange(I, sum(prev, 1))) + `<span class="sub">${vsPrev}</span>` : "", top5)}
+    ${chartHtml("eng", "Interactions", buckets, 2, E, prev ? arrow(pctChange(E, sum(prev, 2))) + `<span class="sub">${vsPrev}</span>` : "")}
+    ${chartHtml("fol", "Nouveaux abonnés", buckets, 3, gained, prev ? arrow(pctChange(gained, sum(prev, 3))) + `<span class="sub">${vsPrev}</span>` : "")}
+    <p class="hint">Chaque point = un${liView.grain === "week" ? "e" : ""} ${grainName}. Touche ou glisse sur une courbe pour voir le détail. <span style="color:var(--mark)">●</span> = un de tes 5 posts les plus vus de la période.${liView.grain !== "day" ? ` Pointillés = ${grainName} incomplet${liView.grain === "week" ? "e" : ""} (coupé${liView.grain === "week" ? "e" : ""} par la période ou en cours).` : ""} Nouveaux abonnés : le chiffre de LinkedIn, sans déduire les désabonnements.${liView.scale === "fit" ? " Échelle ajustée : les pics hors norme sont coupés en haut du graphique, leur vraie valeur est indiquée ↑." : ""}</p></div>`;
+
+  return head + kpis + charts + tableHtml(buckets) + rankHtml(inPeriod, P) + analysisHtml(ins, a);
+}
+
+// Tableau semaine par semaine (ou mois par mois, jour par jour), le plus récent en haut.
+function tableHtml(buckets) {
+  if (!buckets.length) return "";
+  const title = { day: "📅 Jour par jour", week: "📅 Semaine par semaine", month: "📅 Mois par mois" }[liView.grain];
+  const rows = buckets.map((b, i) => {
+    const p = buckets[i - 1];
+    const d = p && !p.partial && !b.partial ? pctChange(b.v[1], p.v[1]) : null;
+    const rate = b.v[1] ? (100 * (b.v[2] || 0)) / b.v[1] : null;
+    return `<tr><td>${esc(b.short)}${b.note ? `<small>${esc(b.ongoing ? "en cours" : `${b.days} j`)}</small>` : ""}</td><td>${fmtN(b.v[1])}${d != null ? `<small>${arrow(d)}</small>` : ""}</td><td>${fmtN(b.v[2])}<small>${fmtPct(rate)}</small></td><td>${b.v[3] == null ? "–" : signed(b.v[3])}</td></tr>`;
+  }).reverse();
+  const shown = liView.allRows ? rows : rows.slice(0, 12);
+  return `<div class="card"><h3>${title}</h3><div class="tbl"><table class="grp"><tr><th>${{ day: "jour", week: "semaine du", month: "mois" }[liView.grain]}</th><th>impressions</th><th>interactions<small>taux</small></th><th>nouveaux abonnés</th></tr>${shown.join("")}</table></div>
+    ${rows.length > 12 ? `<button class="btn sm ghost" data-act="li-rows" style="margin-top:8px">${liView.allRows ? "Réduire" : `Voir tout (${rows.length} lignes)`}</button>` : ""}
+    <p class="hint">La flèche compare à la ligne du dessous (si les deux sont complètes). « en cours » ou « 4 j » : ${{ day: "jour", week: "semaine", month: "mois" }[liView.grain]} incomplet${liView.grain === "week" ? "e" : ""} sur la période.</p></div>`;
+}
+
+// Classement des posts publiés sur la période.
+function rankHtml(posts, P) {
   const [rl, rf] = RANKS[liView.rank] || RANKS.impressions;
-  const ranked = (s.ranking || []).filter((p) => rf(p) != null).sort((x, y) => rf(y) - rf(x));
+  const ranked = posts.filter((p) => rf(p) != null).sort((x, y) => rf(y) - rf(x));
   const fmtR = (p) => (liView.rank === "rate" ? fmtPct(rf(p)) : fmtN(rf(p)));
   const max = ranked.length ? rf(ranked[0]) || 1 : 1;
   const top = ranked[0];
-  const rank = `<div class="card"><h3>🏆 Tes posts qui ont le plus marché</h3>
+  const name = rl.replace(/^\S+ /, "");
+  return `<div class="card"><h3>🏆 Tes posts qui ont le plus marché${P ? ` · du ${esc(fmtDay(P.from))} au ${esc(fmtDay(P.to))}` : ""}</h3>
     <div class="seg">${Object.entries(RANKS).map(([key, [l]]) => `<button class="chip ${liView.rank === key ? "on" : ""}" data-act="li-rank" data-v="${key}">${l}</button>`).join("")}</div>
-    ${top ? `<a class="hero1" href="${esc(top.url)}" target="_blank" rel="noopener"><span class="st">N°1 · ${esc(rl.replace(/^\S+ /, ""))}</span>
+    ${top ? `<a class="hero1" href="${esc(top.url)}" target="_blank" rel="noopener"><span class="st">N°1 · ${esc(name)}</span>
       <div class="t">${esc(postTitle(top))}…</div>
-      <div class="m"><span><b>${fmtN(top.impressions)}</b> impressions</span><span><b>${fmtN(top.engagements)}</b> interactions</span>${top.rate != null ? `<span><b>${fmtPct(top.rate)}</b> taux</span>` : ""}${top.followersGained != null ? `<span><b>+${fmtN(top.followersGained)}</b> abonnés</span>` : ""}<span>${top.publishedAt ? esc(fmtDay(top.publishedAt.slice(0, 10), { day: "numeric", month: "long", year: "numeric" })) : ""}</span></div></a>` : `<p class="hint">Aucun post avec ce chiffre dans l'export.</p>`}
+      <div class="m"><span><b>${fmtN(top.impressions)}</b> impressions</span><span><b>${fmtN(top.engagements)}</b> interactions</span>${top.rate != null ? `<span><b>${fmtPct(top.rate)}</b> taux</span>` : ""}<span>${top.publishedAt ? esc(fmtDay(postDay(top), { day: "numeric", month: "long", year: "numeric" })) : ""}</span></div></a>`
+      : `<p class="hint">${P ? "Aucun post de l'export publié sur cette période." : "Aucun post avec ce chiffre dans l'export."}</p>`}
     ${ranked.slice(1, 10).map((p, i) => `<a class="rk" href="${esc(p.url)}" target="_blank" rel="noopener"><span class="n">${i + 2}</span><span><div class="t">${esc(postTitle(p))}…</div>
-      <div class="m">${fmtR(p)} ${esc(rl.replace(/^\S+ /, "").toLowerCase())} · ${p.publishedAt ? esc(fmtDay(p.publishedAt.slice(0, 10), { day: "numeric", month: "short", year: "2-digit" })) : ""}</div>
+      <div class="m">${fmtR(p)} ${esc(name.toLowerCase())} · ${p.publishedAt ? esc(fmtDay(postDay(p), { day: "numeric", month: "short", year: "2-digit" })) : ""}</div>
       <div class="b" style="width:${Math.max(1, (100 * rf(p)) / max)}%"></div></span></a>`).join("")}
-    <p class="hint">${liView.rank === "followersGained" ? "Les abonnés gagnés ne sont donnés que pour les posts récents." : liView.rank === "rate" ? "Posts avec au moins 300 impressions." : "LinkedIn n'exporte que les 50 meilleurs posts de l'année."} Touche un post pour l'ouvrir.</p></div>`;
+    <p class="hint">${liView.rank === "rate" ? "Posts avec au moins 300 impressions. " : ""}LinkedIn n'exporte que les 50 meilleurs posts de l'année. Touche un post pour l'ouvrir.</p></div>`;
+}
 
+function analysisHtml(ins, a) {
   const ul = (t, xs) => (xs && xs.length ? `<h4>${t}</h4><ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
-  const analysis = a ? `<div class="card ins"><h3>🧠 Ce que montrent tes stats</h3><p>${esc(a.summary)}</p>
+  return a ? `<div class="card ins"><h3>🧠 Ce que montrent tes stats</h3><p>${esc(a.summary)}</p>
     ${ul("✅ Ce qui marche", a.what_works)}${ul("⛔ À éviter", a.what_to_avoid)}${a.best_times ? `<h4>🕒 Quand publier</h4><p>${esc(a.best_times)}</p>` : ""}
     ${ul("🪝 Accroches qui marchent", a.hook_patterns)}${ul("✍️ Règles pour tes prochains posts", a.writing_rules)}${ul("🧪 À tester", a.topics_to_test)}
     <p class="hint">Fiabilité : ${esc(a.confidence)} · analyse ${ins.analysisAt ? ago(ins.analysisAt) : ""}</p></div>`
     : `<div class="card"><p class="hint">🧠 L'analyse par Claude apparaîtra ici après l'import (clé ANTHROPIC_API_KEY nécessaire).</p></div>`;
-  const grp = (t, rows) => (rows && rows.length ? `<h4>${t}</h4><table class="grp"><tr><th></th><th>posts</th><th>impr. médianes</th><th>taux</th></tr>${rows.map((r) => `<tr><td>${esc(r.key)}</td><td>${r.posts}</td><td>${fmtN(r.medianImpressions)}</td><td>${fmtPct(r.medianRate)}</td></tr>`).join("")}</table>` : "");
-  const demo = (s.demographics || []).filter((d) => d.scope !== "contenu");
-  const demoCats = [...new Set(demo.map((d) => d.category))];
-  const groups = `<div class="card ins"><h3>📐 Détail</h3>${grp("Par jour de publication", s.byWeekday)}${grp("Par heure de publication (8 meilleures)", (s.byHour || []).slice(0, 8))}
-    ${demoCats.length ? `<h4>👥 Qui te suit</h4>${demoCats.map((c) => `<p class="hint"><b>${esc(c)}</b> : ${demo.filter((d) => d.category === c).slice(0, 4).map((d) => `${esc(d.value)} (${d.percent < 1 ? "< 1" : fmtN(d.percent)} %)`).join(", ")}</p>`).join("")}` : ""}</div>`;
-  return head + kpis + charts + rank + analysis + groups;
 }
 
-// Courbe : une seule mesure par graphique (pas de double axe). Sur 12 mois, regroupement par semaine.
-function chartBins(rows, col) {
-  if (rows.length <= 120) return rows.map((r) => ({ from: r[0], to: r[0], v: r[col] }));
-  const out = [];
-  for (let end = rows.length; end >= 7; end -= 7) { // semaines complètes, la dernière finit aujourd'hui
-    const chunk = rows.slice(end - 7, end);
-    const vals = chunk.map((r) => r[col]).filter((v) => v != null);
-    out.unshift({ from: chunk[0][0], to: chunk.at(-1)[0], v: vals.length ? (col === 4 ? vals.at(-1) : vals.reduce((a, b) => a + b, 0)) : null });
-  }
-  return out;
+// Échelle ajustée : une valeur est un pic hors norme si elle dépasse à la fois 3 fois le 3e quartile
+// et le 85e centile (donc au plus 15 % des points). Les pics sont coupés en haut du graphique.
+function peakCap(vals) {
+  if (vals.length < 4) return Infinity;
+  const s = [...vals].sort((x, y) => x - y);
+  const q = (p) => { const i = (s.length - 1) * p, f = Math.floor(i), c = Math.min(f + 1, s.length - 1); return s[f] + (s[c] - s[f]) * (i - f); };
+  const cap = Math.max(3 * q(0.75), q(0.85));
+  return cap > 0 ? cap : Infinity;
 }
+// Haut d'échelle « rond » : 1, 1,2, 1,5, 2, 2,5, 3, 4, 5, 6, 8 × 10^n.
+const niceCeil = (v) => { if (!(v > 0)) return 1; const p = 10 ** Math.floor(Math.log10(v)); return [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((m) => m * p >= v * 0.9999) * p; };
+
+// Courbe : une seule mesure par graphique (pas de double axe). Colonnes : 1 impressions, 2 interactions, 3 nouveaux abonnés.
 const liCharts = {};
-function chartHtml(id, label, rows, col, total, extra, ranking) {
-  const bins = chartBins(rows, col).filter((b) => b.v != null);
+function chartHtml(id, label, buckets, col, total, extra, topPosts = []) {
+  const bins = buckets.filter((b) => b.v[col] != null).map((b) => ({ ...b, val: b.v[col] }));
   if (bins.length < 2) return "";
-  const vals = bins.map((b) => b.v);
-  let lo = col === 4 ? Math.min(...vals) : 0, hi = Math.max(...vals);
-  if (hi === lo) hi = lo + 1;
-  const pad = col === 4 ? (hi - lo) * 0.1 : 0;
-  lo = Math.max(0, lo - pad); hi += pad;
-  const X = (i) => (100 * i) / (bins.length - 1), Y = (v) => 100 - (100 * (v - lo)) / (hi - lo);
-  const pts = bins.map((b, i) => `${X(i).toFixed(2)},${Y(b.v).toFixed(2)}`).join(" ");
-  // Repères : les 5 posts les plus vus, placés sur le point de leur jour (ou de leur semaine).
-  const marks = (ranking || []).filter((p) => p.impressions != null && p.publishedAt).sort((x, y) => y.impressions - x.impressions).slice(0, 5)
-    .map((p) => { const d = p.publishedAt.slice(0, 10); const i = bins.findIndex((b) => d >= b.from && d <= b.to); return i < 0 ? null : { i, p }; }).filter(Boolean);
+  const vals = bins.map((b) => b.val);
+  const cap = liView.scale === "fit" ? peakCap(vals) : Infinity;
+  const kept = vals.filter((v) => v <= cap);
+  const lo = Math.min(0, ...vals), hi = niceCeil(Math.max(...kept) * (kept.length < vals.length ? 1.08 : 1));
+  const clipped = (v) => v > hi;
+  const X = (i) => (100 * i) / (bins.length - 1), Y = (v) => 100 - (100 * (Math.min(Math.max(v, lo), hi) - lo)) / (hi - lo);
+  const P = (i) => `${X(i).toFixed(2)},${Y(bins[i].val).toFixed(2)}`;
+  let solid = "", dash = "";
+  for (let i = 0; i < bins.length - 1; i++) {
+    const seg = `M${P(i)}L${P(i + 1)}`;
+    if (bins[i].partial || bins[i + 1].partial) dash += seg; else solid += seg;
+  }
+  // Étiquettes des pics coupés : la plus haute d'abord, sans chevauchement.
+  const peaks = [];
+  bins.map((b, i) => ({ i, v: b.val })).filter((p) => clipped(p.v)).sort((x, y) => y.v - x.v)
+    .forEach((p) => { if (!peaks.some((q) => Math.abs(X(q.i) - X(p.i)) < 25)) peaks.push(p); });
+  // Repères : les 5 posts les plus vus de la période, placés sur leur jour (ou leur semaine, leur mois).
+  const marks = topPosts.map((p) => { const d = postDay(p); const i = bins.findIndex((b) => d >= b.from && d <= b.to); return i < 0 ? null : { i, p }; }).filter(Boolean);
   liCharts[id] = { bins, col, label, marks, X, Y };
   const mid = (lo + hi) / 2;
-  return `<div class="lichart" data-chart="${id}"><h4>${esc(label)}</h4><div><span class="big">${fmtN(total)}</span>${extra || ""}</div>
+  const sw = 'vector-effect="non-scaling-stroke"';
+  return `<div class="lichart" data-chart="${id}"><h4>${esc(label)}</h4><div><span class="big">${fmtN(total)}</span> ${extra || ""}</div>
     <div class="plot">
       <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-label="${esc(label)}">
-        <line x1="0" x2="100" y1="${Y(hi)}" y2="${Y(hi)}" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
-        <line x1="0" x2="100" y1="${Y(mid)}" y2="${Y(mid)}" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
-        <line x1="0" x2="100" y1="100" y2="100" stroke="var(--muted)" stroke-opacity=".5" vector-effect="non-scaling-stroke"/>
-        ${col === 4 ? "" : `<polygon points="0,100 ${pts} 100,100" fill="var(--chart)" fill-opacity=".12"/>`}
-        <polyline points="${pts}" fill="none" stroke="var(--chart)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        <line x1="0" x2="100" y1="0" y2="0" stroke="var(--line)" ${sw}/>
+        <line x1="0" x2="100" y1="50" y2="50" stroke="var(--line)" ${sw}/>
+        <line x1="0" x2="100" y1="100" y2="100" stroke="var(--muted)" stroke-opacity=".5" ${sw}/>
+        <polygon points="0,100 ${bins.map((b, i) => P(i)).join(" ")} 100,100" fill="var(--chart)" fill-opacity=".12"/>
+        ${solid ? `<path d="${solid}" fill="none" stroke="var(--chart)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" ${sw}/>` : ""}
+        ${dash ? `<path d="${dash}" fill="none" stroke="var(--chart)" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round" ${sw}/>` : ""}
       </svg>
-      <span class="yl" style="top:${Y(hi)}%">${fmtN(Math.round(hi))}</span><span class="yl" style="top:${Y(mid)}%">${fmtN(Math.round(mid))}</span>
-      ${col === 1 ? marks.map((m) => `<span class="pm" style="left:${X(m.i)}%;top:${Y(bins[m.i].v)}%"></span>`).join("") : ""}
+      <span class="yl" style="top:0%">${fmtN(Math.round(hi))}</span><span class="yl" style="top:50%">${fmtN(Math.round(mid))}</span>
+      ${bins.map((b, i) => (b.partial ? `<span class="pp" style="left:${X(i)}%;top:${Y(b.val)}%"></span>` : "")).join("")}
+      ${peaks.map((p) => `<span class="pk${X(p.i) > 75 ? " r" : ""}" style="left:${X(p.i)}%">↑ ${fmtN(p.v)}</span>`).join("")}
+      ${marks.map((m) => `<span class="pm" style="left:${X(m.i)}%;top:${Y(bins[m.i].val)}%"></span>`).join("")}
       <span class="hl-line"></span><span class="hd"></span><div class="tip"></div>
     </div>
     <div class="xl"><span>${esc(fmtDay(bins[0].from))}</span><span>${esc(fmtDay(bins[Math.floor(bins.length / 2)].from))}</span><span>${esc(fmtDay(bins.at(-1).to))}</span></div></div>`;
@@ -1009,17 +1105,29 @@ function chartHover(e) {
   const c = liCharts[el.dataset.chart]; if (!c) return;
   const plot = el.querySelector(".plot"), r = plot.getBoundingClientRect();
   const i = Math.max(0, Math.min(c.bins.length - 1, Math.round(((e.clientX - r.left) / r.width) * (c.bins.length - 1))));
-  const b = c.bins[i], x = c.X(i), y = c.Y(b.v);
+  const b = c.bins[i], x = c.X(i), y = c.Y(b.val), p = c.bins[i - 1];
   const line = plot.querySelector(".hl-line"), dot = plot.querySelector(".hd"), tip = plot.querySelector(".tip");
   line.style.display = dot.style.display = tip.style.display = "block";
   line.style.left = x + "%"; dot.style.left = x + "%"; dot.style.top = y + "%";
-  const when = b.from === b.to ? fmtDay(b.from, { weekday: "short", day: "numeric", month: "short" }) : `sem. du ${fmtDay(b.from)}`;
-  const posts = c.col === 1 ? c.marks.filter((m) => m.i === i).map((m) => `<div>⭐ ${esc(postTitle(m.p))}…</div>`).join("") : "";
-  tip.innerHTML = `<div>${esc(when)}</div><b>${fmtN(b.v)}</b> ${esc(c.col === 4 ? "abonnés" : c.label.toLowerCase())}${posts}`;
+  const d = p && !p.partial && !b.partial ? pctChange(b.val, p.val) : null;
+  const posts = c.marks.filter((m) => m.i === i).map((m) => `<div>⭐ ${esc(postTitle(m.p))}…</div>`).join("");
+  tip.innerHTML = `<div>${esc(b.label)}${b.note ? ` <small>(${esc(b.note)})</small>` : ""}</div><b>${fmtN(b.val)}</b> ${esc(c.label.toLowerCase())}${d != null ? `<div>${arrow(d)} vs précédent${liView.grain === "week" ? "e" : ""}</div>` : ""}${posts}`;
   tip.style.left = Math.min(Math.max(x, 22), 78) + "%";
 }
 document.addEventListener("pointermove", chartHover);
 document.addEventListener("pointerdown", chartHover);
+// Dates choisies à la main : la période devient « personnalisée ».
+document.addEventListener("change", (e) => {
+  const inp = e.target.closest?.("[data-li-date]");
+  const ser = li.insights?.summary?.series || [];
+  if (!inp || !inp.value || !ser.length) return;
+  const P = liPeriod(ser);
+  liView.from = inp.dataset.liDate === "from" ? inp.value : P.from;
+  liView.to = inp.dataset.liDate === "to" ? inp.value : P.to;
+  liView.range = "custom";
+  store.set("liRange", "custom"); store.set("liFrom", liView.from); store.set("liTo", liView.to);
+  render();
+});
 
 // Conversion de l'export .xlsx dans le navigateur (SheetJS), compression, puis envoi au workflow.
 async function loadSheetJs() {
@@ -1138,6 +1246,9 @@ async function liAction(t) {
     if (act === "li-import") { $("liFile").click(); return; }
     if (act === "li-range") { liView.range = t.dataset.v; store.set("liRange", liView.range); render(); return; }
     if (act === "li-rank") { liView.rank = t.dataset.v; store.set("liRank", liView.rank); render(); return; }
+    if (act === "li-grain") { liView.grain = t.dataset.v; store.set("liGrain", liView.grain); render(); return; }
+    if (act === "li-rows") { liView.allRows = !liView.allRows; render(); return; }
+    if (act === "li-scale") { liView.scale = t.dataset.v; store.set("liScale", liView.scale); render(); return; }
     if (act === "li-analyze") {
       if (!cfg.token) { $("dlgSettings").showModal(); return; }
       await gh(`/repos/${cfg.repo}/actions/workflows/linkedin-stats.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: cfg.branch, inputs: { mode: "analyser" } }) });
