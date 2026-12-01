@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "id": "1db18ab93e",
+      "publishedAt": "2026-12-01T22:24:01.956Z",
+      "brand": "investisseur",
+      "status": "done",
+      "manual": true,
+      "title": "Avec 100 actions TotalEnergies, tu aurais touché 2 889 € de dividendes en dix ans.",
+      "topic": "Je veux faire un caroussels pour présenter le dividende de totalenergies \n\nen mode \"combien tu aurais eu de dividendes si tu avais acheté 100 actions totalenergies\" \n\nmontre le résultat et l'historique du dividende",
+      "summary": "",
+      "link": "",
+      "source": "Sujet libre",
+      "pages": null,
+      "category": "Bourse",
+      "generatedAt": "2026-12-01T22:28:02.397Z",
+      "carousel": {
+        "dir": "carousels/2026-12-01/investisseur-avec-100-actions-totalenergies-tu-aurais-1db18ab93e",
+        "files": [
+          "slide-01.jpg",
+          "slide-02.jpg",
+          "slide-03.jpg",
+          "slide-04.jpg",
+          "slide-05.jpg",
+          "slide-06.jpg",
+          "slide-07.jpg",
+          "slide-08.jpg",
+          "slide-09.jpg",
+          "slide-10.jpg",
+          "slide-11.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "carousel",
+        "slides": 11,
+        "category": "Bourse",
+        "hooks": [
+          "100 actions TotalEnergies t'ont rapporté 340 € de dividendes au titre de 2025.",
+          "Le dividende de TotalEnergies n'a baissé qu'une seule fois en dix ans.",
+          "Depuis 2016, le dividende de TotalEnergies est passé de 2,45 € à 3,40 €."
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    },
+    {
       "id": "987e5937db",
       "publishedAt": "2026-12-01T22:20:02.792Z",
       "brand": "investisseur",
@@ -35,5 +78,5 @@
       "instructions": "L'image est bonne mais pas besoin du \"premier coup de pousse..\" et faut indiquer le % d'augmentation \n\nJ'aurais plutôt mis quelque de connu en photo genre Macron "
     }
   ],
-  "updatedAt": "2026-12-01T22:27:30.097Z"
+  "updatedAt": "2026-12-01T22:28:07.590Z"
 }
