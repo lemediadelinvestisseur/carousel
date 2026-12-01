@@ -13,7 +13,7 @@ const Slide = z.object({
   kind: z.enum(["cover", "photo", "stat", "bars", "rank", "cta"]),
   kicker: z.string().describe("Étiquette de la page en MAJUSCULES, 1 à 3 mots (L'EXPLICATION, LES FOYERS, LE SOMMET, LE CONTEXTE, ET APRÈS ?…). Vide pour cover, rank et cta"),
   title: z.string().describe("cover : l'accroche, UNE phrase courte de 6 à 14 mots terminée par un point, sans **. photo/stat/bars : titre court (3 à 7 mots), sans **. rank : le nom de l'élément classé. cta : question courte"),
-  body: z.string().describe("photo : 1 ou 2 paragraphes courts séparés par un saut de ligne, 18 à 40 mots au total, mots-clés entre **…**. stat/bars : UNE phrase de 12 à 28 mots. rank : une phrase de 10 à 22 mots. cover/cta : vide"),
+  body: z.string().describe("photo : 1 ou 2 paragraphes courts séparés par un saut de ligne, 15 à 35 mots au total (le texte est posé sur la photo), mots-clés entre **…**. stat/bars : UNE phrase de 12 à 28 mots. rank : une phrase de 10 à 22 mots. cover/cta : vide"),
   stat: z.object({
     value: z.string().describe("Le chiffre affiché en très gros, format français : « 47,7 % », « 92,6 Md€ », « x3 », « 1 322 € »"),
     label: z.string().describe("Ce que mesure le chiffre, 2 à 6 mots (« des foyers imposés »)"),
@@ -133,7 +133,7 @@ const COVER_GUIDE = `COUVERTURE (elle décide de tout : on doit comprendre l'inf
 
 const INNER_GUIDE = `PAGES INTÉRIEURES (format carousel). RÈGLE D'OR : chaque page montre quelque chose — une photo OU un graphique. Jamais une page de texte seul.
 Types de pages :
-- kind=photo : une photo en haut + étiquette + titre court + 1 ou 2 paragraphes courts. Pour raconter, expliquer, contextualiser. image_query OBLIGATOIRE et précise (la personne, le lieu, le bâtiment, l'objet dont parle la page).
+- kind=photo : une photo plein cadre, avec en bas l'étiquette, un titre court et 1 ou 2 paragraphes courts posés sur la photo. Pour raconter, expliquer, contextualiser. image_query OBLIGATOIRE et précise (la personne, le lieu, le bâtiment, l'objet dont parle la page).
 - kind=stat : UN chiffre clé affiché en très gros. Si c'est un pourcentage de 0 à 100, remplis stat.percent (jauge) et, si utile, un repère de comparaison (marker_percent + marker_label, ex : niveau d'une année passée). Une phrase de contexte dans body.
 - kind=bars : comparaison chiffrée de 2 à 6 éléments (catégories, années, pays, villes, entreprises) en barres horizontales. Mets les éléments dans un ordre logique (croissant, décroissant ou chronologique).
 - kind=rank : UN élément d'un classement par page, en photo plein cadre (ville, pays, entreprise, personne). Pour un classement (« les 5 villes où… », « les pays les plus… »), fais UNE PAGE kind=rank PAR ÉLÉMENT, jusqu'à 10, dans l'ordre du classement (N°1 d'abord, ou compte à rebours si c'est plus fort). image_query = « <ville> panorama » / « <ville> skyline golden hour » / « <pays> landmark » / « <entreprise> headquarters ». rank.figures = 1 à 3 chiffres clés de l'élément.

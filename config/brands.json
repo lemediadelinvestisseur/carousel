@@ -24,7 +24,8 @@
       "tag": "#E8323C",
       "underline": "#2E6BF0",
       "glow": "rgba(46,107,240,.42)",
-      "serifFont": "Playfair Display"
+      "serifFont": "Noto Serif Display",
+      "serifStretch": "87.5%"
     },
     "keywords": [
       "bourse",
@@ -129,7 +130,8 @@
       "tag": "#2F5CFF",
       "underline": "#2F5CFF",
       "glow": "rgba(47,92,255,.5)",
-      "serifFont": "Playfair Display"
+      "serifFont": "Noto Serif Display",
+      "serifStretch": "87.5%"
     },
     "keywords": [
       "immobilier",
