@@ -25,7 +25,7 @@ Il n'y a plus de collecte automatique d'actus : rien n'est proposé, c'est toi q
   - *chiffre* : un gros chiffre, en jauge si c'est un pourcentage (avec un repère de comparaison) ;
   - *barres* : comparaison de 2 à 6 éléments ;
   - *classement* : **une page par élément** (ville, pays, entreprise) avec sa photo plein cadre, son rang et ses chiffres clés.
-- **Dernière page** : une question pour les commentaires + bouton d'abonnement.
+- **Dernière page (abonnement)** : la photo de couverture en grand, « 🔔 Abonne-toi à LMI — pour ne rien louper de l'actualité », et un téléphone qui montre le profil Instagram du compte (bouton « S'abonner », bio, derniers posts avec ce post en premier). Textes et bio : `ctaSlide` dans `config/brands.json`. La question pour les commentaires est à la fin de la description du post.
 - Si Claude est indisponible (crédit épuisé, clé invalide), rien n'est généré et une notification ⚠️ explique pourquoi.
 
 ## Comment ça marche au quotidien

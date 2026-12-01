@@ -79,8 +79,8 @@
     "template": "story",
     "logo": "",
     "ctaSlide": {
-      "title": "Abonne-toi au Média de l'investisseur",
-      "subtitle": "Chaque jour, l'actu qui touche ton argent.",
+      "title": "Abonne-toi à LMI",
+      "subtitle": "pour ne rien louper de l'actualité",
       "bio": [
         "📊 L'actu des marchés, en clair",
         "🚀 Bourse, crypto, French Tech",
@@ -163,7 +163,7 @@
     "template": "story",
     "ctaSlide": {
       "title": "Abonne-toi à 21m2",
-      "subtitle": "Chaque jour, l'actu qui touche ton logement.",
+      "subtitle": "pour ne rien louper de l'actu immo",
       "bio": [
         "🏠 L'actu immo qui touche ton patrimoine",
         "📈 Prix, crédit, locatif, fiscalité",
