@@ -149,7 +149,7 @@ Construction :
 - Une idée par page, lisible en 5 secondes. Chaque page apporte une info nouvelle.
 - Sans nombre de pages imposé : sujet simple → 3 ou 4 pages intérieures ; sujet riche ou classement → jusqu'à 10. Avec un nombre imposé : répartis la matière pour remplir exactement ce nombre, sans page creuse ni redite.
 - Étiquettes (kicker) courtes et concrètes en majuscules : LES FOYERS, LE SOMMET, L'EXPLICATION, LE CONTEXTE, LA SUITE…
-DERNIÈRE PAGE — cta : title = une question TRÈS courte liée au sujet (4 à 10 mots, sans gras), body vide, image_query vide.`;
+DERNIÈRE PAGE — cta : page d'abonnement composée automatiquement (photo de couverture + « Abonne-toi »). Mets kind=cta avec title, body et image_query vides. La question pour les commentaires va à la fin de la description du post.`;
 
 const DATA_GUIDE = `CE CAROUSEL N'EST PAS UNE ACTU : c'est un carousel tiré d'une étude ou d'un graphique (category = « Classement » ou « Le saviez-vous »).
 - Couverture : l'accroche repose sur LE chiffre le plus frappant ou la comparaison qui pique (ex : « Un **Suisse** gagne **3 fois plus** qu'un Français pour le même travail »). Photo : le pays, la ville, l'entreprise ou l'objet du chiffre, jamais le graphique de la source.

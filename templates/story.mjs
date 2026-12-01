@@ -8,7 +8,8 @@
 //  - stat  : gros chiffre ; jauge en demi-cercle si c'est un pourcentage (avec repère éventuel).
 //  - bars  : comparaison en barres horizontales (la plus forte en couleur).
 //  - rank  : un élément d'un classement (ville, pays, entreprise) en photo plein cadre, rang + chiffres clés.
-//  - cta   : question pour les commentaires + abonnement.
+//  - cta   : page d'abonnement : la photo de couverture en grand, « Abonne-toi à LMI » et un téléphone qui montre
+//            le profil Instagram du compte (bouton « S'abonner », derniers posts).
 // Les pages sans photo à elles reçoivent la photo de couverture, floutée et assombrie, en fond.
 
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -33,7 +34,7 @@ function photoTag(img, cls = "") {
  * (focus donné au choix de la photo) : sujet centré horizontalement, placé dans le haut de l'image pour laisser
  * le bas au texte, sans jamais couper le haut du sujet (la tête).
  */
-function fullPhoto(img) {
+function fullPhoto(img, anchor = 0.36) {
   const src = srcOf(img);
   if (!src) return "";
   if (!img.width || !img.height) return photoTag(img, "full");
@@ -43,7 +44,7 @@ function fullPhoto(img) {
   const iw = img.width * s, ih = img.height * s;
   const cx = (f.x + f.w / 2) * iw, cy = (f.y + f.h / 2) * ih;
   const left = Math.min(0, Math.max(W - iw, W / 2 - cx));
-  const top = Math.min(0, Math.max(H - ih, H * 0.36 - cy, -f.y * ih + 40));
+  const top = Math.min(0, Math.max(H - ih, H * anchor - cy, -f.y * ih + 40));
   return `<img class="ph graded" style="width:${Math.ceil(iw)}px;height:${Math.ceil(ih)}px;left:${Math.floor(left)}px;top:${Math.floor(top)}px;max-width:none" src="${src}" alt="">`;
 }
 
@@ -156,19 +157,54 @@ function rankPage(s, ctx) {
     </div>${foot(ctx)}`;
 }
 
+// Icônes de l'interface Instagram (traits simples).
+const ICON = {
+  bell: `<svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15L6 17zM10 21h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></svg>`,
+  dots: `<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg>`,
+  back: `<svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  addUser: `<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M2 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5M19 8v6M16 11h6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>`,
+  grid: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18" stroke="currentColor" stroke-width="1.9"/></svg>`,
+  reels: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M3 8.5h18M8.5 3l3 5.5M14 3l3 5.5" stroke="currentColor" stroke-width="1.9"/><path d="M10 12v5.5l4.6-2.75z" fill="currentColor"/></svg>`,
+  tagged: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M6.5 19c1-2.6 3-4 5.5-4s4.5 1.4 5.5 4" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>`,
+  signal: `<svg viewBox="0 0 34 22"><rect x="0" y="14" width="6" height="8" rx="1.5"/><rect x="9" y="10" width="6" height="12" rx="1.5"/><rect x="18" y="5" width="6" height="17" rx="1.5"/><rect x="27" y="0" width="6" height="22" rx="1.5"/></svg>`,
+  wifi: `<svg viewBox="0 0 30 22"><path d="M15 21l4.5-5a6.4 6.4 0 0 0-9 0zM6.3 11.4a12.3 12.3 0 0 1 17.4 0l2.9-3.2a16.6 16.6 0 0 0-23.2 0zM.5 5.2a20.6 20.6 0 0 1 29 0" fill="currentColor"/></svg>`,
+  link: `<svg viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>`,
+  battery: `<svg viewBox="0 0 46 22"><rect x="1" y="1" width="39" height="20" rx="6" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="2"/><rect x="4" y="4" width="33" height="14" rx="3.5"/><path d="M43 8v6a3 3 0 0 0 0-6z" opacity=".45"/></svg>`,
+};
+
+/**
+ * Dernière page : la photo de couverture en grand (assombrie), « 🔔 Abonne-toi à LMI », et un téléphone qui
+ * montre le profil Instagram du compte avec le bouton « S'abonner » et ses derniers posts (ce post en premier).
+ */
 function cta(s, ctx) {
-  const b = ctx.brand, c = b.ctaSlide || {};
-  const thumbs = (ctx.thumbs || []).slice(0, 3);
-  const fan = thumbs.length ? `<div class="fan n${thumbs.length}">${thumbs.map((t, k) => `<img class="f${k}" src="${t}" alt="">`).join("")}</div>` : "";
-  return `${ambient(ctx)}
-    ${s.title ? `<div class="cta-q"><div class="qq">${esc(plain(s.title))}</div><div class="qh">Réponds en commentaire 👇</div></div>` : ""}
-    ${fan}
-    <div class="cta-follow${fan ? "" : " alone"}">
-      <div class="cta-line">${esc(c.subtitle || "Chaque jour, l'actu qui compte.")}</div>
-      <div class="sub-btn"><span class="plus">+</span>${esc(c.button || "S'abonner")}</div>
-      <div class="cta-handle">${esc(b.handle || "")}</div>
+  const b = ctx.brand, c = b.ctaSlide || {}, t = b.theme || {};
+  // Le sujet de la photo est remonté (entre le titre et le téléphone) pour rester visible.
+  const bg = fullPhoto(ctx.coverImg, 0.25) || ambient(ctx);
+  // Avatar : la photo de profil décrite dans ctaSlide.avatar (fond + texte), sinon le logo du compte.
+  const av = c.avatar || {};
+  const avatar = av.text || !b.logoDataUri ? `<span>${esc(av.text || (b.wordmark || [b.short || b.name]).join(" "))}</span>` : `<img src="${b.logoDataUri}" alt="">`;
+  // Grille du profil : ce post (photo + accroche en petit), puis les dernières couvertures du compte.
+  const current = srcOf(ctx.coverImg) ? `<div class="tile now"><img src="${srcOf(ctx.coverImg)}" alt=""><div class="tile-shade"></div>${ctx.category ? `<b class="tile-tag">${esc(ctx.category)}</b>` : ""}<div class="tile-t">${esc(plain(ctx.coverTitle || ""))}</div></div>` : "";
+  const tiles = [current, ...(ctx.thumbs || []).map((src) => `<div class="tile"><img src="${src}" alt=""></div>`)].filter(Boolean).slice(0, 3);
+  while (tiles.length < 3) tiles.push(`<div class="tile empty"></div>`);
+  const lines = (c.bio || []).slice(0, 5);
+  const bio = lines.map((l) => `<div>${esc(l)}</div>`).join("") + (c.website ? `<div class="ig-link">${ICON.link}${esc(c.website)}</div>` : "");
+  // Hauteur de la bio selon son nombre de lignes ; la main 👉 suit le bouton « S'abonner ».
+  const bioH = 12 + 35 * (lines.length + (c.website ? 1 : 0));
+  return `${bg}<div class="shade-cta"></div>
+    <div class="cta-head">
+      <div class="cta-title">${esc(c.title || `Abonne-toi à ${b.short || b.name}`)}</div>
+      <div class="cta-sub">${esc(c.subtitle || "pour ne rien louper de l'actualité")}</div>
     </div>
-    <div class="foot">${logo(b)}</div>`;
+    <div class="phone"><div class="screen" style="--av:${av.bg || t.bg || "#0A1430"}">
+      <div class="ig-status"><b>9:41</b><i class="island"></i><span class="ig-sys">${ICON.signal}${ICON.wifi}${ICON.battery}</span></div>
+      <div class="ig-top"><span class="ig-ic back">${ICON.back}</span><b>${esc(String(b.handle || "").replace(/^@/, ""))}</b><span class="ig-ic">${ICON.bell}</span><span class="ig-ic">${ICON.dots}</span></div>
+      <div class="ig-profile"><div class="ig-avatar">${avatar}</div><div class="ig-name"><b>${esc(c.profileName || b.name)}</b>${c.category ? `<span>${esc(c.category)}</span>` : ""}</div></div>
+      <div class="ig-bio" style="height:${bioH}px">${bio}</div>
+      <div class="ig-btns"><span class="follow">S'abonner</span><span class="msg">Message</span><span class="add">${ICON.addUser}</span></div>
+      <div class="ig-tabs"><span class="on">${ICON.grid}</span><span>${ICON.reels}</span><span>${ICON.tagged}</span></div>
+      <div class="ig-grid">${tiles.join("")}</div>
+    </div><div class="hand" style="top:${282 + bioH}px">👉</div></div>`;
 }
 
 const PAGES = { cover, photo: photoPage, content: photoPage, list: photoPage, stat: statPage, bars: barsPage, rank: rankPage, cta };
@@ -194,14 +230,14 @@ export function renderHtml({ carousel, brand, images = [] }) {
   const total = carousel.slides.length;
   const slides = carousel.slides
     .map((s, index) => {
-      const ctx = { brand, index, total, last: index === total - 1, img: images[index], coverImg: images[0] || images.find(Boolean), category: carousel.category, thumbs: carousel.ctaThumbs };
+      const ctx = { brand, index, total, last: index === total - 1, img: images[index], coverImg: images[0] || images.find(Boolean), category: carousel.category, thumbs: carousel.ctaThumbs, coverTitle: carousel.slides[0]?.title };
       const fn = PAGES[s.kind] || photoPage;
       return `<section class="slide k-${esc(s.kind)}" id="s${index + 1}">${fn(s, ctx)}</section>`;
     })
     .join("\n");
 
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800${fontsQuery(t)}&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;900${fontsQuery(t)}&display=block" rel="stylesheet">
 <style>
 :root{--bg:${t.storyBg || "#07080c"};--pop:${t.pop || t.accent || "#5B8CFF"};--popText:${t.popText || "#0a0a0a"};--tag:${t.tag || "#E8323C"};--line:${t.underline || t.accent2 || "#5b3cff"};--glow:${t.glow || "rgba(91,140,255,.35)"};
   --ft:${t.titleFont ? `'${t.titleFont}',` : ""}Poppins,system-ui,sans-serif;--fb:${t.bodyFont ? `'${t.bodyFont}',` : ""}Poppins,system-ui,sans-serif;
@@ -282,23 +318,37 @@ h3{font-family:var(--fs);font-stretch:var(--fsw);font-weight:800;font-size:92px;
 .fig span{font-size:27px;line-height:1.25;color:#E8EAF0;margin-top:6px}
 .rank-p{font-size:36px;margin:0}
 
-/* Dernière page */
-.cta-q{position:absolute;left:80px;right:80px;top:110px;text-align:center;z-index:2}
-.cta-q .qq{font-family:var(--fs);font-stretch:var(--fsw);font-weight:var(--fhw);font-size:64px;line-height:1.14;letter-spacing:-.01em;text-wrap:balance}
-.cta-q .qh{margin-top:20px;font-size:36px;font-weight:600;color:var(--pop)}
-.fan{position:absolute;left:0;right:0;top:430px;height:470px;z-index:2}
-.fan img{position:absolute;top:0;left:50%;width:300px;height:375px;object-fit:cover;border-radius:22px;border:5px solid #fff;box-shadow:0 24px 50px rgba(0,0,0,.55)}
-.fan .f0{transform:translateX(-50%) translateX(-230px) translateY(48px) rotate(-11deg)}
-.fan .f2{transform:translateX(-50%) translateX(230px) translateY(48px) rotate(11deg)}
-.fan .f1{transform:translateX(-50%) translateY(-6px);z-index:2}
-.fan.n1 .f0{transform:translateX(-50%)}
-.fan.n2 .f0{transform:translateX(-50%) translateX(-140px) rotate(-7deg)}.fan.n2 .f1{transform:translateX(-50%) translateX(140px) rotate(7deg)}
-.cta-follow{position:absolute;left:80px;right:80px;top:940px;text-align:center;z-index:2}
-.cta-follow.alone{top:560px}
-.cta-line{font-size:40px;line-height:1.3;font-weight:500;color:#E8ECF6;margin-bottom:30px}
-.sub-btn{display:inline-flex;align-items:center;gap:22px;background:var(--pop);color:var(--popText);border-radius:999px;padding:24px 64px 26px 40px;font-family:var(--ft);font-weight:800;font-size:56px}
-.sub-btn .plus{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:var(--popText);color:var(--pop);font-size:52px;line-height:1;padding-bottom:6px}
-.cta-handle{margin-top:22px;font-size:34px;font-weight:700;color:rgba(255,255,255,.85)}
+/* Dernière page : abonnement */
+.shade-cta{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.66) 0%,rgba(0,0,0,.4) 26%,rgba(0,0,0,.12) 40%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.6) 100%)}
+.cta-head{position:absolute;left:60px;right:60px;top:130px;text-align:center;z-index:2;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.cta-title{font-family:var(--fs);font-weight:800;font-size:82px;line-height:1.08;letter-spacing:-.02em;white-space:nowrap}
+.cta-title::before{content:"🔔";margin-right:22px;font-size:.9em}
+.cta-sub{margin-top:26px;font-family:var(--fs);font-weight:400;font-size:54px;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+.phone{position:absolute;left:50%;top:530px;width:640px;height:1000px;margin-left:-320px;background:#0b0b0d;border-radius:92px;padding:15px;z-index:2;box-shadow:0 40px 100px rgba(0,0,0,.6),inset 0 0 0 3px #2a2a2e}
+.screen{height:100%;background:#fff;border-radius:78px;overflow:hidden;color:#0c0c0d;font-family:Inter,var(--fb)}
+.ig-status{height:78px;display:flex;align-items:center;justify-content:space-between;padding:12px 46px 0 62px;font-size:29px}
+.ig-status .island{width:178px;height:52px;border-radius:30px;background:#0b0b0d;margin-left:30px}
+.ig-sys{display:flex;align-items:center;gap:9px}.ig-sys svg{height:21px;width:auto;fill:#0c0c0d;color:#0c0c0d}
+.ig-top{height:82px;display:flex;align-items:center;gap:14px;padding:0 30px;font-size:33px}
+.ig-top b{flex:1;font-weight:700;letter-spacing:-.01em}
+.ig-ic{width:42px;height:42px;display:inline-flex}.ig-ic svg{width:100%;height:100%;fill:currentColor}.ig-ic.back{width:36px}
+.ig-profile{height:150px;display:flex;align-items:center;gap:28px;padding:0 34px}
+.ig-avatar{width:124px;height:124px;border-radius:50%;background:var(--av);display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none;box-shadow:0 0 0 4px #fff,0 0 0 7px #e4e4e7}
+.ig-avatar img{width:74%;height:auto}.ig-avatar span{color:#fff;font:900 43px Inter,var(--fs);letter-spacing:-.03em}
+.ig-name{display:flex;flex-direction:column;gap:6px;min-width:0}.ig-name b{font-size:31px;font-weight:700;letter-spacing:-.01em}.ig-name span{font-size:27px;color:#737378}
+.ig-bio{padding:4px 34px 0;font-size:25px;line-height:35px;overflow:hidden}
+.ig-link{display:flex;align-items:center;gap:8px;color:#00376B;font-weight:600}.ig-link svg{width:26px;height:26px;flex:none}
+.ig-btns{height:84px;display:flex;align-items:center;gap:12px;padding:0 30px}
+.ig-btns span{height:62px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:600;background:#efeff1}
+.ig-btns .follow{flex:1;background:#0095F6;color:#fff}.ig-btns .msg{flex:1}.ig-btns .add{width:62px}.ig-btns .add svg{width:30px;height:30px}
+.ig-tabs{height:72px;display:flex;border-bottom:1px solid #e4e4e7;margin-top:6px}
+.ig-tabs span{flex:1;display:flex;align-items:center;justify-content:center;color:#8e8e93}.ig-tabs span.on{color:#0c0c0d;box-shadow:inset 0 -3px 0 #0c0c0d}.ig-tabs svg{width:38px;height:38px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.tile{position:relative;aspect-ratio:3/4;overflow:hidden;background:#e9e9ee}.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile-shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.85))}
+.tile-tag{position:absolute;left:8px;top:8px;background:var(--tag);color:#fff;font:700 9px var(--fb);letter-spacing:.06em;padding:2px 4px;border-radius:2px;text-transform:uppercase}
+.tile-t{position:absolute;left:8px;right:8px;bottom:14px;color:#fff;font:700 13px/1.15 var(--fs);text-align:center}
+.hand{position:absolute;left:-118px;font-size:120px;line-height:1;z-index:3;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
 </style></head><body>${slides}
 <script>
 // Le texte doit tenir dans sa zone : on réduit progressivement les polices si besoin.
@@ -312,7 +362,10 @@ function fit(){
   });
   document.querySelectorAll('.cover-text').forEach(c=>{const h=c.querySelector('h1');for(let k=0;k<14&&c.getBoundingClientRect().top-c.closest('.slide').getBoundingClientRect().top<640;k++)shrink([h],.94)});
   document.querySelectorAll('.rank-text').forEach(c=>{for(let k=0;k<12&&c.getBoundingClientRect().top-c.closest('.slide').getBoundingClientRect().top<420;k++)shrink(c.querySelectorAll('h3,.rank-p,.fig b,.fig span'),.94)});
-  document.querySelectorAll('.k-cta').forEach(sl=>{const q=sl.querySelector('.cta-q .qq');if(!q)return;const lim=sl.getBoundingClientRect().top+(sl.querySelector('.fan')?410:520);for(let k=0;k<10&&sl.querySelector('.cta-q').getBoundingClientRect().bottom>lim;k++)shrink([q],.93)});
+  // Dernière page : « Abonne-toi à … » sur une seule ligne, le sous-titre au-dessus du téléphone.
+  document.querySelectorAll('.k-cta').forEach(sl=>{const h=sl.querySelector('.cta-title'),sub=sl.querySelector('.cta-sub');if(!h)return;
+    for(let k=0;k<12&&h.scrollWidth>h.clientWidth+2;k++)shrink([h],.95);
+    const lim=sl.querySelector('.phone').getBoundingClientRect().top-24;for(let k=0;k<10&&sub.getBoundingClientRect().bottom>lim;k++)shrink([sub],.94)});
 }
 window.__fitDone=document.fonts.ready.then(fit);
 </script>

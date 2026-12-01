@@ -79,14 +79,20 @@
     "template": "story",
     "logo": "",
     "ctaSlide": {
-      "title": "Abonne-toi au Média de l'investisseur",
-      "subtitle": "Chaque jour, l'actu qui touche ton argent.",
+      "title": "Abonne-toi à LMI",
+      "subtitle": "pour ne rien louper de l'actualité",
       "bio": [
-        "📊 L'actu des marchés, en clair",
-        "🚀 Bourse, crypto, French Tech",
-        "👇 Chaque jour, l'essentiel en 2 minutes"
+        "🎯 Bien investir, sans se tromper",
+        "🌍 Argent, finance et économie",
+        "📚 Pensé pour l'investisseur long terme",
+        "👇 Commencez ici"
       ],
-      "website": ""
+      "website": "lemediadelinvestisseur.fr",
+      "profileName": "Le média de l'investisseur",
+      "avatar": {
+        "bg": "#2B4DD0",
+        "text": "LMI"
+      }
     },
     "wordmark": [
       "LMI"
@@ -163,7 +169,7 @@
     "template": "story",
     "ctaSlide": {
       "title": "Abonne-toi à 21m2",
-      "subtitle": "Chaque jour, l'actu qui touche ton logement.",
+      "subtitle": "pour ne rien louper de l'actu immo",
       "bio": [
         "🏠 L'actu immo qui touche ton patrimoine",
         "📈 Prix, crédit, locatif, fiscalité",
