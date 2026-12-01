@@ -17,6 +17,7 @@
   :root{--bg:#0D1117;--card:#161B22;--text:#E8ECF2;--muted:#9AA4B2;--line:#2A313C;--chart:#5B93F0;--mark:#B88200}
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;padding-bottom:90px}
 button,select,textarea,input{font:inherit;color:inherit}
 header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 0}
@@ -93,8 +94,10 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .runs{font-size:13px;color:var(--muted)}
 details summary{cursor:pointer}
 .hooks{margin-top:10px;font-size:14px}
-.proj{display:flex;gap:6px;flex:1}
-.proj button{background:rgba(255,255,255,.1);border:0;color:#B9C4D6;border-radius:10px;padding:8px 12px;font-weight:800;font-size:15px;cursor:pointer}
+.proj{display:flex;gap:6px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.proj::-webkit-scrollbar{display:none}
+.proj button{background:rgba(255,255,255,.1);border:0;color:#B9C4D6;border-radius:10px;padding:8px 12px;font-weight:800;font-size:15px;cursor:pointer;white-space:nowrap;flex:none}
+@media (max-width:480px){.proj button:not(.on){padding:8px 10px}.proj button:not(.on) span{display:none}}
 .proj button.on{background:#fff;color:var(--navy)}
 .li-panel h3{margin-bottom:10px}
 .li-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
@@ -144,12 +147,37 @@ details summary{cursor:pointer}
 .cat.c-21m2{background:#2F5CFF}
 .meta a{color:var(--muted)}
 .runs div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+/* Réseaux : statistiques YouTube, Instagram, Facebook, X */
+.acct-h{display:flex;gap:12px;align-items:center}
+.acct-h img,.av0{width:52px;height:52px;border-radius:50%;object-fit:cover;background:var(--line);flex:none}
+.av0{display:flex;align-items:center;justify-content:center;font-size:24px}
+.acct-h .who{display:block;font-size:17px;line-height:1.25}.acct-h a{color:var(--muted);font-size:13px;text-decoration:none}
+.acct-st{font-size:13px;margin-top:3px;color:var(--muted)}.acct-st.err{color:var(--danger);font-weight:600}
+.setup{margin-top:10px;font-size:14px}.setup summary{font-weight:700;color:var(--muted);cursor:pointer;padding:4px 0}
+.setup ol{margin:6px 0 0;padding-left:20px}.setup li{margin:6px 0}.setup code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 5px;font-size:12px;word-break:break-all}
+.kpi .d{display:block;font-size:11px;margin-top:2px;color:var(--muted)}.kpi .d.up{color:var(--ok)}.kpi .d.down{color:var(--danger)}
+.rk.th{grid-template-columns:22px 72px 1fr;align-items:start}
+.rk.th img,.rk.th .ph{width:72px;height:54px;border-radius:8px;object-fit:cover;background:var(--line)}
+.hero1.th{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:start}
+.hero1.th img{width:120px;height:90px;border-radius:10px;object-fit:cover;background:var(--line)}
+@media (max-width:420px){.hero1.th{grid-template-columns:1fr}.hero1.th img{width:100%;height:auto;aspect-ratio:16/9}}
+.kd{display:inline-block;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:var(--line);color:var(--text);border-radius:5px;padding:1px 6px;margin-right:4px;vertical-align:1px}
+.bl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:13px;margin:6px 0 4px}
+.bl .l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bl .v{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.bl .b{grid-column:1/-1;height:6px;border-radius:0 4px 4px 0;background:var(--chart);margin-bottom:6px;min-width:2px}
+.brk{display:grid;grid-template-columns:1fr;gap:4px 24px}@media (min-width:760px){.brk{grid-template-columns:1fr 1fr}}
+.brk h4{margin:10px 0 2px;font-size:14px}
+.ovw{display:grid;grid-template-columns:1fr;gap:12px}@media (min-width:760px){.ovw{grid-template-columns:1fr 1fr}}
+.ovw .card{margin:0;cursor:pointer}
+.ovr{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.ovr .nm{font-weight:700}.ovr .big{font-size:18px;font-weight:800;text-align:right}.ovr .sm{grid-column:2/-1;color:var(--muted);font-size:12px}
+.tot{display:flex;gap:16px;flex-wrap:wrap}.tot div{font-size:13px;color:var(--muted)}.tot b{display:block;font-size:22px;color:var(--text)}
 </style>
 </head>
 <body>
 <header>
   <div class="top">
-    <div class="proj" id="proj"><button data-proj="carousels">🎠 Carousels</button><button data-proj="linkedin">💼 LinkedIn</button></div>
+    <div class="proj" id="proj"><button data-proj="carousels" title="Carousels">🎠<span> Carousels</span></button><button data-proj="linkedin" title="LinkedIn">💼<span> LinkedIn</span></button><button data-proj="reseaux" title="Réseaux : YouTube, Instagram, Facebook, X">📊<span> Réseaux</span></button></div>
     <button class="icon-btn" id="refresh" title="Rafraîchir">↻</button>
     <button class="icon-btn" id="openSettings" title="Réglages">⚙︎</button>
   </div>
@@ -405,6 +433,7 @@ async function fetchData(p) {
 
 async function load() {
   if (state.project === "linkedin") return loadLi();
+  if (state.project === "reseaux") return loadRs();
   try {
     let data;
     if (cfg.token) {
@@ -434,22 +463,24 @@ async function loadRuns() {
     const g = await (await gh(`/repos/${cfg.repo}/actions/workflows/generate.yml/runs?per_page=60`)).json();
     const had = genRuns;
     genRuns = g.workflow_runs || [];
-    if (!had && state.project !== "linkedin") render();
+    if (!had && state.project === "carousels") render();
   } catch {}
 }
 
 function syncProject() {
   document.querySelectorAll("[data-proj]").forEach((b) => b.classList.toggle("on", b.dataset.proj === state.project));
-  const isLi = state.project === "linkedin";
-  $("quota").hidden = $("chips").hidden = isLi;
+  const p = state.project;
+  $("quota").hidden = p !== "carousels";
+  $("chips").hidden = p === "linkedin";
   $("openAdd").textContent = "+ Nouveau carousel";
-  $("openAdd").hidden = isLi;
-  document.title = isLi ? "LinkedIn — Dashboard" : "Carousels — Dashboard";
+  $("openAdd").hidden = p !== "carousels";
+  document.title = { linkedin: "LinkedIn — Dashboard", reseaux: "Réseaux — Dashboard" }[p] || "Carousels — Dashboard";
 }
 
 function render() {
   syncProject();
   if (state.project === "linkedin") return renderLi();
+  if (state.project === "reseaux") return renderRs();
   syncLocal();
   const inBrand = (i) => state.brand === "all" || i.brand === state.brand;
   const items = state.items.filter(inBrand);
@@ -739,7 +770,7 @@ async function copyCaption(item) {
 }
 
 document.addEventListener("click", async (ev) => {
-  const t = ev.target.closest("[data-proj],[data-litab],[data-tab],[data-brand],[data-act]");
+  const t = ev.target.closest("[data-proj],[data-litab],[data-rstab],[data-rsbrand],[data-tab],[data-brand],[data-act]");
   if (!t) return;
   if (t.dataset.proj) {
     if (t.dataset.proj === state.project) return;
@@ -748,6 +779,7 @@ document.addEventListener("click", async (ev) => {
   }
   if (t.dataset.litab) { li.tab = t.dataset.litab; render(); window.scrollTo(0, 0); return; }
   if (t.dataset.act && t.dataset.act.startsWith("li-")) return liAction(t);
+  if (t.dataset.rstab || t.dataset.rsbrand || (t.dataset.act && t.dataset.act.startsWith("rs-"))) return rsAction(t);
   if (t.dataset.tab) { state.tab = t.dataset.tab; state.focus = null; render(); window.scrollTo(0, 0); return; }
   if (t.dataset.brand) { state.brand = t.dataset.brand; store.set("brandFilter", state.brand); render(); return; }
   if (t.dataset.act === "new") return openAdd();
@@ -961,43 +993,45 @@ function renderLiStats() {
 }
 
 // Courbe : une seule mesure par graphique (pas de double axe). Sur 12 mois, regroupement par semaine.
-function chartBins(rows, col) {
+function chartBins(rows, col, level = col === 4) {
   if (rows.length <= 120) return rows.map((r) => ({ from: r[0], to: r[0], v: r[col] }));
   const out = [];
   for (let end = rows.length; end >= 7; end -= 7) { // semaines complètes, la dernière finit aujourd'hui
     const chunk = rows.slice(end - 7, end);
     const vals = chunk.map((r) => r[col]).filter((v) => v != null);
-    out.unshift({ from: chunk[0][0], to: chunk.at(-1)[0], v: vals.length ? (col === 4 ? vals.at(-1) : vals.reduce((a, b) => a + b, 0)) : null });
+    out.unshift({ from: chunk[0][0], to: chunk.at(-1)[0], v: vals.length ? (level ? vals.at(-1) : vals.reduce((a, b) => a + b, 0)) : null });
   }
   return out;
 }
 const liCharts = {};
-function chartHtml(id, label, rows, col, total, extra, ranking) {
-  const bins = chartBins(rows, col).filter((b) => b.v != null);
+// opt : { level (courbe de niveau, ex. abonnés), marks (repères des meilleurs posts), markKey, unit, fmt }
+function chartHtml(id, label, rows, col, total, extra, ranking, opt = {}) {
+  const level = opt.level ?? col === 4, showMarks = opt.marks ?? col === 1, markKey = opt.markKey || "impressions", f = opt.fmt || ((v) => (v == null ? "–" : fmtN(Math.round(v))));
+  const bins = chartBins(rows, col, level).filter((b) => b.v != null);
   if (bins.length < 2) return "";
   const vals = bins.map((b) => b.v);
-  let lo = col === 4 ? Math.min(...vals) : 0, hi = Math.max(...vals);
+  let lo = level ? Math.min(...vals) : 0, hi = Math.max(...vals);
   if (hi === lo) hi = lo + 1;
-  const pad = col === 4 ? (hi - lo) * 0.1 : 0;
+  const pad = level ? (hi - lo) * 0.1 : 0;
   lo = Math.max(0, lo - pad); hi += pad;
   const X = (i) => (100 * i) / (bins.length - 1), Y = (v) => 100 - (100 * (v - lo)) / (hi - lo);
   const pts = bins.map((b, i) => `${X(i).toFixed(2)},${Y(b.v).toFixed(2)}`).join(" ");
   // Repères : les 5 posts les plus vus, placés sur le point de leur jour (ou de leur semaine).
-  const marks = (ranking || []).filter((p) => p.impressions != null && p.publishedAt).sort((x, y) => y.impressions - x.impressions).slice(0, 5)
+  const marks = (ranking || []).filter((p) => p[markKey] != null && p.publishedAt).sort((x, y) => y[markKey] - x[markKey]).slice(0, 5)
     .map((p) => { const d = p.publishedAt.slice(0, 10); const i = bins.findIndex((b) => d >= b.from && d <= b.to); return i < 0 ? null : { i, p }; }).filter(Boolean);
-  liCharts[id] = { bins, col, label, marks, X, Y };
+  liCharts[id] = { bins, col, label, marks, X, Y, level, showMarks, unit: opt.unit, fmt: f };
   const mid = (lo + hi) / 2;
-  return `<div class="lichart" data-chart="${id}"><h4>${esc(label)}</h4><div><span class="big">${fmtN(total)}</span>${extra || ""}</div>
+  return `<div class="lichart" data-chart="${id}"><h4>${esc(label)}</h4><div><span class="big">${f(total)}</span>${extra || ""}</div>
     <div class="plot">
       <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-label="${esc(label)}">
         <line x1="0" x2="100" y1="${Y(hi)}" y2="${Y(hi)}" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
         <line x1="0" x2="100" y1="${Y(mid)}" y2="${Y(mid)}" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
         <line x1="0" x2="100" y1="100" y2="100" stroke="var(--muted)" stroke-opacity=".5" vector-effect="non-scaling-stroke"/>
-        ${col === 4 ? "" : `<polygon points="0,100 ${pts} 100,100" fill="var(--chart)" fill-opacity=".12"/>`}
+        ${level ? "" : `<polygon points="0,100 ${pts} 100,100" fill="var(--chart)" fill-opacity=".12"/>`}
         <polyline points="${pts}" fill="none" stroke="var(--chart)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
       </svg>
-      <span class="yl" style="top:${Y(hi)}%">${fmtN(Math.round(hi))}</span><span class="yl" style="top:${Y(mid)}%">${fmtN(Math.round(mid))}</span>
-      ${col === 1 ? marks.map((m) => `<span class="pm" style="left:${X(m.i)}%;top:${Y(bins[m.i].v)}%"></span>`).join("") : ""}
+      <span class="yl" style="top:${Y(hi)}%">${f(hi)}</span><span class="yl" style="top:${Y(mid)}%">${f(mid)}</span>
+      ${showMarks ? marks.map((m) => `<span class="pm" style="left:${X(m.i)}%;top:${Y(bins[m.i].v)}%"></span>`).join("") : ""}
       <span class="hl-line"></span><span class="hd"></span><div class="tip"></div>
     </div>
     <div class="xl"><span>${esc(fmtDay(bins[0].from))}</span><span>${esc(fmtDay(bins[Math.floor(bins.length / 2)].from))}</span><span>${esc(fmtDay(bins.at(-1).to))}</span></div></div>`;
@@ -1014,8 +1048,8 @@ function chartHover(e) {
   line.style.display = dot.style.display = tip.style.display = "block";
   line.style.left = x + "%"; dot.style.left = x + "%"; dot.style.top = y + "%";
   const when = b.from === b.to ? fmtDay(b.from, { weekday: "short", day: "numeric", month: "short" }) : `sem. du ${fmtDay(b.from)}`;
-  const posts = c.col === 1 ? c.marks.filter((m) => m.i === i).map((m) => `<div>⭐ ${esc(postTitle(m.p))}…</div>`).join("") : "";
-  tip.innerHTML = `<div>${esc(when)}</div><b>${fmtN(b.v)}</b> ${esc(c.col === 4 ? "abonnés" : c.label.toLowerCase())}${posts}`;
+  const posts = c.showMarks ? c.marks.filter((m) => m.i === i).map((m) => `<div>⭐ ${esc(postTitle(m.p))}…</div>`).join("") : "";
+  tip.innerHTML = `<div>${esc(when)}</div><b>${c.fmt(b.v)}</b> ${esc(c.unit ?? (c.level ? "abonnés" : c.label.toLowerCase()))}${posts}`;
   tip.style.left = Math.min(Math.max(x, 22), 78) + "%";
 }
 document.addEventListener("pointermove", chartHover);
@@ -1163,8 +1197,406 @@ async function liAction(t) {
   } catch (e) { toast(e.message, 5000); }
 }
 
+// ===========================================================================
+// Projet Réseaux : statistiques YouTube, Instagram, Page Facebook et X (relevées par le workflow
+// « Statistiques réseaux » chaque matin ou à la demande, enregistrées dans data/stats/<réseau>.json).
+const RS_NETS = ["youtube", "instagram", "facebook", "x"];
+const RS_TABS = [["all", "🌐 Vue d'ensemble"], ["youtube", "▶️ YouTube"], ["instagram", "📸 Instagram"], ["facebook", "📘 Facebook"], ["x", "𝕏 X"]];
+const RS_NAME = { youtube: "YouTube", instagram: "Instagram", facebook: "Facebook", x: "X" };
+const RS_ICON = { youtube: "▶️", instagram: "📸", facebook: "📘", x: "𝕏" };
+const rs = {
+  data: {}, loaded: false,
+  tab: RS_TABS.some(([k]) => k === params.get("reseau")) ? params.get("reseau") : store.get("rsTab", "all"),
+  brand: BRANDS[store.get("rsBrand", "")] ? store.get("rsBrand", "") : "investisseur",
+  range: store.get("rsRange", "28"),
+  scope: store.get("rsScope", "period"),
+  rank: JSON.parse(store.get("rsRank", "{}")),
+};
+
+// Formats
+const fmtSigned = (v) => (v == null ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "") + fmtN(Math.abs(Math.round(v))));
+const fmtH = (v) => (v == null ? "–" : fmtN(v < 100 ? Math.round(v * 10) / 10 : Math.round(v)));
+const fmtDur = (s) => { if (s == null) return "–"; s = Math.round(s); const m = Math.floor(s / 60); return m ? `${m} min ${String(s % 60).padStart(2, "0")} s` : `${s} s`; };
+const fmtInt = (v) => (v == null ? "–" : fmtN(Math.round(v)));
+const FMT = { n: fmtInt, h: fmtH, pct: fmtPct, dur: fmtDur, signed: fmtSigned };
+const hrs = (m) => (m == null ? null : m / 60);
+
+// Calculs sur une fenêtre de jours (w.rows) et sur les contenus publiés dans cette fenêtre (w.items)
+const sumOf = (rows, k) => { let t = null; for (const r of rows) if (r[k] != null) t = (t || 0) + r[k]; return t; };
+const lastOf = (rows, k) => { for (let i = rows.length - 1; i >= 0; i--) if (rows[i][k] != null) return rows[i][k]; return null; };
+const firstOf = (rows, k) => { for (const r of rows) if (r[k] != null) return r[k]; return null; };
+const wavg = (rows, k, w) => { let a = 0, b = 0; for (const r of rows) if (r[k] != null && r[w]) { a += r[k] * r[w]; b += r[w]; } return b ? a / b : null; };
+const netOf = (rows, plus, minus) => { const a = sumOf(rows, plus); return a == null ? null : a - (sumOf(rows, minus) || 0); };
+const gained = (rows) => { const pts = rows.filter((r) => r.followers != null); return pts.length >= 2 ? pts.at(-1).followers - pts[0].followers : null; };
+const sumItems = (items, k) => { let t = null; for (const i of items) if (i[k] != null) t = (t || 0) + i[k]; return t; };
+const median = (xs) => { const v = xs.filter((x) => x != null).sort((a, b) => a - b); if (!v.length) return null; const m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+
+// Ce qu'on affiche pour chaque réseau : chiffres clés, courbes, classements.
+const RS = {
+  youtube: {
+    primary: "views", primaryLabel: "vues", what: "vidéos",
+    kinds: { short: "Short", video: "Vidéo", live: "Live", inconnu: "Vidéo" },
+    kpis: [
+      ["vues", (w) => sumOf(w.rows, "views")],
+      ["heures de visionnage", (w) => hrs(sumOf(w.rows, "watchMinutes")), "h"],
+      ["abonnés gagnés (net)", (w) => netOf(w.rows, "subsGained", "subsLost"), "signed"],
+      ["durée moyenne regardée", (w) => wavg(w.rows, "avgViewDuration", "views"), "dur"],
+      ["impressions des miniatures", (w) => sumOf(w.rows, "impressions")],
+      ["taux de clic des miniatures", (w) => wavg(w.rows, "ctr", "impressions"), "pct"],
+      ["j'aime", (w) => sumOf(w.rows, "likes")],
+      ["commentaires", (w) => sumOf(w.rows, "comments")],
+      ["partages", (w) => sumOf(w.rows, "shares")],
+    ],
+    charts: [["views", "Vues"], ["watchMinutes", "Heures de visionnage", hrs, "h"], ["followers", "Abonnés", null, "n", true]],
+    ranks: [["views", "👀 Vues"], ["views28", "🔥 Vues sur 28 j"], ["watchMinutes", "⏱ Heures vues", hrs, "h"], ["avgViewPct", "🎯 % regardé", null, "pct"], ["subsGained", "➕ Abonnés"], ["likes", "❤️ J'aime"], ["comments", "💬 Commentaires"]],
+    sub: (i) => [[i.views, "vues"], [i.avgViewPct, "regardé", "pct"], [i.subsGained, "abonnés", "signed"], [i.likes, "j'aime"]],
+  },
+  instagram: {
+    primary: "reach", primaryLabel: "comptes touchés", what: "posts",
+    kinds: { reel: "Reel", carousel: "Carousel", photo: "Photo", video: "Vidéo" },
+    kpis: [
+      ["vues", (w) => sumOf(w.rows, "views")],
+      ["comptes touchés (cumul par jour)", (w) => sumOf(w.rows, "reach")],
+      ["interactions", (w) => sumOf(w.rows, "interactions")],
+      ["nouveaux abonnés", (w) => sumOf(w.rows, "newFollowers") ?? gained(w.rows), "signed"],
+      ["visites du profil", (w) => sumOf(w.rows, "profileViews")],
+      ["enregistrements", (w) => sumOf(w.rows, "saves")],
+      ["partages", (w) => sumOf(w.rows, "shares")],
+      ["posts publiés", (w) => w.items.length || null],
+    ],
+    charts: [["reach", "Portée (comptes touchés)"], ["views", "Vues"], ["followers", "Abonnés", null, "n", true]],
+    ranks: [["views", "👀 Vues"], ["reach", "📣 Portée"], ["interactions", "💬 Interactions"], ["saves", "🔖 Enregistrements"], ["shares", "↗️ Partages"], ["follows", "➕ Abonnés"], ["likes", "❤️ J'aime"]],
+    sub: (i) => [[i.views, "vues"], [i.reach, "touchés"], [i.saves, "enreg."], [i.shares, "partages"]],
+  },
+  facebook: {
+    primary: "views", primaryLabel: "vues", what: "posts",
+    kinds: { photo: "Photo", video: "Vidéo", texte: "Texte" },
+    kpis: [
+      ["vues", (w) => sumOf(w.rows, "views")],
+      ["personnes touchées (cumul par jour)", (w) => sumOf(w.rows, "reach")],
+      ["interactions", (w) => sumOf(w.rows, "engagements")],
+      ["nouveaux abonnés", (w) => sumOf(w.rows, "newFollowers") ?? gained(w.rows), "signed"],
+      ["vues de vidéos", (w) => sumOf(w.rows, "videoViews")],
+      ["posts publiés", (w) => w.items.length || null],
+    ],
+    charts: [["views", "Vues"], ["reach", "Portée (personnes touchées)"], ["followers", "Abonnés", null, "n", true]],
+    ranks: [["views", "👀 Vues"], ["reach", "📣 Portée"], ["interactions", "💬 Interactions"], ["reactions", "❤️ Réactions"], ["shares", "↗️ Partages"], ["clicks", "👆 Clics"]],
+    sub: (i) => [[i.views, "vues"], [i.reactions, "réactions"], [i.comments, "comm."], [i.shares, "partages"]],
+  },
+  x: {
+    primary: "impressions", primaryLabel: "impressions", what: "posts", byItems: true,
+    kinds: { texte: "Texte", lien: "Lien", photo: "Photo", photos: "Photos", video: "Vidéo", gif: "GIF" },
+    kpis: [
+      ["impressions des posts publiés", (w) => sumItems(w.items, "impressions")],
+      ["interactions", (w) => sumItems(w.items, "interactions")],
+      ["taux d'engagement", (w) => { const a = sumItems(w.items, "impressions"); return a ? (100 * (sumItems(w.items, "interactions") || 0)) / a : null; }, "pct"],
+      ["nouveaux abonnés", (w) => gained(w.rows), "signed"],
+      ["posts publiés", (w) => w.items.length || null],
+      ["impressions / post (médiane)", (w) => median(w.items.map((i) => i.impressions))],
+    ],
+    charts: [["impressions", "Impressions (par jour de publication)"], ["followers", "Abonnés", null, "n", true]],
+    ranks: [["impressions", "👀 Impressions"], ["likes", "❤️ J'aime"], ["reposts", "🔁 Reposts"], ["replies", "💬 Réponses"], ["bookmarks", "🔖 Signets"], ["rate", "🎯 Taux d'engagement", null, "pct"]],
+    sub: (i) => [[i.impressions, "impressions"], [i.likes, "j'aime"], [i.reposts, "reposts"], [i.rate, "engagement", "pct"]],
+  },
+};
+const YT_LABELS = {
+  traffic: { YT_SEARCH: "Recherche YouTube", SUGGESTED: "Vidéos suggérées", RELATED_VIDEO: "Vidéos suggérées", BROWSE: "Accueil et navigation", SHORTS: "Flux des Shorts", EXT_URL: "Sites et applis externes", SUBSCRIBER: "Flux abonnements", NOTIFICATION: "Notifications", PLAYLIST: "Playlists", YT_PLAYLIST_PAGE: "Pages de playlist", YT_CHANNEL: "Pages de chaîne", YT_OTHER_PAGE: "Autres pages YouTube", NO_LINK_OTHER: "Accès direct ou inconnu", NO_LINK_EMBEDDED: "Lecteurs intégrés", END_SCREEN: "Écrans de fin", HASHTAGS: "Hashtags", SOUND_PAGE: "Pages de son", ADVERTISING: "Publicité YouTube", PROMOTED: "Publicité YouTube", CAMPAIGN_CARD: "Fiches", ANNOTATION: "Fiches et annotations", VIDEO_REMIXES: "Remix", LIVE_REDIRECT: "Redirections de live", SHORTS_CONTENT_LINKS: "Liens dans les Shorts", PRODUCT_PAGE: "Pages produit", IMMERSIVE_LIVE: "Live immersif" },
+  formats: { SHORTS: "Shorts", VIDEO_ON_DEMAND: "Vidéos", LIVE_STREAM: "Lives", STORY: "Stories", UNSPECIFIED: "Autre" },
+  subscribed: { SUBSCRIBED: "Abonnés", UNSUBSCRIBED: "Non abonnés" },
+  devices: { MOBILE: "Téléphone", DESKTOP: "Ordinateur", TV: "Télévision", TABLET: "Tablette", GAME_CONSOLE: "Console", UNKNOWN_PLATFORM: "Autre" },
+  genders: { male: "Hommes", female: "Femmes", user_specified: "Autre" },
+};
+const regionName = (() => { try { const d = new Intl.DisplayNames(["fr"], { type: "region" }); return (c) => d.of(c) || c; } catch { return (c) => c; } })();
+
+// Relevés demandés depuis ce téléphone : « en cours » jusqu'à l'arrivée des nouvelles données.
+const rsWaitMap = () => JSON.parse(store.get("rsWait", "{}"));
+function rsSetWait(keys) { const m = rsWaitMap(); for (const k of keys) m[k] = Date.now(); store.set("rsWait", JSON.stringify(m)); }
+function rsWaiting(net, brand) {
+  const t = rsWaitMap()[`${net}:${brand}`];
+  const acc = rs.data[net]?.accounts?.[brand];
+  return !!t && Date.now() - t < 10 * 60e3 && !(acc?.checkedAt && Date.parse(acc.checkedAt) > t);
+}
+
+async function loadRs() {
+  const got = await Promise.all(RS_NETS.map((n) => fetchData(`data/stats/${n}.json`).catch(() => null)));
+  RS_NETS.forEach((n, k) => (rs.data[n] = got[k]));
+  rs.loaded = true;
+  render();
+  loadRuns();
+}
+
+// Adresse de retour après « Connecter la chaîne » : à déclarer telle quelle dans Google Cloud.
+const ytRedirect = () => location.origin + location.pathname.replace(/index\.html$/, "");
+
+function renderRs() {
+  $("tabs").innerHTML = RS_TABS.map(([k, l]) => `<button class="tab ${k === rs.tab ? "on" : ""}" data-rstab="${k}">${l}</button>`).join("");
+  $("chips").hidden = rs.tab === "all";
+  $("chips").innerHTML = Object.entries(BRANDS).map(([k, v]) => `<button class="chip ${k === rs.brand ? "on" : ""}" data-rsbrand="${k}">${esc(v)}</button>`).join("");
+  $("banner").innerHTML = cfg.token ? "" : `<div class="banner">Ajoute ton jeton GitHub dans les réglages (⚙︎) pour actualiser et connecter tes comptes depuis ce téléphone.</div>`;
+  if (!rs.loaded) { $("list").innerHTML = `<div class="empty">Chargement…</div>`; return; }
+  $("list").innerHTML = rs.tab === "all" ? rsOverview() : rsNetwork(rs.tab, rs.brand);
+}
+
+// --- Vue d'ensemble : tous les réseaux, toutes les marques ---
+function rsOverview() {
+  const brands = Object.entries(BRANDS);
+  const totals = brands.map(([b, name]) => {
+    const f = RS_NETS.map((n) => rs.data[n]?.accounts?.[b]?.ok ? rs.data[n].accounts[b].profile?.followers : null).filter((x) => x != null);
+    return f.length ? `<div><b>${fmtN(f.reduce((a, c) => a + c, 0))}</b>abonnés ${esc(name)} (${f.length} réseau${f.length > 1 ? "x" : ""})</div>` : "";
+  }).join("");
+  const busy = RS_NETS.some((n) => brands.some(([b]) => rsWaiting(n, b)));
+  const head = `<div class="card"><h3>📊 Tous tes réseaux</h3>${totals ? `<div class="tot">${totals}</div>` : `<p class="hint">Aucun compte connecté pour l'instant : choisis un réseau ci-dessus pour le connecter.</p>`}
+    <div class="row"><button class="btn primary" data-act="rs-refresh-all">↻ Tout actualiser</button><button class="btn" data-act="rs-analyze-all">🧠 Analyse de la semaine</button></div>
+    ${busy ? `<div class="wait" style="margin-top:10px">⏳ Relevé en cours (1 à 3 minutes)…</div>` : ""}
+    <p class="hint">Relevé automatique chaque matin vers 6 h. Chaque lundi, Claude analyse tes stats et te dit quoi faire.</p></div>`;
+  const cards = RS_NETS.map((n) => {
+    const spec = RS[n];
+    const rows = brands.map(([b, name]) => {
+      const acc = rs.data[n]?.accounts?.[b];
+      if (!acc?.ok) {
+        const st = !acc ? "jamais relevé" : acc.pending ? "à configurer" : "erreur";
+        return `<div class="ovr" data-rstab="${n}" data-rsbrand="${b}"><span>${!acc || acc.pending ? "⏳" : "❌"}</span><span class="nm">${esc(name)}</span><span class="hint">${st}</span></div>`;
+      }
+      const w = rsWindow(acc, n, 28);
+      const main = spec.kpis[0][1](w);
+      const g = gained(w.rows) ?? (n === "youtube" ? netOf(w.rows, "subsGained", "subsLost") : sumOf(w.rows, "newFollowers"));
+      return `<div class="ovr" data-rstab="${n}" data-rsbrand="${b}"><span>✅</span><span class="nm">${esc(name)} <span class="hint">${esc(acc.profile?.handle || "")}</span></span><span class="big">${fmtN(acc.profile?.followers)}</span>
+        <span class="sm">abonnés${g != null ? ` (${fmtSigned(g)} en 28 j)` : ""} · ${fmtInt(main)} ${esc(spec.kpis[0][0])} en 28 j</span></div>`;
+    }).join("");
+    return `<div class="card" data-rstab="${n}"><h3>${RS_ICON[n]} ${RS_NAME[n]}</h3>${rows}</div>`;
+  }).join("");
+  return head + `<div class="ovw">${cards}</div>`;
+}
+
+// Fenêtre de n jours finissant au dernier jour où la mesure principale est connue (YouTube : 2-3 jours de retard).
+function rsWindow(acc, net, n) {
+  const spec = RS[net];
+  const daily = { ...(acc.daily || {}) };
+  if (spec.byItems) for (const i of acc.items || []) if (i.publishedAt && i[spec.primary] != null) { const d = i.publishedAt.slice(0, 10); daily[d] = { ...daily[d], [spec.primary]: (daily[d]?.[spec.primary] || 0) + i[spec.primary] }; }
+  const days = Object.keys(daily).sort();
+  const end = spec.byItems ? new Date().toISOString().slice(0, 10) : [...days].reverse().find((d) => daily[d][spec.primary] != null) || days.at(-1);
+  const out = { rows: [], prev: [], items: [], prevItems: [], end, complete: false };
+  if (!end) return out;
+  const endT = Date.parse(end + "T12:00:00Z");
+  const dayN = (k) => new Date(endT - k * 864e5).toISOString().slice(0, 10);
+  for (let k = n - 1; k >= 0; k--) out.rows.push({ date: dayN(k), ...(daily[dayN(k)] || {}) });
+  for (let k = 2 * n - 1; k >= n; k--) out.prev.push({ date: dayN(k), ...(daily[dayN(k)] || {}) });
+  const inRange = (i, a, b) => i.publishedAt && i.publishedAt.slice(0, 10) >= a && i.publishedAt.slice(0, 10) <= b;
+  out.items = (acc.items || []).filter((i) => inRange(i, out.rows[0].date, end));
+  out.prevItems = (acc.items || []).filter((i) => inRange(i, out.prev[0].date, out.prev.at(-1).date));
+  // Comparaison possible seulement si la période précédente est presque entièrement connue.
+  const known = (rows) => rows.filter((r) => r[spec.primary] != null || r.followers != null).length;
+  out.complete = spec.byItems ? days[0] <= out.prev[0].date : known(out.prev) >= 0.8 * n;
+  out.firstDay = days[0];
+  return out;
+}
+
+function rsNetwork(net, brand) {
+  const spec = RS[net], data = rs.data[net], acc = data?.accounts?.[brand];
+  const head = rsAccountCard(net, brand, acc, data);
+  if (!acc?.ok && !(acc?.items || []).length) return head;
+  const n = rs.range === "365" ? 365 : Number(rs.range) || 28;
+  const w = rsWindow(acc, net, n);
+  const pw = { rows: w.prev, items: w.prevItems };
+  const range = { 7: "7 jours", 28: "28 jours", 90: "90 jours", 365: "12 mois" }[n];
+  const seg = `<div class="seg">${[["7", "7 j"], ["28", "28 j"], ["90", "90 j"], ["365", "12 mois"]].map(([v, l]) => `<button class="chip ${String(n) === v ? "on" : ""}" data-act="rs-range" data-v="${v}">${l}</button>`).join("")}</div>`;
+  const kpis = spec.kpis.map(([label, fn, fmt = "n"]) => {
+    const v = fn(w);
+    if (v == null) return "";
+    let d = "";
+    if (w.complete) {
+      const p = fn(pw);
+      if (p != null && p !== 0 && fmt !== "signed") { const pc = Math.round((100 * (v - p)) / Math.abs(p)); d = `<span class="d ${pc >= 0 ? "up" : "down"}">${pc >= 0 ? "▲" : "▼"} ${Math.abs(pc)} %</span>`; }
+    }
+    return `<div class="kpi"><b>${FMT[fmt](v)}</b><span>${esc(label)}</span>${d}</div>`;
+  }).join("");
+  const since = w.firstDay && w.firstDay > w.rows[0].date ? `<p class="hint">Données disponibles depuis le ${esc(fmtDay(w.firstDay, { day: "numeric", month: "long" }))} : elles s'accumulent à chaque relevé.</p>` : "";
+  const kcard = `<div class="card"><h3>Tes chiffres · ${range}</h3>${seg}<div class="kpis">${kpis || `<span class="hint">Pas encore de chiffres sur cette période.</span>`}</div>
+    <p class="hint">${w.end && !spec.byItems ? `Jusqu'au ${esc(fmtDay(w.end, { day: "numeric", month: "long" }))}${net === "youtube" ? " (YouTube donne ses chiffres avec 2 à 3 jours de retard)" : ""}. ` : ""}${w.complete ? "▲▼ = comparé aux " + range + " précédents." : ""}</p>${since}`;
+  // Courbes
+  const charts = spec.charts.map(([k, label, f, fmt = "n", level]) => {
+    const rows = w.rows.map((r) => [r.date, r[k] == null ? null : f ? f(r[k]) : r[k]]);
+    const vals = rows.map((r) => r[1]).filter((v) => v != null);
+    if (vals.length < 2) return "";
+    const total = level ? vals.at(-1) : vals.reduce((a, b) => a + b, 0);
+    const extra = level ? (vals.length >= 2 ? ` <span class="sub">${fmtSigned(vals.at(-1) - vals[0])} sur la période${net === "youtube" && acc.profile?.followersRounded ? " (≈, YouTube arrondit le total)" : ""}</span>` : "") : "";
+    return chartHtml(`rs-${net}-${k}`, label, rows, 1, total, extra, level ? [] : acc.items, { level: !!level, marks: !level && k === spec.primary, markKey: spec.primary, unit: level ? "abonnés" : label.toLowerCase().replace(/ \(.*\)$/, ""), fmt: FMT[fmt] });
+  }).join("");
+  const ccard = charts ? `<h3 style="margin-top:14px">📈 Évolution</h3>${charts}<p class="hint">Touche ou glisse sur une courbe pour le détail. <span style="color:var(--mark)">●</span> = un de tes 5 meilleurs ${spec.what} de la période.${n === 365 ? " Sur 12 mois, chaque point = une semaine." : ""}</p></div>`
+    : `<p class="hint">Les courbes apparaîtront après quelques relevés.</p></div>`;
+  return head + kcard + ccard + rsRanking(net, acc, w, range) + rsBreakdowns(net, acc) + rsAnalysis(acc);
+}
+
+function rsAccountCard(net, brand, acc, data) {
+  const p = acc?.profile || {};
+  const status = !acc ? "⏳ Jamais relevé : touche « Vérifier »" : acc.ok ? `✅ À jour · relevé ${ago(acc.updatedAt || acc.checkedAt)}` : acc.pending ? `⏳ ${esc(acc.error)}` : `❌ ${esc(acc.error)}`;
+  const avatar = p.avatar ? `<img src="${esc(p.avatar)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'av0',textContent:'${RS_ICON[net]}'}))">` : `<span class="av0">${RS_ICON[net]}</span>`;
+  const who = p.name ? `<b class="who">${esc(p.name)}</b>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.handle || "voir le compte")} ↗</a>` : ""}` : `<b class="who">${RS_NAME[net]} · ${esc(BRANDS[brand])}</b>`;
+  const facts = acc?.ok ? [[p.followers, "abonnés"], [p.posts, net === "youtube" ? "vidéos" : "posts"], [p.totalViews, "vues au total"]].filter(([v]) => v != null).map(([v, l]) => `<b>${fmtN(v)}</b> ${l}`).join(" · ") : "";
+  const btn = [];
+  if (net === "youtube" && data?.oauth?.clientId) btn.push(`<button class="btn ${acc?.ok ? "" : "primary"}" data-act="rs-yt-connect">🔌 ${acc?.ok ? "Reconnecter" : "Connecter la chaîne"}</button>`);
+  if (net === "x") btn.push(`<button class="btn ${acc?.ok ? "" : "primary"}" data-act="rs-x-connect">🔌 ${acc?.username ? `@${esc(acc.username)} · changer` : "Connecter mon compte X"}</button>`);
+  btn.push(`<button class="btn ${acc?.ok || btn.length ? "" : "primary"}" data-act="rs-refresh">↻ ${acc?.ok ? "Actualiser" : "Vérifier"}</button>`);
+  if (acc?.ok) btn.push(`<button class="btn ghost" data-act="rs-analyze">🧠 Analyser</button>`);
+  const wait = rsWaiting(net, brand) ? `<div class="wait" style="margin:10px 0 0">⏳ Relevé en cours (1 à 3 minutes)…</div>` : "";
+  return `<div class="card"><div class="acct-h">${avatar}<div>${who}<div class="acct-st ${acc && !acc.ok && !acc.pending ? "err" : ""}">${status}</div>${facts ? `<div class="acct-st">${facts}</div>` : ""}</div></div>
+    <div class="row">${btn.join("")}</div>${wait}
+    <details class="setup" ${acc?.ok ? "" : "open"}><summary>${acc?.ok ? "Réglages de la connexion" : "Comment connecter ce compte ?"}</summary>${rsSetup(net, brand, data)}</details></div>`;
+}
+
+function rsSetup(net, brand, data) {
+  const secret = (b) => `META_PAGE_TOKEN_${b.toUpperCase().replace(/[^A-Z0-9]/g, "_")}`;
+  if (net === "youtube") return `<ol>
+    <li>Sur <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a> : crée un projet, puis <b>API et services → Bibliothèque</b> : active <b>YouTube Data API v3</b> et <b>YouTube Analytics API</b>.</li>
+    <li><b>Écran de consentement OAuth</b> : type <b>Externe</b>, ton e-mail. Puis <b>Audience → Publier l'application</b> (sinon l'accès expire au bout de 7 jours).</li>
+    <li><b>Identifiants → Créer → ID client OAuth</b>, type <b>Application Web</b>, URI de redirection autorisé :<br><code>${esc(ytRedirect())}</code></li>
+    <li>GitHub → Settings → Secrets → Actions : <code>YOUTUBE_CLIENT_ID</code> et <code>YOUTUBE_CLIENT_SECRET</code>.</li>
+    <li>Ici : <b>↻ Vérifier</b>, puis <b>🔌 Connecter la chaîne</b>. Choisis le compte de la chaîne ; si Google affiche « application non validée » : <b>Paramètres avancés → Accéder</b> (c'est ton app).</li></ol>
+    <p class="hint">${data?.oauth?.clientId ? "✅ Identifiants Google trouvés." : "Identifiants Google pas encore trouvés."} Accès en lecture seule. Sur iPhone, si la connexion ne revient pas dans l'appli, ouvre le dashboard dans Safari pour connecter la chaîne.</p>`;
+  if (net === "instagram" || net === "facebook") return `<ol>
+    <li>On utilise le même jeton que pour publier (<code>${secret(brand)}</code>), mais il lui faut en plus les autorisations <b>read_insights</b> et <b>instagram_manage_insights</b>.</li>
+    <li>Regénère-le dans l'<b>Explorateur de l'API Graph</b> en cochant aussi ces 2 autorisations (étapes 2 à 4 de la section « Publication » du README), puis remplace le secret dans GitHub.</li>
+    <li>Ici : <b>↻ Vérifier</b>.</li></ol><p class="hint">Instagram : compte professionnel relié à la Page Facebook. Meta garde 90 jours d'historique : les courbes s'allongent ensuite à chaque relevé.</p>`;
+  return `<ol>
+    <li>Sur <a href="https://console.x.com/" target="_blank" rel="noopener">console.x.com</a> : crée une app et ajoute quelques crédits (l'API X est payante à l'usage : ≈ 5 $/mois pour un relevé par jour de 30 posts).</li>
+    <li><b>Keys and tokens → Bearer Token</b> → GitHub → Secrets → Actions : <code>X_BEARER_TOKEN</code> (un seul pour toutes les marques).</li>
+    <li>Ici : <b>🔌 Connecter mon compte X</b> et indique ton @.</li></ol><p class="hint">Chiffres publics des posts (impressions, j'aime, reposts…) et nombre d'abonnés, relevé chaque jour : la courbe des abonnés démarre au premier relevé.</p>`;
+}
+
+function rsRanking(net, acc, w, range) {
+  const spec = RS[net];
+  const key = rs.rank[net] && spec.ranks.some(([k]) => k === rs.rank[net]) ? rs.rank[net] : spec.ranks[0][0];
+  const [, label, f, fmt = "n"] = spec.ranks.find(([k]) => k === key);
+  const val = (i) => (i[key] == null ? null : f ? f(i[key]) : i[key]);
+  const pool = rs.scope === "period" ? w.items : acc.items || [];
+  const list = pool.filter((i) => val(i) != null).sort((a, b) => val(b) - val(a));
+  const max = list.length ? val(list[0]) || 1 : 1;
+  const name = label.replace(/^\S+ /, "");
+  const kind = (i) => (spec.kinds[i.kind] ? `<span class="kd">${esc(spec.kinds[i.kind])}</span>` : "");
+  const date = (i, o) => (i.publishedAt ? esc(fmtDay(i.publishedAt.slice(0, 10), o)) : "");
+  const subs = (i) => spec.sub(i).filter(([v]) => v != null).map(([v, l, ft = "n"]) => `<span><b>${FMT[ft](v)}</b> ${l}</span>`).join("");
+  // Miniature introuvable (les liens d'images de Meta expirent) : remplacée par un aplat, ou retirée de la carte N°1.
+  const img = (i, hero) => (i.thumb ? `<img src="${esc(i.thumb)}" alt="" loading="lazy" onerror="${hero ? "this.parentNode.classList.remove('th');this.remove()" : "this.replaceWith(Object.assign(document.createElement('span'),{className:'ph'}))"}">` : `<span class="ph"></span>`);
+  const top = list[0];
+  const hero = top ? `<a class="hero1 ${top.thumb ? "th" : ""}" href="${esc(top.url)}" target="_blank" rel="noopener">${top.thumb ? img(top, true) : ""}<div><span class="st">N°1 · ${esc(name)}</span>
+      <div class="t">${kind(top)}${esc(top.title)}</div><div class="m">${subs(top)}<span>${date(top, { day: "numeric", month: "long", year: "numeric" })}</span></div>${top.carousel_type ? `<div class="hint">🎠 Carousel « ${esc(top.carousel_type)} »</div>` : ""}</div></a>` : "";
+  const rows = list.slice(1, 10).map((i, k) => `<a class="rk th" href="${esc(i.url)}" target="_blank" rel="noopener"><span class="n">${k + 2}</span>${img(i)}<span><div class="t">${kind(i)}${esc(i.title)}</div>
+      <div class="m">${FMT[fmt](val(i))} ${esc(name.toLowerCase())} · ${date(i, { day: "numeric", month: "short", year: "2-digit" })}${i.carousel_type ? ` · 🎠 ${esc(i.carousel_type)}` : ""}</div>
+      <div class="b" style="width:${Math.max(1, (100 * val(i)) / max)}%"></div></span></a>`).join("");
+  const scope = `<div class="seg">${[["period", `📅 Publiés sur ${range}`], ["all", "∞ Tous"]].map(([v, l]) => `<button class="chip ${rs.scope === v ? "on" : ""}" data-act="rs-scope" data-v="${v}">${l}</button>`).join("")}</div>`;
+  return `<div class="card"><h3>🏆 Tes ${spec.what} qui marchent le mieux</h3>
+    <div class="seg">${spec.ranks.map(([k, l]) => `<button class="chip ${k === key ? "on" : ""}" data-act="rs-rank" data-v="${k}">${l}</button>`).join("")}</div>${scope}
+    ${hero || `<p class="hint">Aucun contenu avec ce chiffre${rs.scope === "period" ? " sur cette période" : ""}.</p>`}${rows}
+    <p class="hint">Chiffres cumulés depuis la publication. Touche un contenu pour l'ouvrir.</p></div>`;
+}
+
+function rsBreakdowns(net, acc) {
+  const spec = RS[net], br = acc.breakdowns || {};
+  const bars = (title, rows, labels, pct) => {
+    if (!rows || !rows.length) return "";
+    const tot = pct ? 100 : rows.reduce((a, [, v]) => a + (v || 0), 0) || 1;
+    const max = Math.max(...rows.map(([, v]) => v || 0)) || 1;
+    return `<div><h4>${title}</h4><div class="bl">${rows.slice(0, 8).map(([k, v]) => `<span class="l">${esc(labels ? labels(k) : k)}</span><span class="v">${pct ? fmtPct(v) : `${fmtN(v)} · ${Math.round((100 * v) / tot)} %`}</span><span class="b" style="width:${Math.max(1, (100 * v) / max)}%"></span>`).join("")}</div></div>`;
+  };
+  const L = (map) => (k) => YT_LABELS[map][k] || k;
+  const parts = [];
+  if (net === "youtube") {
+    parts.push(bars("🧭 D'où viennent les vues", br.traffic, L("traffic")), bars("🎞 Shorts ou vidéos", br.formats, L("formats")), bars("👥 Abonnés ou non", br.subscribed, L("subscribed")),
+      bars("🌍 Pays", br.countries, regionName), bars("👤 Âge", br.ages, (k) => k.replace("age", "").replace("-", " à ") + " ans", true), bars("⚧ Genre", br.genders, L("genders"), true), bars("📱 Appareils", br.devices, L("devices")));
+  }
+  // Calculés à partir des contenus : médiane de la mesure principale par format, par jour et par heure de publication.
+  const items = (acc.items || []).filter((i) => i[spec.primary] != null && i.publishedAt && Date.now() - Date.parse(i.publishedAt) > 3 * 864e5);
+  const group = (keyOf) => { const g = {}; for (const i of items) (g[keyOf(i)] ||= []).push(i[spec.primary]); return Object.entries(g).map(([k, v]) => [k, v.length, median(v)]); };
+  const table = (title, rows, sort, max = 12) => (rows.length >= 2 ? `<div><h4>${title}</h4><table class="grp"><tr><th></th><th>${spec.what}</th><th>${esc(spec.primaryLabel)} (médiane)</th></tr>${rows.sort(sort).slice(0, max).map(([k, c, m]) => `<tr><td>${esc(k)}</td><td>${c}</td><td>${fmtInt(m)}</td></tr>`).join("")}</table></div>` : "");
+  const DOW = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"];
+  const paris = (i, o) => new Date(i.publishedAt).toLocaleString("fr-FR", { timeZone: "Europe/Paris", ...o });
+  if (items.length >= 4) {
+    parts.push(table("🎞 Par format", group((i) => spec.kinds[i.kind] || i.kind || "?"), (a, b) => b[2] - a[2]));
+    parts.push(table("📅 Par jour de publication", group((i) => paris(i, { weekday: "long" })), (a, b) => DOW.indexOf(a[0]) - DOW.indexOf(b[0])));
+    parts.push(table("🕒 Par heure de publication (6 meilleures)", group((i) => `${paris(i, { hour: "2-digit", hour12: false }).replace(/\D/g, "")} h`).filter((r) => r[1] >= 2), (a, b) => b[2] - a[2], 6));
+  }
+  const html = parts.filter(Boolean).join("");
+  return html ? `<div class="card ins"><h3>📐 Détail</h3><div class="brk">${html}</div>${net === "youtube" ? `<p class="hint">Répartitions sur les 90 derniers jours.</p>` : ""}<p class="hint">Médianes calculées sur tes ${spec.what} de plus de 3 jours.</p></div>` : "";
+}
+
+function rsAnalysis(acc) {
+  const a = acc.analysis;
+  if (!a) return `<div class="card"><p class="hint">🧠 Chaque lundi, Claude analyse tes stats et te dit ce qui marche et quoi faire ensuite. Touche « 🧠 Analyser » pour l'avoir tout de suite (clé ANTHROPIC_API_KEY nécessaire).</p></div>`;
+  const ul = (t, xs) => (xs && xs.length ? `<h4>${t}</h4><ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
+  return `<div class="card ins"><h3>🧠 Ce que montrent tes stats</h3><p>${esc(a.summary)}</p>
+    ${ul("✅ Ce qui marche", a.what_works)}${ul("⛔ À éviter", a.what_to_avoid)}${a.formats ? `<h4>🎞 Formats</h4><p>${esc(a.formats)}</p>` : ""}${a.best_times ? `<h4>🕒 Quand publier</h4><p>${esc(a.best_times)}</p>` : ""}
+    ${ul("🎯 À faire cette semaine", a.next_actions)}<p class="hint">Fiabilité : ${esc(a.confidence)} · analyse ${acc.analysisAt ? ago(acc.analysisAt) : ""}</p></div>`;
+}
+
+async function rsDispatch(inputs, waitKeys) {
+  if (!cfg.token) { $("dlgSettings").showModal(); throw new Error("Jeton GitHub manquant"); }
+  await gh(`/repos/${cfg.repo}/actions/workflows/stats.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: cfg.branch, inputs }) });
+  if (waitKeys) rsSetWait(waitKeys);
+  setTimeout(loadRuns, 4000);
+}
+
+function ytConnect() {
+  const clientId = rs.data.youtube?.oauth?.clientId;
+  if (!clientId) return toast("Ajoute d'abord les secrets YOUTUBE_CLIENT_ID et YOUTUBE_CLIENT_SECRET, puis touche « Vérifier »", 6000);
+  if (!cfg.token) { $("dlgSettings").showModal(); return; }
+  const nonce = newId();
+  store.set("ytOauth", JSON.stringify({ nonce, brand: rs.brand, at: Date.now() }));
+  const q = new URLSearchParams({ client_id: clientId, redirect_uri: ytRedirect(), response_type: "code", access_type: "offline", prompt: "select_account consent", include_granted_scopes: "true",
+    scope: (rs.data.youtube.oauth.scopes || ["https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"]).join(" "), state: `yt.${rs.brand}.${nonce}` });
+  location.href = `https://accounts.google.com/o/oauth2/v2/auth?${q}`;
+}
+
+// Retour de Google après « Connecter la chaîne » : le code (à usage unique) est envoyé au workflow, qui l'échange.
+async function ytOauthReturn() {
+  const st = params.get("state") || "";
+  if (!st.startsWith("yt.")) return false;
+  history.replaceState(null, "", location.pathname);
+  state.project = "reseaux"; store.set("project", "reseaux"); rs.tab = "youtube";
+  const saved = JSON.parse(store.get("ytOauth", "null") || "null");
+  store.set("ytOauth", "null");
+  const [, brand, nonce] = st.split(".");
+  if (params.get("error")) { toast(params.get("error") === "access_denied" ? "Connexion annulée" : `Google : ${params.get("error")}`, 5000); return true; }
+  if (!saved || saved.nonce !== nonce || !BRANDS[brand] || !params.get("code")) { toast("Connexion YouTube non reconnue : recommence depuis ce téléphone", 6000); return true; }
+  rs.brand = brand; store.set("rsBrand", brand);
+  try {
+    await rsDispatch({ reseau: "youtube", mode: "connecter", marque: brand, code: params.get("code"), redirect: ytRedirect() }, [`youtube:${brand}`]);
+    toast("🔌 Chaîne en cours de connexion : statistiques dans 1 à 3 minutes", 6000);
+  } catch (e) { toast(e.message, 6000); }
+  return true;
+}
+
+async function rsAction(t) {
+  try {
+    if (t.dataset.rstab) { rs.tab = t.dataset.rstab; store.set("rsTab", rs.tab); }
+    if (t.dataset.rsbrand) { rs.brand = t.dataset.rsbrand; store.set("rsBrand", rs.brand); }
+    if (t.dataset.rstab || t.dataset.rsbrand) { render(); if (t.dataset.rstab) window.scrollTo(0, 0); return; }
+    const act = t.dataset.act, net = rs.tab, b = rs.brand;
+    if (act === "rs-range") { rs.range = t.dataset.v; store.set("rsRange", rs.range); return render(); }
+    if (act === "rs-scope") { rs.scope = t.dataset.v; store.set("rsScope", rs.scope); return render(); }
+    if (act === "rs-rank") { rs.rank[net] = t.dataset.v; store.set("rsRank", JSON.stringify(rs.rank)); return render(); }
+    if (act === "rs-refresh-all" || act === "rs-analyze-all") {
+      await rsDispatch({ reseau: "tous", mode: act === "rs-refresh-all" ? "releve" : "analyser" }, RS_NETS.flatMap((n) => Object.keys(BRANDS).map((x) => `${n}:${x}`)));
+      render(); return toast(act === "rs-refresh-all" ? "↻ Relevé lancé : 1 à 3 minutes" : "🧠 Relevé + analyse lancés : 3 à 6 minutes", 4000);
+    }
+    if (act === "rs-refresh" || act === "rs-analyze") {
+      await rsDispatch({ reseau: net, mode: act === "rs-refresh" ? "releve" : "analyser", marque: b }, [`${net}:${b}`]);
+      render(); return toast(act === "rs-refresh" ? "↻ Relevé lancé : 1 à 3 minutes" : "🧠 Analyse lancée : 2 à 4 minutes", 4000);
+    }
+    if (act === "rs-yt-connect") return ytConnect();
+    if (act === "rs-x-connect") {
+      const cur = rs.data.x?.accounts?.[b]?.username || "";
+      const u = prompt(`Ton compte X pour ${BRANDS[b]} (ex : @moncompte)`, cur ? `@${cur}` : "");
+      if (!u || !u.trim()) return;
+      await rsDispatch({ reseau: "x", mode: "connecter", marque: b, compte: u.trim() }, [`x:${b}`]);
+      render(); return toast("🔌 Compte X enregistré : statistiques dans 1 à 2 minutes", 4000);
+    }
+  } catch (e) { toast(e.message, 5000); }
+}
+
 // Ouverture depuis une notification « Carousel prêt » : ?item=<id> affiche ce carousel.
+// Retour de Google après « Connecter la chaîne YouTube » : ?code=…&state=yt.<marque>.<…>
 (async () => {
+  await ytOauthReturn();
   await load();
   if (params.get("projet")) { store.set("project", state.project); history.replaceState(null, "", location.pathname); }
   if (params.get("item")) {
