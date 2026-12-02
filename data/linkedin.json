@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "5f1d90ea5d",
+      "createdAt": "2026-12-02T06:14:30.510Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le rendez-vous à la banque : le conseiller vante son fonds maison, l'investisseur a lu la ligne des frais.",
+      "text": "Le rendez-vous annuel à la banque, c'est toujours la même pièce de théâtre.\n\nActe 1 : « On va faire le point sur votre épargne. »\nActe 2 : un fonds maison au nom mystérieux, genre « Horizon Sérénité Patrimoine ».\nActe 3 : des frais d'entrée, des frais de gestion, des frais d'arbitrage… et un sourire très confiant.\n\nLe conseiller n'est pas méchant. Il a des objectifs commerciaux, comme tout le monde.\n\nMais depuis qu'on sait lire un document d'information clé, le rendez-vous a un peu changé d'ambiance.\n\nLui parle performance. Nous, on fait des calculs de tête.\n\nQuel est le produit le plus improbable qu'on vous ait proposé en rendez-vous bancaire ? 😅",
+      "image": "carousels/linkedin/2026-12-02/5f1d90ea5d.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Woman Yelling At Cat",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le conseiller : « Ce fonds maison est parfait pour vous »",
+          "Moi qui ai lu la ligne des frais"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-02T06:14:35.079Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "2ea685fbf3",
+      "createdAt": "2026-12-02T06:14:21.251Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "À Noël, le Monopoly est le seul endroit où un Français achète de l'immobilier sans crédit, sans notaire et sans DPE.",
+      "text": "Le Monopoly, c'est le dernier endroit en France où l'immobilier reste accessible.\n\nPas d'apport.\nPas de taux d'endettement à 35 %.\nPas de banquier qui demande les trois derniers bulletins de salaire.\nPas de frais de notaire.\n\nRue de la Paix à 400. Personne ne parle de bulle.\n\nMais le jeu reste réaliste sur certains points : il y a des impôts, des taxes, une case prison, et un tonton qui fait le banquier et pioche dans la caisse quand tout le monde regarde la bûche.\n\nEt comme dans la vraie vie, c'est toujours celui qui a les loyers qui finit par gagner.\n\nChez vous, qui fait le banquier au Monopoly… et peut-on vraiment lui faire confiance ? 🎲",
+      "image": "carousels/linkedin/2026-12-02/2ea685fbf3.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "family playing Monopoly board game at Christmas living room",
+        "caption": "Noël : le seul moment où un Français achète 4 maisons et un hôtel sans crédit, sans notaire et sans DPE.",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-02T06:14:30.510Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "ccb7557052",
+      "createdAt": "2026-12-02T06:14:11.010Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le vocabulaire des annonces immobilières démasqué : « plein de charme » cache une électricité de 1974 et un DPE G.",
+      "text": "Lire une annonce immobilière, c'est un sport de traduction.\n\n« Lumineux » = pas de volets.\n« Calme » = fenêtre sur une cour de 2 m².\n« À rafraîchir » = tout est à refaire, murs compris.\n« Idéal investisseur » = personne ne veut y vivre.\n« Plein de charme » = le tableau électrique a connu Giscard.\n\nEt le meilleur : « Coup de cœur assuré ». Oui, souvent au moment de la visite. Ou au moment de recevoir le devis des travaux.\n\nAu bout de dix visites, on devient bilingue agent immobilier-français.\n\nQuelle formule d'annonce vous a le plus piégé ? 🏚️",
+      "image": "carousels/linkedin/2026-12-02/ccb7557052.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Scooby doo mask reveal",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Appart « plein de charme »",
+          "Voyons ce que tu caches vraiment",
+          "*retire le masque*",
+          "Électricité de 1974 et DPE G"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-02T06:14:21.251Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "eea818432d",
       "createdAt": "2026-12-01T06:14:37.428Z",
       "origin": "auto",
@@ -1304,5 +1378,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-01T06:14:38.277Z"
+  "updatedAt": "2026-12-02T06:14:35.080Z"
 }
