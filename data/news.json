@@ -46,16 +46,16 @@
       "brand": "investisseur",
       "status": "done",
       "manual": true,
-      "title": "Avec 100 actions TotalEnergies, tu aurais touché 2 889 € de dividendes en dix ans.",
+      "title": "100 actions TotalEnergies t'auraient rapporté 2 889 € de dividendes en dix ans.",
       "topic": "Je veux faire un caroussels pour présenter le dividende de totalenergies \n\nen mode \"combien tu aurais eu de dividendes si tu avais acheté 100 actions totalenergies\" \n\nmontre le résultat et l'historique du dividende",
       "summary": "",
       "link": "",
       "source": "Sujet libre",
       "pages": null,
       "category": "Bourse",
-      "generatedAt": "2026-12-01T22:28:02.397Z",
+      "generatedAt": "2026-12-02T00:08:32.810Z",
       "carousel": {
-        "dir": "carousels/2026-12-01/investisseur-avec-100-actions-totalenergies-tu-aurais-1db18ab93e",
+        "dir": "carousels/2026-12-01/investisseur-100-actions-totalenergies-t-auraient-rap-1db18ab93e",
         "files": [
           "slide-01.jpg",
           "slide-02.jpg",
@@ -66,18 +66,16 @@
           "slide-07.jpg",
           "slide-08.jpg",
           "slide-09.jpg",
-          "slide-10.jpg",
-          "slide-11.jpg",
           "carousel.pdf"
         ],
         "generator": "claude-opus-5-5",
         "format": "carousel",
-        "slides": 11,
+        "slides": 9,
         "category": "Bourse",
         "hooks": [
-          "100 actions TotalEnergies t'ont rapporté 340 € de dividendes au titre de 2025.",
-          "Le dividende de TotalEnergies n'a baissé qu'une seule fois en dix ans.",
-          "Depuis 2016, le dividende de TotalEnergies est passé de 2,45 € à 3,40 €."
+          "Avec 100 actions TotalEnergies, tu as touché 340 € de dividendes pour 2025.",
+          "Pour 100 actions TotalEnergies, le dividende est passé de 245 € à 340 €.",
+          "Le dividende de TotalEnergies a pris 39 % en dix ans."
         ],
         "coverPhoto": true
       },
@@ -127,5 +125,5 @@
       "publishError": null
     }
   ],
-  "updatedAt": "2026-12-02T00:08:02.671Z"
+  "updatedAt": "2026-12-02T00:08:39.894Z"
 }
