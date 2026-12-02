@@ -87,16 +87,16 @@
       "brand": "investisseur",
       "status": "done",
       "manual": true,
-      "title": "Depuis le 1er décembre, le smic gagne 1,6 % : 1 501,90 € net.",
+      "title": "Le smic a augmenté de 1,6 % le 1er décembre : il passe à 1 501,90 € net par mois.",
       "topic": "Je veux juste un carrousel d'une page sur ce sujet : \n\nLe smic revalorisé de 1,6 %\nConformément à ce qu’avait annoncé le ministre du travail, Jean-Pierre Farandou, le 9 novembre, le smic est rehaussé de 1,6 % dès mardi 1er décembre. Un « coup de pouce » portant son montant total net mensuel à 1 501,90 euros, contre 1 477,90 euros auparavant, selon le gouvernement.",
       "summary": "",
       "link": "",
       "source": "Sujet libre",
       "pages": 1,
       "category": "Économie",
-      "generatedAt": "2026-12-02T00:06:27.432Z",
+      "generatedAt": "2026-12-02T00:28:26.453Z",
       "carousel": {
-        "dir": "carousels/2026-12-01/investisseur-depuis-le-1er-decembre-le-smic-gagne-1-6-987e5937db",
+        "dir": "carousels/2026-12-01/investisseur-le-smic-a-augmente-de-1-6-le-1er-decembr-987e5937db",
         "files": [
           "slide-01.jpg",
           "carousel.pdf"
@@ -106,14 +106,14 @@
         "slides": 1,
         "category": "Économie",
         "hooks": [
-          "Le smic grimpe de 1,6 %, soit 24 € net de plus par mois.",
-          "Avec 1,6 % de hausse, le smic net dépasse désormais les 1 500 €.",
-          "Le smic augmente de 1,6 % dès décembre, un mois plus tôt que prévu."
+          "Le smic net dépasse désormais les 1 500 € par mois.",
+          "Le smic gagne 24 € net par mois depuis le 1er décembre.",
+          "En 2026, le smic aura pris environ 75 € net par mois."
         ],
         "coverPhoto": true
       },
       "error": null,
-      "instructions": "L'image est bonne mais pas besoin du \"premier coup de pousse..\" et faut indiquer le % d'augmentation \n\nJ'aurais plutôt mis quelque de connu en photo genre Macron ",
+      "instructions": "change juste le Hook par ça : Le smic a augmenté de 1,6 % le 1er décembre : il passe à 1 501,90 € net par mois.\n\n\nl'image est niquel sinon ",
       "schedules": [
         {
           "at": "2026-12-02T06:30:00.000Z",
@@ -125,5 +125,5 @@
       "publishError": null
     }
   ],
-  "updatedAt": "2026-12-02T00:08:39.894Z"
+  "updatedAt": "2026-12-02T00:28:26.453Z"
 }
