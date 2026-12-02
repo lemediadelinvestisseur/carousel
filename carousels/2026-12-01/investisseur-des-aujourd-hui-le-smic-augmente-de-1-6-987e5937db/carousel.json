@@ -1,0 +1,81 @@
+{
+  "item": {
+    "id": "987e5937db",
+    "publishedAt": "2026-12-01T22:20:02.792Z",
+    "brand": "investisseur",
+    "status": "generating",
+    "manual": true,
+    "title": "Dès aujourd'hui, le smic augmente de 1,6 % et passe à 1 501,90 € net.",
+    "topic": "Je veux juste un carrousel d'une page sur ce sujet : \n\nLe smic revalorisé de 1,6 %\nConformément à ce qu’avait annoncé le ministre du travail, Jean-Pierre Farandou, le 9 novembre, le smic est rehaussé de 1,6 % dès mardi 1er décembre. Un « coup de pouce » portant son montant total net mensuel à 1 501,90 euros, contre 1 477,90 euros auparavant, selon le gouvernement.",
+    "summary": "",
+    "link": "",
+    "source": "Sujet libre",
+    "pages": 1,
+    "category": "Économie",
+    "generatedAt": "2026-12-01T22:22:11.600Z",
+    "carousel": {
+      "dir": "carousels/2026-12-01/investisseur-le-smic-passe-a-1-501-94-net-premier-cou-987e5937db",
+      "files": [
+        "slide-01.jpg",
+        "carousel.pdf"
+      ],
+      "generator": "claude-opus-5-5",
+      "format": "single",
+      "slides": 1,
+      "category": "Économie",
+      "hooks": [
+        "Le smic gagne 24 € net par mois dès ce 1er décembre.",
+        "Pour la première fois depuis 2012, le gouvernement donne un coup de pouce au smic.",
+        "Le smic monte de 24 € net, mais le vrai gain tomberait à 14 €."
+      ],
+      "coverPhoto": true
+    },
+    "error": null,
+    "instructions": "L'image est bonne mais pas besoin du \"premier coup de pousse..\" et faut indiquer le % d'augmentation \n\nJ'aurais plutôt mis quelque de connu en photo genre Macron "
+  },
+  "carousel": {
+    "format": "single",
+    "category": "Économie",
+    "slides": [
+      {
+        "kind": "cover",
+        "kicker": "",
+        "title": "Dès aujourd'hui, le smic augmente de 1,6 % et passe à 1 501,90 € net.",
+        "body": "",
+        "stat": {
+          "value": "",
+          "label": "",
+          "percent": null,
+          "marker_percent": null,
+          "marker_label": ""
+        },
+        "bars": [],
+        "rank": {
+          "position": "",
+          "name": "",
+          "figures": []
+        },
+        "image_query": "Sébastien Lecornu Matignon press conference portrait",
+        "image_entity": "Sébastien Lecornu"
+      }
+    ],
+    "hook_alternatives": [
+      "Le smic grimpe de 1,6 % : 24 € net de plus par mois.",
+      "Le smic augmente de 1,6 % et dépasse les 1 500 € net.",
+      "Le smic prend 1,6 %, un mois plus tôt que d'habitude."
+    ],
+    "caption": "Le smic augmente de 1,6 % à partir d'aujourd'hui, 1er décembre.\n\nPour un temps plein, le smic net mensuel passe de 1 477,90 € à 1 501,90 €, soit 24 € de plus par mois selon le gouvernement. En brut, il atteint 1 897,35 € par mois, soit 12,51 € de l'heure.\n\nLa hausse combine une revalorisation automatique d'environ 1 %, liée surtout à l'inflation, et un coup de pouce de 0,6 point décidé par le gouvernement. Elle arrive aussi un mois plus tôt que d'habitude, puisque le smic est normalement revalorisé au 1er janvier. La mesure avait été annoncée le 9 novembre à Matignon, après la conférence sociale avec les syndicats et le patronat.\n\n• Si tu es payé au-dessus du smic, ton salaire ne bougera pas automatiquement. Une hausse peut venir de ta convention collective ou d'un accord d'entreprise. La rémunération des alternants et certaines aides calculées sur le smic augmentent aussi.\n\n• Sur ta fiche de paie, le net réel peut être un peu inférieur à 1 500 €, à cause de la part de mutuelle ou des titres-restaurant. Les primes d'assiduité ou d'ancienneté ne comptent pas pour vérifier que le smic est respecté. Si ton salaire est trop bas, ton employeur devra faire un rappel de salaire.\n\nLa CFDT juge la hausse « insuffisante », tandis que Les Entrepreneurs (ex-CPME) s'inquiètent du coût pour les entreprises en pleine crise économique. Une nouvelle revalorisation au 1er janvier 2027 n'est pas encore tranchée : il faudra surveiller les annonces de fin décembre.\n\nTu vas vérifier ta fiche de paie de décembre ?\n\n🔖 Enregistre ce post et partage-le à quelqu'un de concerné.",
+    "sources": [
+      "Public Sénat",
+      "Éditions Francis Lefebvre",
+      "Europe 1",
+      "Code du travail numérique",
+      "Éditions Tissot",
+      "Compta-Online",
+      "Aladom"
+    ],
+    "dossier": "# Dossier : le Smic augmente de 1,6 % au 1er décembre 2026\n\n## Note pour l'éditeur avant de lire\n\n- **Visuel :** j'éviterais la photo de Macron. Aucune des sources consultées ne le lie à cette mesure. Elle a été annoncée par le Premier ministre Sébastien Lecornu et le ministre du Travail Jean-Pierre Farandou. Mettre Macron en avant pourrait laisser croire que la décision vient de lui. Je propose une photo de **Sébastien Lecornu**, plus connu que Farandou et directement concerné.\n- **Texte :** j'ai retiré la mention « premier coup de pouce… » comme demandé, et le **+1,6 %** est le chiffre principal.\n- **Limite de recherche :** j'ai atteint la limite d'outils avant ma dernière recherche, prévue sur la prime d'activité et l'inflation. Ces deux points ne sont donc pas couverts.\n\n---\n\n## 1. Les faits\n\n- **Quoi / quand :** un décret du 25 novembre 2026 fixe le Smic horaire brut à 12,51 € à compter du 1er décembre 2026. Le texte est le décret n° 2026-1082 du 25 novembre 2026, publié au Journal officiel du 26 novembre 2026 (Éditions Francis Lefebvre).\n- **Combien (brut) :** le Smic mensuel brut passe ainsi à 1 897,35 € pour un salarié à temps plein (35 heures par semaine) (Code du travail numérique, site officiel). Il était à 1867,02€ au 1er juin 2026 (FNTP).\n- **Combien (net) :** le montant net du smic passe de 1 477, 90 euros à 1 501,90 euros, soit 24,01 euros supplémentaires (Public Sénat).\n- **Comment se décompose le 1,6 % :** la hausse résulte d'une revalorisation automatique estimée à environ 1 %, tenant compte notamment de l'évolution de l'inflation, ainsi que d'un \"coup de pouce\" supplémentaire de 0,6 point décidé par le Gouvernement (Éditions Francis Lefebvre).\n- **Qui / quand annoncé :** la mesure a été annoncée le 9 novembre, lors d'une conférence de presse à Matignon, à l'issue de la conférence sociale avec les organisations syndicales et patronales (Europe 1).\n- **Mayotte :** le montant du SMIC brut horaire est fixé à 9,71 €, soit 1 472,68 € par mois (FNTP).\n\n**⚠️ Points où les sources divergent :**\n- **Qui a annoncé la hausse ?** Public Sénat et Europe 1 citent le ministre Farandou. Selon Boursorama (dépêche AFP), le Premier ministre a annoncé un coup de pouce de 0,6 % au Smic, de son ressort, ce qui n'est pas arrivé depuis 2012.\n- **Montant net exact :** 1 501,90 € selon le gouvernement (Public Sénat), « environ 1 502 € » selon Europe 1, et 1 501,94 € net selon Staffmatch. L'ancien montant varie aussi : 1 477,90 € ou 1 477,93 € (Varactu).\n- **Gain sur un an :** sur X, Farandou parle d'une hausse totale à 75 € nets par mois en un an (cité par Aladom). Staffmatch calcule plutôt que, entre janvier et décembre 2026, le salaire minimum mensuel a ainsi progressé de 74,32 € brut, soit environ 58,83 € net par mois.\n\n## 2. Le contexte\n\n- **Une hausse avancée d'un mois :** le Smic est normalement revalorisé au 1er janvier. Ici, la hausse est anticipée de 1,6 % au 1er décembre 2026, au lieu du 1er janvier 2027 (Éditions Francis Lefebvre).\n- **La pression sociale :** la hausse arrive après plusieurs semaines de forte mobilisation sociale (Public Sénat).\n- **Les syndicats insatisfaits :**\n  - La CFDT trouve la hausse de 1,6 % « insuffisante ».\n  - Pour la CGT, 18 des 23 euros de hausse correspondent à la revalorisation automatique prévue au 1er janvier : le coup de pouce ne serait que de cinq euros (Public Sénat).\n- **Le patronat réservé :** les Entrepreneurs (ex-CPME) jugent qu'« on ne peut pas demander aux entreprises de payer davantage de charges patronales, d'augmenter les salaires et en même temps de faire face à une crise économique » (Public Sénat).\n- **Une rupture avec l'avis des experts :** depuis la création du groupe d'experts en 2008, son rapport préconise tous les ans de ne pas donner de coup de pouce supplémentaire (Compta-Online).\n\n## 3. Ce qui change concrètement pour un particulier\n\n- **Hausse obligatoire au niveau du Smic :** la revalorisation entraîne une augmentation obligatoire du salaire des salariés dont la rémunération est inférieure au nouveau montant du SMIC. Elle entraîne aussi une hausse de la rémunération des alternants et de certaines indemnités et aides calculées sur la base du SMIC (Code du travail numérique).\n- **Pas de hausse automatique au-dessus du Smic :** l'augmentation de 1,6 % ne s'applique pas automatiquement à tous les salariés. Une hausse peut toutefois venir de la convention collective ou d'un accord d'entreprise (même source).\n- **Cumul emploi-retraite :** le plafond, dont la limite de 1,6 Smic suit directement la revalorisation, bouge aussi (JeChange).\n\n## 4. Risques et points de vigilance\n\n- **Le net perçu peut être plus bas :** selon les Éditions Tissot, il peut être inférieur aux 1 500 € annoncés. En cause, la part salariale au financement de la mutuelle, les avantages comme les titres restaurant, etc.\n- **Le « tassement » des salaires :** de nombreuses conventions collectives comportent des premiers échelons désormais rattrapés par la hausse du SMIC (Tissot). Concrètement, des salariés juste au-dessus du Smic s'en rapprochent.\n- **Angle investisseurs (coût pour les entreprises) :**\n  - En 2026, la hausse n'entraîne pas de modification du SMIC de référence utilisé pour calculer la réduction générale dégressive unique (RGDU) (Éditions Francis Lefebvre).\n  - À partir du 1er janvier 2027, les entreprises dont la branche garde des minima inférieurs au Smic subiront une sanction : leur réduction générale dégressive unique (RGDU) sera réduite (Tissot).\n- **Non trouvé :** aucun chiffre sur l'effet sur la prime d'activité, ni sur le coût global pour les entreprises ou l'impact boursier.\n\n## 5. Solutions concrètes\n\n- **Vérifier sa fiche de paie de décembre :** pour savoir si le Smic est respecté, il faut exclure certaines primes. Les primes liées à la présence (assiduité), à la fidélité (ancienneté), aux conditions de travail (salissure) ne comptent pas (Tissot).\n- **En cas de salaire trop bas :** l'employeur doit procéder à un rappel de salaire afin de régulariser la situation (Tissot).\n- **Consulter sa convention collective :** l'outil gratuit « convention collective » du Code du travail numérique (code.travail.gouv.fr) permet de vérifier le salaire minimum de sa branche.\n- **Non trouvé :** aucune source ne cite de produit financier ou d'acteur de l'investissement en lien avec cette mesure.\n\n## 6. Perspectives\n\n- **⚠️ Divergence sur le 1er janvier 2027 :**\n  - Selon Compta-Online, le décret ne prévoit pas de nouvelle hausse au 1er janvier 2027.\n  - Aladom affirme au contraire que la revalorisation automatique du 1er janvier aura toujours lieu. Son montant sera annoncé en décembre.\n  - Il faudra donc surveiller les décisions de fin décembre.\n- **Hausse possible en cours d'année :** une revalorisation automatique reste possible en cours d'année 2027 si l'inflation franchit le seuil légal de 2% (Compta-Online).\n- **Négociations dans les branches :** l'exécutif veut inciter les partenaires sociaux à relever les minima conventionnels et éviter que les premiers niveaux de rémunération ne se retrouvent rattrapés par le Smic (Public Sénat).\n\n---\n\n## Proposition de texte pour le carrousel (1 page)\n\n> **SMIC : +1,6 % 📈**\n> Depuis le 1er décembre 2026\n> 💶 Net : 1 477,90 € → **1 501,90 €/mois** (+24 €)\n> 🧾 Brut : **1 897,35 €/mois** (12,51 €/h)\n> ⚠️ Le net réel peut varier (mutuelle, tickets resto…)\n> Source : gouvernement, décret n° 2026-1082\n> 📸 Photo suggérée : Sébastien Lecornu",
+    "generator": "claude-opus-5-5",
+    "ctaThumbs": []
+  }
+}

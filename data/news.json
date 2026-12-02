@@ -6,16 +6,16 @@
       "brand": "investisseur",
       "status": "done",
       "manual": true,
-      "title": "Sur le march&eacute; de l'immobilier, pr&egrave;s de huit biens sur dix sont vendus en France &agrave; un prix plus bas que celui affich&eacute; au d&eacute;part",
-      "summary": "Selon le barom&egrave;tre du site d'annonces immobili&egrave;res SeLoger, cette part des biens vendus moins chers que leur prix de d&eacute;part a augment&eacute; de dix points en quatre ans.",
+      "title": "Sur le marché de l'immobilier, près de huit biens sur dix sont vendus en France à un prix plus bas que celui affiché au départ",
+      "summary": "Selon le baromètre du site d'annonces immobilières SeLoger, cette part des biens vendus moins chers que leur prix de départ a augmenté de dix points en quatre ans.",
       "link": "https://www.franceinfo.fr/economie/sur-le-marche-de-l-immobilier-pres-de-huit-biens-sur-dix-sont-vendus-en-france-a-un-prix-plus-bas-que-celui-affiche-au-depart_8308011.html",
       "source": "franceinfo.fr",
       "instructions": "Simple, efficace et avec un look incroyable.",
       "pages": null,
       "category": "Immobilier",
-      "generatedAt": "2026-12-01T22:32:40.300Z",
+      "generatedAt": "2026-12-02T00:07:56.620Z",
       "carousel": {
-        "dir": "carousels/2026-12-01/investisseur-sur-le-march-eacute-de-l-immobilier-pr-e-b7a5b612cb",
+        "dir": "carousels/2026-12-01/investisseur-sur-le-marche-de-l-immobilier-pres-de-hu-b7a5b612cb",
         "files": [
           "slide-01.jpg",
           "slide-02.jpg",
@@ -25,17 +25,16 @@
           "slide-06.jpg",
           "slide-07.jpg",
           "slide-08.jpg",
-          "slide-09.jpg",
           "carousel.pdf"
         ],
         "generator": "claude-opus-5-5",
         "format": "carousel",
-        "slides": 9,
+        "slides": 8,
         "category": "Immobilier",
         "hooks": [
-          "En immobilier, les acheteurs obtiennent un rabais record de 4,6 %.",
-          "À Bordeaux, un bien affiché 139 000 € s'est vendu 108 500 €.",
-          "Négocier le prix d'un logement est devenu la norme en France."
+          "En immobilier, 77 % des ventes se font sous le prix affiché.",
+          "Les acheteurs négocient en moyenne 4,6 % sous le prix affiché.",
+          "Sur un bien à 300 000 €, le rabais moyen atteint 13 800 €."
         ],
         "coverPhoto": true
       },
@@ -128,5 +127,5 @@
       "publishError": null
     }
   ],
-  "updatedAt": "2026-12-02T00:06:35.287Z"
+  "updatedAt": "2026-12-02T00:08:02.671Z"
 }
