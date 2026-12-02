@@ -163,16 +163,17 @@
       },
       "error": null,
       "instructions": "change juste le Hook par ça : Le smic a augmenté de 1,6 % le 1er décembre : il passe à 1 501,90 € net par mois.\n\n\nl'image est niquel sinon ",
-      "schedules": [
-        {
-          "at": "2026-12-02T06:30:00.000Z",
-          "targets": "instagram,facebook",
-          "createdAt": "2026-12-01T23:18:32.737Z"
-        }
-      ],
+      "schedules": [],
       "scheduled": null,
-      "publishError": null
+      "publishError": null,
+      "published": {
+        "facebook": {
+          "id": "1428714516991726_122115101259541092",
+          "url": "https://www.facebook.com/1428714516991726_122115101259541092",
+          "at": "2026-12-02T06:30:27.204Z"
+        }
+      }
     }
   ],
-  "updatedAt": "2026-12-02T06:21:10.742Z"
+  "updatedAt": "2026-12-02T06:30:27.284Z"
 }
