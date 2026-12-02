@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "id": "ae010b5537",
+      "publishedAt": "2026-12-02T06:18:28.115Z",
+      "brand": "investisseur",
+      "status": "done",
+      "manual": true,
+      "title": "Le milliardaire Warren Buffett, investisseur de légende, est mort à l’âge de 96 ans",
+      "summary": "L’ancien PDG de la holding Berkshire Hathaway, surnommé l’«Oracle d’Omaha », pour ses talents d’investisseur et son exigence morale, s’est éteint ce mardi.",
+      "link": "https://www.lefigaro.fr/flash-eco/l-investisseur-americain-warren-buffett-est-mort-a-l-age-de-96-ans-20261202",
+      "source": "lefigaro.fr",
+      "instructions": "un truc simple et efficace \n\nquelque chiffre \n\ncroissance de Berkshire Hathaway de 20% par an",
+      "pages": null,
+      "category": null,
+      "generatedAt": "2026-12-02T06:21:10.742Z",
+      "carousel": {
+        "dir": "carousels/2026-12-02/investisseur-le-milliardaire-warren-buffett-investiss-ae010b5537",
+        "files": [
+          "slide-01.jpg",
+          "slide-02.jpg",
+          "slide-03.jpg",
+          "slide-04.jpg",
+          "slide-05.jpg",
+          "slide-06.jpg",
+          "slide-07.jpg",
+          "slide-08.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "carousel",
+        "slides": 8,
+        "category": "Bourse",
+        "hooks": [
+          "Combien rapportait Warren Buffett par an, lui qui vient de mourir à 96 ans ?",
+          "Warren Buffett est mort à 96 ans : combien de dividendes en 60 ans ?",
+          "Combien a gagné l'action Berkshire en 60 ans avec Warren Buffett ?"
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    },
+    {
       "id": "b7a5b612cb",
       "publishedAt": "2026-12-01T22:29:13.187Z",
       "brand": "investisseur",
@@ -134,5 +174,5 @@
       "publishError": null
     }
   ],
-  "updatedAt": "2026-12-02T06:16:56.712Z"
+  "updatedAt": "2026-12-02T06:21:10.742Z"
 }
