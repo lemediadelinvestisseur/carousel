@@ -1,0 +1,85 @@
+name: Statistiques réseaux
+
+run-name: "${{ github.event_name == 'schedule' && 'stats: relevé du matin' || format('stats: {0} {1} {2}', inputs.mode, inputs.reseau, inputs.marque) }}"
+
+on:
+  # Chaque matin ≈ 6 h 17 (heure de Paris en hiver). Le lundi, le relevé est suivi de l'analyse par Claude.
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      reseau:
+        description: "Réseau"
+        required: true
+        default: "tous"
+        type: choice
+        options: [tous, youtube, instagram, facebook, x]
+      mode:
+        description: "releve = statistiques à jour, analyser = relevé + analyse par Claude, connecter = connecter un compte (depuis le dashboard)"
+        required: true
+        default: "releve"
+        type: choice
+        options: [releve, analyser, connecter]
+      marque:
+        description: "Marque (vide = toutes) : investisseur, 21m2"
+        required: false
+        default: ""
+      code:
+        description: "Connexion YouTube : code renvoyé par Google (envoyé par le dashboard, à usage unique)"
+        required: false
+        default: ""
+      redirect:
+        description: "Connexion YouTube : adresse de retour utilisée par le dashboard"
+        required: false
+        default: ""
+      compte:
+        description: "Connexion X : nom du compte (@…)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Relevé
+        run: node scripts/social-stats.mjs
+        env:
+          INPUT_RESEAU: ${{ inputs.reseau || 'tous' }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_MARQUE: ${{ inputs.marque }}
+          INPUT_CODE: ${{ inputs.code }}
+          INPUT_REDIRECT: ${{ inputs.redirect }}
+          INPUT_COMPTE: ${{ inputs.compte }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_INVESTISSEUR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_INVESTISSEUR }}
+          YOUTUBE_REFRESH_TOKEN_21M2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_21M2 }}
+          META_PAGE_TOKEN_INVESTISSEUR: ${{ secrets.META_PAGE_TOKEN_INVESTISSEUR }}
+          META_PAGE_TOKEN_21M2: ${{ secrets.META_PAGE_TOKEN_21M2 }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_MAX_POSTS: ${{ vars.X_MAX_POSTS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+      - name: Enregistrement
+        if: always()
+        run: |
+          ./scripts/publish.sh "stats: ${{ inputs.mode || 'releve' }} ${{ inputs.reseau || 'tous' }}"

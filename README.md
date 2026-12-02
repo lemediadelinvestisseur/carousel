@@ -96,7 +96,7 @@ Dans le dashboard, onglet **Prêts** → **🚀 Publier** : choisis Instagram et
 Prérequis : le compte Instagram est un **compte professionnel** relié à la **Page Facebook** de la marque, et tu es administrateur de la Page.
 
 1. Sur [developers.facebook.com](https://developers.facebook.com) → **Mes apps** → **Créer une app** (type **Entreprise**). Nom : `Carousels LMI`.
-2. **Outils → Explorateur de l'API Graph** : choisis ton app, puis **Obtenir un jeton d'accès utilisateur** avec les autorisations `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`, `instagram_content_publish`, `business_management`. Dans la fenêtre Facebook, sélectionne la Page et le compte Instagram.
+2. **Outils → Explorateur de l'API Graph** : choisis ton app, puis **Obtenir un jeton d'accès utilisateur** avec les autorisations `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`, `instagram_content_publish`, `business_management`, ainsi que `read_insights` et `instagram_manage_insights` (pour les statistiques de l'onglet 📊 Réseaux). Dans la fenêtre Facebook, sélectionne la Page et le compte Instagram.
 3. Clique sur l'icône **ⓘ** du jeton → **Ouvrir dans l'outil de jeton d'accès** → **Prolonger le jeton d'accès**, et copie le jeton longue durée.
 4. De retour dans l'explorateur, colle ce jeton et lance la requête `me/accounts?fields=name,access_token,instagram_business_account`. Copie l'`access_token` de la Page : c'est un jeton **sans expiration**.
 5. GitHub → **Settings → Secrets and variables → Actions** → secret `META_PAGE_TOKEN_INVESTISSEUR` (et `META_PAGE_TOKEN_21M2` pour 21m2).
@@ -106,6 +106,44 @@ Si les posts Facebook n'apparaissent pas publiquement, passe l'app en mode **Liv
 
 ### Photos Unsplash (recommandé)
 Unsplash fournit des photos professionnelles gratuites, idéales pour les villes et les monuments. Crée un compte sur [unsplash.com/developers](https://unsplash.com/developers) → **New Application** → copie l'**Access Key** dans le secret GitHub `UNSPLASH_ACCESS_KEY`. Sans clé, les autres sources d'images sont utilisées.
+
+## 📊 Réseaux : statistiques YouTube, Instagram, Facebook et X
+
+Dans le dashboard, le bouton **📊 Réseaux** en haut ouvre les statistiques de tes comptes, connectés directement aux API officielles (rien à exporter) :
+
+- **🌐 Vue d'ensemble** : tous tes réseaux et tes 2 marques d'un coup d'œil (abonnés, progression sur 28 jours, vues), avec **↻ Tout actualiser** et **🧠 Analyse de la semaine**.
+- **▶️ YouTube**, **📸 Instagram**, **📘 Facebook**, **𝕏 X** (choix de la marque : LMI / 21m2) :
+  - **chiffres clés** sur 7 j, 28 j, 90 j ou 12 mois, comparés à la période précédente (YouTube : vues, heures de visionnage, abonnés gagnés, durée moyenne regardée, j'aime, commentaires, partages ; Instagram : vues, comptes touchés, interactions, nouveaux abonnés, visites du profil, enregistrements ; Facebook : vues, personnes touchées, interactions, nouveaux abonnés ; X : impressions, interactions, taux d'engagement) ;
+  - **courbes** (vues, portée, abonnés…) avec tes meilleurs contenus repérés dessus ;
+  - **classement** de tes vidéos / posts (vues, % regardé, abonnés gagnés, enregistrements, partages…), sur la période ou depuis toujours. Les carousels publiés depuis le dashboard sont reconnus (🎠 + leur type) ;
+  - **détail** : d'où viennent les vues YouTube (recherche, suggestions, Shorts…), Shorts ou vidéos, abonnés ou non, pays, âge, genre, appareils ; et pour chaque réseau, ce qui marche par format, par jour et par heure de publication ;
+  - **🧠 analyse par Claude** : ce qui marche, ce qu'il faut éviter, les formats, quand publier, et les actions à faire cette semaine.
+
+Les chiffres sont relevés **chaque matin vers 6 h** (workflow **Statistiques réseaux**) ou à la demande (**↻ Actualiser**, résultat en 1 à 3 minutes). **Chaque lundi**, Claude refait l'analyse et une notification te prévient. Si un compte qui marchait tombe en panne (jeton expiré…), une notification ⚠️ te le dit. Résultats : `data/stats/<réseau>.json`.
+
+### ▶️ YouTube (≈ 10 minutes, une seule fois)
+1. Sur [console.cloud.google.com](https://console.cloud.google.com) : crée un projet `Carousels`, puis **API et services → Bibliothèque** : active **YouTube Data API v3** et **YouTube Analytics API**.
+2. **Écran de consentement OAuth** (Google Auth Platform) : type **Externe**, nom `Carousels LMI`, ton e-mail. Puis **Audience → Publier l'application** : en mode « Test », Google coupe l'accès au bout de 7 jours. (Avec un compte Google Workspace, le type **Interne** évite tout ça.)
+3. **Identifiants → Créer des identifiants → ID client OAuth**, type **Application Web**. Dans **URI de redirection autorisés**, ajoute exactement l'adresse du dashboard : `https://lemediadelinvestisseur.github.io/carousel/`
+4. GitHub → **Settings → Secrets and variables → Actions** : secrets `YOUTUBE_CLIENT_ID` et `YOUTUBE_CLIENT_SECRET`.
+5. Dashboard → 📊 Réseaux → ▶️ YouTube → **↻ Vérifier**, puis **🔌 Connecter la chaîne** (une fois par marque). Choisis le compte Google de la chaîne (ou son compte de marque). Google affiche « Google n'a pas validé cette application » : **Paramètres avancés → Accéder à Carousels LMI** (c'est ta propre app), puis coche les 2 accès (lecture seule).
+
+L'accès est en **lecture seule**. Le jeton longue durée de la chaîne est enregistré **chiffré** dans `data/stats/youtube.json` : il n'est lisible qu'avec le secret `YOUTUBE_CLIENT_SECRET`. Sur iPhone, si la connexion ne revient pas dans l'appli de l'écran d'accueil, ouvre le dashboard dans Safari le temps de connecter la chaîne.
+Les chiffres d'Analytics arrivent avec 2 à 3 jours de retard (comme dans YouTube Studio). Les revenus ne sont pas relevés (le dépôt est public).
+
+### 📸 Instagram et 📘 Facebook
+Même jeton que pour la publication (`META_PAGE_TOKEN_INVESTISSEUR` / `META_PAGE_TOKEN_21M2`), mais il lui faut **en plus** les autorisations `read_insights` (statistiques de la Page) et `instagram_manage_insights` (statistiques Instagram). Regénère-le en suivant les étapes 2 à 5 de la configuration Meta ci-dessus en cochant aussi ces 2 autorisations, remplace le secret, puis **↻ Vérifier** dans le dashboard.
+Meta ne garde que 90 jours d'historique : les courbes s'allongent ensuite d'elles-mêmes à chaque relevé. Meta retire régulièrement des métriques (ex. « impressions » remplacées par « vues ») : le relevé s'adapte et saute celles qui ne sont plus disponibles.
+
+### 𝕏 X (Twitter)
+⚠️ L'API de X est **payante** : paiement à l'usage, avec des crédits prépayés (≈ 0,005 $ par post lu, 0,01 $ par profil). Un relevé par jour de 30 posts coûte **environ 5 $ par mois** par compte.
+1. Sur [console.x.com](https://console.x.com) : crée une app et achète quelques crédits.
+2. **Keys and tokens → Bearer Token** → secret GitHub `X_BEARER_TOKEN` (un seul pour toutes les marques).
+3. Dashboard → 📊 Réseaux → 𝕏 X → **🔌 Connecter mon compte X** et indique ton @.
+
+Le relevé lit les chiffres publics : abonnés, et pour tes derniers posts, impressions, j'aime, reposts, réponses, citations et signets. La courbe des abonnés démarre au premier relevé. Variable GitHub `X_MAX_POSTS` (défaut 30) : nombre de posts relus à chaque relevé.
+
+> ⚠️ Le dépôt est public : les statistiques relevées (chiffres des vidéos et des posts, répartitions par pays, âge…) y sont enregistrées et donc visibles. Aucun revenu n'est relevé.
 
 ## LinkedIn : statistiques de ton profil perso (projet séparé)
 
@@ -170,11 +208,12 @@ node scripts/generate.mjs --id <id> --pages 5                       # refaire un
 
 ```
 config/          brands.json (identité des 2 comptes)
-scripts/         generate.mjs, publish-social.mjs, scheduler.mjs, publish.sh + lib/ (lecture d'articles, rédaction, rendu, notifications)
+scripts/         generate.mjs, publish-social.mjs, scheduler.mjs, social-stats.mjs, publish.sh + lib/ (lecture d'articles, rédaction, rendu, notifications, statistiques youtube / meta-stats / x)
 templates/       story.mjs (template HTML des slides), demo.json
 dashboard/       index.html (dashboard mobile, publié sur GitHub Pages)
 data/news.json   les carousels demandés et leur statut (mis à jour par les workflows)
 data/inspirations/  les captures envoyées pour l'apprentissage (+ leur analyse) ; data/style-guide.json : le guide appris
+data/stats/      statistiques YouTube, Instagram, Facebook et X (onglet 📊 Réseaux)
 carousels/       les carousels générés : AAAA-MM-JJ/<compte>-<titre>-<id>/
 ```
 

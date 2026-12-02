@@ -12,7 +12,7 @@ export function pageToken(brandKey) {
   return token;
 }
 
-async function call(method, path, params, token) {
+export async function call(method, path, params, token) {
   const url = new URL(`${GRAPH()}/${path}`);
   const body = new URLSearchParams({ ...params, access_token: token });
   const res =
