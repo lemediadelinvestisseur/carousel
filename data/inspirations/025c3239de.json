@@ -1,0 +1,43 @@
+{
+  "id": "025c3239de",
+  "addedAt": "2026-12-02T00:05:36.148Z",
+  "kind": "aime",
+  "brand": "all",
+  "note": "",
+  "image": "data/inspirations/025c3239de.jpg",
+  "analysis": {
+    "what": "Couverture d'un carousel de Bourseko sur le détroit d'Ormuz, avec un soldat armé devant un grand drapeau iranien",
+    "summary": "La couverture combine une question implicite (« Pourquoi… ») qui promet une explication et une photo d'actualité très chargée en tension, où le drapeau identifie immédiatement le pays sans légende. Le mot-clé surligné dans un bandeau orange guide l'œil vers le sujet. Le texte, en haut à gauche, ne masque jamais le sujet humain centré.",
+    "hooks": [
+      "Pourquoi le monde retient son souffle à cause du détroit Ormuz"
+    ],
+    "lessons": {
+      "accroches": [
+        "Commencer par « Pourquoi » pour promettre une explication pédagogique sur un sujet d'actualité",
+        "Accroche de 10 à 12 mots, sans point final, qui associe un enjeu global (« le monde ») à un lieu ou un acteur précis",
+        "Utiliser une expression imagée et dramatique (« retient son souffle ») pour exprimer la tension sans jargon",
+        "Placer le mot-clé du sujet en fin d'accroche, là où il est surligné"
+      ],
+      "structure": [
+        "Couverture qui pose une question à laquelle les pages suivantes répondent, pour inciter à swiper"
+      ],
+      "photos": [
+        "Photo d'agence d'actualité avec un sujet humain en plan moyen, centré et net, qui incarne la tension",
+        "Arrière-plan porteur de sens (drapeau, symbole national) qui situe le sujet sans texte supplémentaire",
+        "Couleurs fortes et lisibles (rouge, vert, blanc) contrastant avec un sujet sombre",
+        "Laisser un tiers supérieur de l'image relativement uni pour accueillir le titre"
+      ],
+      "ton": [
+        "Ton explicatif et grand public, dramatisé mais pas sensationnaliste",
+        "Rendre accessible un sujet géopolitique en le reliant à un enjeu qui concerne tout le monde"
+      ],
+      "design": [
+        "Titre en police sans-serif grasse, blanche, aligné à gauche en haut, sur 3 lignes",
+        "Mot-clé surligné par un bandeau de couleur (orange/ocre) aux coins arrondis, texte blanc",
+        "Logo du média discret, en blanc, centré en bas de l'image",
+        "Pas de cadre ni de fond coloré : la photo occupe toute la page, le texte est posé directement dessus"
+      ]
+    },
+    "model": "claude-opus-5-5"
+  }
+}
