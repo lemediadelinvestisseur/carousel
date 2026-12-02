@@ -144,15 +144,21 @@
         "coverPhoto": true
       },
       "error": null,
-      "schedules": [
-        {
-          "at": "2026-12-02T10:30:00.000Z",
-          "targets": "instagram,facebook",
-          "createdAt": "2026-12-02T06:16:52.297Z"
-        }
-      ],
+      "schedules": [],
       "scheduled": null,
-      "publishError": null
+      "publishError": null,
+      "published": {
+        "instagram": {
+          "id": "18648551449003056",
+          "url": "https://www.instagram.com/p/DgcWGjNEokG/",
+          "at": "2026-12-02T10:31:20.736Z"
+        },
+        "facebook": {
+          "id": "1428714516991726_122115159405541092",
+          "url": "https://www.facebook.com/1428714516991726_122115159405541092",
+          "at": "2026-12-02T10:31:38.608Z"
+        }
+      }
     },
     {
       "id": "987e5937db",
@@ -204,5 +210,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T08:31:23.250Z"
+  "updatedAt": "2026-12-02T10:31:38.844Z"
 }
