@@ -1,0 +1,45 @@
+{
+  "id": "cf1796939d",
+  "addedAt": "2026-12-02T00:05:28.536Z",
+  "kind": "aime",
+  "brand": "all",
+  "note": "",
+  "image": "data/inspirations/cf1796939d.jpg",
+  "analysis": {
+    "what": "Couverture d'un carousel d'Upside sur les bénéfices trimestriels de TotalEnergies, avec étiquette « À L'INSTANT ».",
+    "summary": "La couverture fonctionne parce qu'elle ouvre sur un chiffre choc en gras, suivi d'une explication courte et d'une comparaison qui donne l'ampleur (« plus du double »). Le photomontage associe le visage souriant d'un dirigeant identifiable au logo de l'entreprise, ce qui rend l'information concrète et légèrement provocante. L'étiquette d'urgence rouge et la flèche invitent à swiper.",
+    "hooks": [
+      "À L'INSTANT",
+      "9,1 milliards de dollars. C'est le bénéfice de TotalEnergies en trois mois, plus du double d'il y a un an"
+    ],
+    "lessons": {
+      "accroches": [
+        "Ouvrir par le chiffre clé seul, en gras et suivi d'un point, puis expliquer dans une seconde phrase introduite par « C'est… »",
+        "Ajouter une comparaison temporelle qui donne l'échelle (« plus du double d'il y a un an », « x fois plus qu'en… »)",
+        "Tenir l'accroche en 20 à 25 mots sur 4 lignes maximum",
+        "Mettre en gras uniquement 2 ou 3 éléments : le chiffre, le nom de l'acteur, l'ampleur de la variation"
+      ],
+      "structure": [
+        "La couverture livre déjà l'info principale, les pages suivantes détaillent le pourquoi et les conséquences",
+        "Placer une flèche en bas à droite de la couverture pour signaler qu'il faut swiper"
+      ],
+      "photos": [
+        "Faire un photomontage : portrait détouré du dirigeant au premier plan à gauche, siège ou logo de l'entreprise en arrière-plan à droite",
+        "Choisir une expression du personnage qui crée un contraste avec l'info (sourire face à des profits records)",
+        "Garder le logo de la marque visible et lisible pour une identification immédiate",
+        "Utiliser un fond lumineux (ciel bleu, façades vitrées) dans le haut de l'image et assombrir le bas par un dégradé noir pour porter le texte"
+      ],
+      "ton": [
+        "Factuel et neutre en apparence : laisser le chiffre et l'image porter l'indignation ou la surprise, sans adjectif",
+        "Phrases simples et directes, sans jargon financier"
+      ],
+      "design": [
+        "Étiquette d'actualité en majuscules, police à chasse fixe, blanc sur rectangle rouge, posée juste au-dessus du texte (« À L'INSTANT »)",
+        "Texte blanc, police sans empattement arrondie, aligné à gauche dans le tiers inférieur sur dégradé noir",
+        "Logo du média centré en bas, petit et blanc, flèche de couleur vive à droite",
+        "Liseré coloré sur le bord du visuel pour l'identité de série"
+      ]
+    },
+    "model": "claude-opus-5-5"
+  }
+}
