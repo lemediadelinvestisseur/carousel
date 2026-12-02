@@ -1,0 +1,43 @@
+{
+  "id": "ae573713cb",
+  "addedAt": "2026-12-02T00:05:26.227Z",
+  "kind": "aime",
+  "brand": "all",
+  "note": "",
+  "image": "data/inspirations/ae573713cb.jpg",
+  "analysis": {
+    "what": "Couverture d'un carousel de Bourseko posant la question du chiffre d'affaires par employé des entreprises françaises, illustrée par le totem TotalEnergies devant des tours de bureaux.",
+    "summary": "La couverture fonctionne grâce à une question chiffrée qui promet un classement et donne envie de swiper pour découvrir les résultats. La photo d'un logo ultra-reconnaissable, en contre-plongée devant des tours vitrées, ancre immédiatement le sujet dans le monde de l'entreprise. Le texte blanc avec un surlignage orange sur les mots-clés rend la promesse lisible en une seconde.",
+    "hooks": [
+      "Combien de chiffre d'affaires par employé pour ces entreprises françaises ?"
+    ],
+    "lessons": {
+      "accroches": [
+        "Formuler l'accroche comme une question ouverte commençant par « Combien », qui promet une réponse chiffrée révélée dans les pages suivantes",
+        "Accroche de 10 à 14 mots, terminée par un point d'interrogation",
+        "Utiliser « ces entreprises » (déterminant démonstratif, sans les nommer) pour créer la curiosité et annoncer un classement ou une comparaison",
+        "Mettre en avant un indicateur original et concret (un ratio, une mesure « par employé », « par habitant ») plutôt qu'un chiffre brut connu de tous"
+      ],
+      "structure": [
+        "Couverture qui pose une question, puis une page par entreprise ou un classement pour y répondre, avec le chiffre en grand sur chaque page",
+        "Illustrer la couverture avec l'acteur le plus connu de la liste pour accrocher, sans dévoiler le classement"
+      ],
+      "photos": [
+        "Choisir le logo ou l'enseigne d'une marque très reconnaissable, en plan rapproché, qui occupe le centre de l'image",
+        "Privilégier une contre-plongée avec en arrière-plan des tours de bureaux vitrées et un ciel bleu : imaginaire « grande entreprise » immédiat",
+        "Photo nette et lumineuse aux couleurs vives, sans personne, pour que le logo serve de point focal"
+      ],
+      "ton": [
+        "Ton pédagogique et curieux, qui interpelle le lecteur comme dans une conversation, sans jargon",
+        "Rester factuel et neutre : la question suffit à créer l'intérêt, pas besoin de superlatifs"
+      ],
+      "design": [
+        "Accroche en police sans-serif grasse blanche, alignée à gauche dans le tiers supérieur, au-dessus de la zone la plus sombre ou la plus uniforme de la photo",
+        "Surligner les 3 ou 4 mots-clés de l'accroche avec un bloc de couleur (orange clair/beige) derrière le texte blanc",
+        "Logo du média discret, en blanc et petite taille, centré en bas de l'image",
+        "Laisser la photo pleine page sans cadre ni bandeau, le texte posé directement sur l'image"
+      ]
+    },
+    "model": "claude-opus-5-5"
+  }
+}

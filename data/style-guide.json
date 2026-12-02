@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-02T00:05:58.533Z",
+  "updatedAt": "2026-12-02T00:05:50.409Z",
   "count": 1,
   "guide": {
-    "resume": "L'éditeur aime les couvertures d'actualité chaude qui se comprennent en deux secondes sans swiper : une phrase factuelle unique, le nom en tête suivi d'un verbe fort, un détail chiffré surprenant et les mots-clés en gras. Il veut éviter les opinions, les jeux de mots, les adjectifs vagues et l'usage abusif des étiquettes d'urgence.",
+    "resume": "L'éditeur aime les couvertures qui posent une question chiffrée (« Combien… ? ») sur un indicateur original, en laissant planer le mystère sur les acteurs concernés pour donner envie de swiper vers un classement. Il veut une photo pleine page d'un logo ou d'une enseigne très reconnaissable et un ton factuel, pédagogique, sans superlatifs ni jargon.",
     "accroches": [
-      "Pour une actu chaude, écrire une seule phrase déclarative et factuelle de 15 à 20 mots, construite ainsi : sujet + verbe d'action au présent + complément, sans ponctuation finale.",
-      "Placer en tout premier le nom de la personne ou de l'entreprise concernée, suivi immédiatement d'un verbe fort (quitte, rachète, lance, licencie, lève).",
-      "Inclure un détail chiffré qui crée la surprise ou montre l'enjeu (délai, montant, pourcentage) plutôt qu'un adjectif.",
-      "Mettre en gras uniquement les mots-clés (qui, quoi, élément surprenant) : lus seuls, les mots en gras doivent résumer l'info.",
-      "Verbes au présent pour renforcer l'immédiateté."
+      "Formuler l'accroche comme une question ouverte, idéalement commençant par « Combien », qui promet une réponse chiffrée révélée dans les slides suivantes.",
+      "Viser 10 à 14 mots et terminer par un point d'interrogation.",
+      "Désigner les acteurs sans les nommer (« ces entreprises », « ces villes », « ces fonds ») pour créer la curiosité et annoncer un classement ou une comparaison.",
+      "Mettre en avant un indicateur original et concret (un ratio « par employé », « par habitant », « par m² ») plutôt qu'un chiffre brut déjà connu de tous.",
+      "Ne jamais dévoiler la réponse ni le gagnant du classement dans l'accroche."
     ],
     "structure": [
-      "La couverture doit se suffire à elle-même : toute l'info essentielle est lisible sans swiper, les slides suivantes apportent le contexte et les détails.",
-      "Réserver l'étiquette « À L'INSTANT » aux vraies infos de dernière minute pour préserver son impact ; sinon, ne pas en mettre."
+      "Couverture qui pose la question, puis une slide par entreprise, ville ou acteur (ou un classement progressif) pour y répondre.",
+      "Afficher le chiffre clé en grand sur chaque slide de réponse, accompagné du nom de l'acteur.",
+      "Illustrer la couverture avec l'acteur le plus connu de la liste, sans révéler sa place dans le classement."
     ],
     "ton": [
-      "Pour les annonces d'actualité, adopter un ton neutre et factuel d'agence de presse, sans opinion ni jeu de mots.",
-      "Laisser les faits et les chiffres créer la tension, pas les superlatifs."
+      "Ton pédagogique et curieux, qui interpelle le lecteur comme dans une conversation.",
+      "Rester factuel et neutre : la question suffit à créer l'intérêt, sans superlatifs ni effets d'annonce.",
+      "Éviter le jargon financier ou immobilier ; expliquer simplement l'indicateur utilisé."
     ],
     "photos": [
-      "Pour un sujet centré sur une personne, choisir un portrait serré cadré épaules-tête, le visage occupant du tiers supérieur à la moitié de l'image.",
-      "Préférer une photo où la personne parle ou fait un geste (bouche entrouverte, main levée) pour donner du mouvement et de l'émotion.",
-      "Choisir un arrière-plan qui rappelle l'institution ou l'entreprise (drapeau, logo, siège, flouté) pour contextualiser sans texte.",
-      "Choisir une image dont la moitié basse est sombre ou neutre pour accueillir le texte."
+      "Choisir le logo, le totem ou l'enseigne d'une marque très reconnaissable, en plan rapproché et au centre de l'image.",
+      "Privilégier une contre-plongée avec en arrière-plan des tours de bureaux vitrées ou des immeubles et un ciel bleu.",
+      "Photo nette, lumineuse, aux couleurs vives, sans personne, pour que le logo ou le bâtiment soit le point focal.",
+      "Prévoir une zone sombre ou uniforme dans le tiers supérieur pour y poser le texte."
     ],
     "a_eviter": [
-      "Les accroches en plusieurs phrases ou sous forme de question pour une actu chaude.",
-      "Les adjectifs vagues (« énorme », « historique ») à la place d'un chiffre précis.",
-      "Mettre trop de mots en gras : le gras doit rester réservé aux mots-clés.",
-      "Utiliser « À L'INSTANT » pour une info qui n'est pas de dernière minute.",
-      "Les photos lointaines, figées ou sans lien visuel avec l'institution concernée."
+      "Les accroches affirmatives qui donnent la réponse d'emblée et ne laissent aucune raison de swiper.",
+      "Les chiffres bruts banals (chiffre d'affaires total, prix moyen connu) au lieu d'un ratio surprenant.",
+      "Les superlatifs et formulations sensationnalistes.",
+      "Les photos génériques, sombres ou floues, sans élément reconnaissable."
     ],
     "exemples_accroches": [
-      "À L'INSTANT",
-      "Christine Lagarde quitte la présidence de la Banque centrale européenne 9 mois avant la fin de son mandat"
+      "Combien de chiffre d'affaires par employé pour ces entreprises françaises ?"
     ],
     "design": [
-      "Étiquette rectangulaire rouge vif, texte blanc en capitales, police monospace/typewriter, posée juste au-dessus du titre et alignée à gauche.",
-      "Titre en blanc, police sans-serif géométrique, alternance bold/regular dans la même phrase, aligné à gauche sur environ 4 lignes.",
-      "Dégradé sombre en bas de l'image pour garantir la lisibilité du texte blanc.",
-      "Logo du média petit, blanc, centré en bas de la couverture."
+      "Accroche en police sans-serif grasse blanche, alignée à gauche dans le tiers supérieur de l'image.",
+      "Surligner les 3 ou 4 mots-clés de l'accroche avec un bloc de couleur orange clair/beige derrière le texte blanc.",
+      "Photo pleine page sans cadre ni bandeau, texte posé directement sur l'image.",
+      "Logo du média discret, blanc et de petite taille, centré en bas de l'image."
     ],
     "model": "claude-opus-5-5"
   },
   "items": [
     {
-      "id": "7aace9ed0c",
-      "addedAt": "2026-12-02T00:05:36.435Z",
+      "id": "ae573713cb",
+      "addedAt": "2026-12-02T00:05:26.227Z",
       "kind": "aime",
       "brand": "all",
       "note": "",
-      "image": "data/inspirations/7aace9ed0c.jpg",
-      "what": "Couverture d'un post « breaking news » d'Upside sur le départ anticipé d'une dirigeante de la BCE",
-      "summary": "Format d'actualité chaude très efficace : un portrait serré et expressif de la personne concernée, une étiquette rouge « À L'INSTANT » qui signale l'urgence, et une phrase factuelle unique où les mots-clés sont en gras. On comprend l'info en deux secondes sans ouvrir le post, et le détail chiffré (« 9 mois avant ») apporte la surprise qui donne envie d'en savoir plus.",
+      "image": "data/inspirations/ae573713cb.jpg",
+      "what": "Couverture d'un carousel de Bourseko posant la question du chiffre d'affaires par employé des entreprises françaises, illustrée par le totem TotalEnergies devant des tours de bureaux.",
+      "summary": "La couverture fonctionne grâce à une question chiffrée qui promet un classement et donne envie de swiper pour découvrir les résultats. La photo d'un logo ultra-reconnaissable, en contre-plongée devant des tours vitrées, ancre immédiatement le sujet dans le monde de l'entreprise. Le texte blanc avec un surlignage orange sur les mots-clés rend la promesse lisible en une seconde.",
       "error": null
     }
   ]
