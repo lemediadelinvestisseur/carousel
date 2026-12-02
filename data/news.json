@@ -84,7 +84,7 @@
         {
           "at": "2026-12-02T10:30:00.000Z",
           "targets": "instagram,facebook",
-          "createdAt": "2026-12-02T06:16:21.313Z"
+          "createdAt": "2026-12-02T06:16:52.297Z"
         }
       ],
       "scheduled": null,
@@ -134,5 +134,5 @@
       "publishError": null
     }
   ],
-  "updatedAt": "2026-12-02T06:16:21.313Z"
+  "updatedAt": "2026-12-02T06:16:56.712Z"
 }
