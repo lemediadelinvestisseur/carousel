@@ -1,0 +1,45 @@
+{
+  "id": "7aace9ed0c",
+  "addedAt": "2026-12-02T00:05:36.435Z",
+  "kind": "aime",
+  "brand": "all",
+  "note": "",
+  "image": "data/inspirations/7aace9ed0c.jpg",
+  "analysis": {
+    "what": "Couverture d'un post « breaking news » d'Upside sur le départ anticipé d'une dirigeante de la BCE",
+    "summary": "Format d'actualité chaude très efficace : un portrait serré et expressif de la personne concernée, une étiquette rouge « À L'INSTANT » qui signale l'urgence, et une phrase factuelle unique où les mots-clés sont en gras. On comprend l'info en deux secondes sans ouvrir le post, et le détail chiffré (« 9 mois avant ») apporte la surprise qui donne envie d'en savoir plus.",
+    "hooks": [
+      "À L'INSTANT",
+      "Christine Lagarde quitte la présidence de la Banque centrale européenne 9 mois avant la fin de son mandat"
+    ],
+    "lessons": {
+      "accroches": [
+        "Pour une actu chaude, écrire une seule phrase déclarative et factuelle de 15 à 20 mots, construite sujet + verbe d'action au présent + complément, sans ponctuation finale",
+        "Placer le nom de la personne ou de l'entreprise en tout premier, suivi immédiatement du verbe fort (quitte, rachète, lance, licencie)",
+        "Ajouter un détail chiffré qui crée la surprise ou l'enjeu (« 9 mois avant la fin ») plutôt qu'un adjectif",
+        "Mettre en gras uniquement les mots-clés (qui, quoi, élément surprenant) pour qu'une lecture des seuls mots en gras résume l'info"
+      ],
+      "structure": [
+        "La couverture doit se suffire à elle-même : toute l'info essentielle est lisible sans swiper",
+        "Réserver l'étiquette « À L'INSTANT » aux vraies infos de dernière minute pour garder son impact"
+      ],
+      "photos": [
+        "Portrait serré de la personne concernée, cadré épaules-tête, visage occupant le tiers supérieur à la moitié de l'image",
+        "Choisir une photo où la personne parle ou fait un geste (bouche entrouverte, main levée) pour donner du mouvement et de l'émotion",
+        "Préférer un arrière-plan qui rappelle l'institution (ici le drapeau européen flouté) pour contextualiser sans texte",
+        "Laisser la moitié basse de la photo plus sombre ou neutre pour accueillir le texte"
+      ],
+      "ton": [
+        "Ton neutre et factuel d'agence de presse, sans opinion ni jeu de mots, pour les annonces d'actualité",
+        "Verbes au présent pour renforcer l'immédiateté"
+      ],
+      "design": [
+        "Étiquette rectangulaire rouge vif avec texte blanc en capitales et police monospace/typewriter, posée juste au-dessus du titre, alignée à gauche",
+        "Titre en blanc, police sans-serif géométrique, alternance graisse bold/regular dans la même phrase, aligné à gauche sur 4 lignes environ",
+        "Dégradé sombre en bas de l'image pour garantir la lisibilité du texte blanc",
+        "Logo du média petit, blanc, centré en bas de la couverture"
+      ]
+    },
+    "model": "claude-opus-5-5"
+  }
+}
