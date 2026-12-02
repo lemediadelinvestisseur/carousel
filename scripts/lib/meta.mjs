@@ -1,4 +1,4 @@
-// Publication sur Instagram (carousel) et sur la Page Facebook reliée, via l'API Graph de Meta.
+// Publication sur Instagram (image unique ou carousel) et sur la Page Facebook reliée, via l'API Graph de Meta.
 // Un seul secret par marque : META_PAGE_TOKEN_<MARQUE> (jeton de la Page Facebook, sans expiration).
 // L'identifiant de la Page et celui du compte Instagram professionnel relié sont retrouvés à partir du jeton.
 
@@ -51,27 +51,48 @@ async function waitReady(containerId, token, label) {
   throw new Error(`${label} : préparation trop longue`);
 }
 
+export const IG_MAX = 20; // plafond d'Instagram pour un carousel (10 sur les comptes où Meta ne l'a pas encore relevé)
+
 /**
- * Carousel Instagram : un conteneur par image, puis le conteneur carousel, puis la publication.
+ * Post Instagram :
+ *  - 1 image : un conteneur image avec la légende, puis la publication ;
+ *  - 2 images ou plus : un conteneur par image, puis le conteneur carousel, puis la publication.
+ *    Si Instagram refuse plus de 10 images, on garde les 9 premières et la dernière (la page d'abonnement).
  * dryRun = prépare tout (vérifie que Meta accepte les images et la légende) sans publier.
  */
 export async function publishInstagram({ igId, token, imageUrls, caption, dryRun = false, log = console.log }) {
   if (!igId) throw new Error("Aucun compte Instagram professionnel n'est relié à cette Page Facebook");
-  if (imageUrls.length < 2 || imageUrls.length > 10) throw new Error(`Un carousel Instagram doit avoir 2 à 10 images (ici ${imageUrls.length})`);
-  const children = [];
-  for (const [i, image_url] of imageUrls.entries()) {
-    const { id } = await call("POST", `${igId}/media`, { image_url, is_carousel_item: "true" }, token);
-    children.push(id);
-    log(`  Instagram : image ${i + 1}/${imageUrls.length} acceptée`);
+  if (!imageUrls.length) throw new Error("Aucune image à publier");
+  if (imageUrls.length > IG_MAX) throw new Error(`Instagram accepte au plus ${IG_MAX} images (ici ${imageUrls.length})`);
+  const text = caption.slice(0, 2200);
+  let creationId;
+  if (imageUrls.length === 1) {
+    ({ id: creationId } = await call("POST", `${igId}/media`, { image_url: imageUrls[0], caption: text }, token));
+    log("  Instagram : image acceptée");
+    await waitReady(creationId, token, "Image");
+  } else {
+    const children = [];
+    for (const [i, image_url] of imageUrls.entries()) {
+      const { id } = await call("POST", `${igId}/media`, { image_url, is_carousel_item: "true" }, token);
+      children.push(id);
+      log(`  Instagram : image ${i + 1}/${imageUrls.length} acceptée`);
+    }
+    for (const id of children) await waitReady(id, token, "Image");
+    const carousel = (ids) => call("POST", `${igId}/media`, { media_type: "CAROUSEL", children: ids.join(","), caption: text }, token);
+    try {
+      ({ id: creationId } = await carousel(children));
+    } catch (e) {
+      if (children.length <= 10) throw e;
+      log(`  Instagram refuse ${children.length} images (${e.message}) : on garde les 9 premières et la dernière`);
+      ({ id: creationId } = await carousel([...children.slice(0, 9), children.at(-1)]));
+    }
+    await waitReady(creationId, token, "Carousel");
   }
-  for (const id of children) await waitReady(id, token, "Image");
-  const { id: carouselId } = await call("POST", `${igId}/media`, { media_type: "CAROUSEL", children: children.join(","), caption: caption.slice(0, 2200) }, token);
-  await waitReady(carouselId, token, "Carousel");
   if (dryRun) {
-    log("  Instagram : carousel prêt (mode test, rien n'est publié)");
+    log(`  Instagram : ${imageUrls.length === 1 ? "image" : "carousel"} prêt (mode test, rien n'est publié)`);
     return { dryRun: true };
   }
-  const { id: mediaId } = await call("POST", `${igId}/media_publish`, { creation_id: carouselId }, token);
+  const { id: mediaId } = await call("POST", `${igId}/media_publish`, { creation_id: creationId }, token);
   const { permalink } = await call("GET", mediaId, { fields: "permalink" }, token).catch(() => ({}));
   log(`  Instagram : publié ${permalink || mediaId}`);
   return { id: mediaId, url: permalink || null };

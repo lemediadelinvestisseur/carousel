@@ -73,6 +73,7 @@ async function publishItem(item, targets, { dryRun = false, force = false } = {}
 
   item.published = item.published || {};
   const done = [];
+  const errors = []; // une erreur par réseau en échec : elle reste affichée même si l'autre réseau a réussi
   let failed = 0;
   for (const target of targets) {
     if (!dryRun && item.published[target]?.id && !force) {
@@ -90,14 +91,14 @@ async function publishItem(item, targets, { dryRun = false, force = false } = {}
     } catch (e) {
       failed++;
       console.error(`  ✗ ${target} : ${e.message}`);
-      if (!dryRun) item.publishError = `${target} : ${e.message}`;
+      errors.push(`${target} : ${e.message}`);
     }
   }
+  if (!dryRun && (done.length || errors.length)) item.publishError = errors.length ? errors.join(" · ") : null;
   if (!dryRun && done.length) {
-    item.publishError = null;
     await notify({
-      title: `🚀 Publié — ${brands[item.brand].name}`,
-      message: `${item.title}\n${done.map(([t]) => t).join(" + ")}`,
+      title: `🚀 Publié — ${brands[item.brand].short || brands[item.brand].name}`,
+      message: `${item.title}\n${done.map(([t]) => t).join(" + ")}${errors.length ? `\n⚠️ Échec : ${errors.join(" · ")}` : ""}`,
       click: done[0][1].url || dashboardUrl() || undefined,
       tags: ["rocket"],
     });
