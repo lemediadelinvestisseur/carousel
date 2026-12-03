@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "545ebb8bcf",
+      "createdAt": "2026-12-03T06:14:33.132Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Décembre, premier vrai froid : le locataire comprend enfin ce que voulait dire « DPE F » sur l'annonce.",
+      "text": "En juillet, le DPE, c'est juste une lettre en bas de l'annonce.\n\nEn décembre, c'est un mode de vie.\n\nLe pull en laine devient une tenue d'intérieur.\nLe plaid passe du canapé au bureau.\nEt la facture d'électricité arrive comme un avis d'imposition bis. 🥶\n\nÀ la visite, personne ne regarde vraiment cette petite lettre.\nOn regarde la lumière, la cuisine, le parquet.\n\nPuis l'hiver arrive, et la lettre se rappelle à ton bon souvenir.\n\nC'est quoi le logement le plus froid dans lequel tu as passé un hiver ?",
+      "image": "carousels/linkedin/2026-12-03/545ebb8bcf.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "man wearing winter coat scarf and beanie indoors sitting on sofa cold apartment",
+        "caption": "Décembre. Le moment où le locataire comprend enfin ce que voulait dire « DPE F » sur l'annonce.",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-03T06:14:40.746Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "217245cdd9",
+      "createdAt": "2026-12-03T06:14:29.325Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le DCA est censé être la méthode zen, mais en vrai on ouvre l'appli de courtage 15 fois par jour.",
+      "text": "Le DCA, sur le papier, c'est la stratégie des gens zen.\n\nTu programmes un virement.\nTu oublies.\nTu reviens dans 20 ans.\n\nDans la vraie vie :\nTu checkes ton portefeuille au réveil.\nPendant la réunion.\nAu feu rouge.\nAvant de dormir, \"juste pour voir\".\n\nRésultat : la stratégie est passive, mais l'investisseur, beaucoup moins.\n\nLe plus drôle ? Regarder 15 fois par jour ne change strictement rien au résultat. À part à ta tension.\n\nHonnêtement, tu ouvres ton appli de courtage combien de fois par jour ?",
+      "image": "carousels/linkedin/2026-12-03/217245cdd9.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gru's Plan",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Je mets en place un DCA tous les mois",
+          "Je laisse le temps faire son travail pendant 20 ans",
+          "J'ouvre l'appli 15 fois par jour",
+          "J'ouvre l'appli 15 fois par jour"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-03T06:14:33.132Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "6981dcec22",
+      "createdAt": "2026-12-03T06:14:25.438Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Juste après le Black Friday : on se rue sur une TV à -30 %, mais on fuit quand les actions font -30 %.",
+      "text": "Le Black Friday vient de passer et j'ai remarqué un truc.\n\nUne TV à -30 % ?\nOn met un réveil, on fait la queue, on se bat pour le dernier carton.\n\nLe marché à -30 % ?\nOn vend tout et on jure qu'on ne nous y reprendra plus.\n\nLa Bourse est sans doute le seul magasin au monde où les clients partent en courant dès que les soldes commencent.\n\nEt où ils reviennent tous en masse quand les prix ont remonté. 📈\n\nC'est quoi ta meilleure « promo » ratée par peur ?",
+      "image": "carousels/linkedin/2026-12-03/6981dcec22.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Drake Hotline Bling",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Acheter des actions avec 30 % de réduction",
+          "Acheter une TV avec 30 % de réduction"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-03T06:14:29.324Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "5f1d90ea5d",
       "createdAt": "2026-12-02T06:14:30.510Z",
       "origin": "auto",
@@ -1378,5 +1452,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-02T06:14:35.080Z"
+  "updatedAt": "2026-12-03T06:14:40.746Z"
 }
