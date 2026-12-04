@@ -68,7 +68,16 @@
         ],
         "coverPhoto": true
       },
-      "error": null
+      "error": null,
+      "schedules": [
+        {
+          "at": "2026-12-04T13:15:00.000Z",
+          "targets": "instagram,facebook",
+          "createdAt": "2026-12-04T13:14:27.964Z"
+        }
+      ],
+      "scheduled": null,
+      "publishError": null
     },
     {
       "id": "ae010b5537",
@@ -286,5 +295,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T13:13:38.576Z"
+  "updatedAt": "2026-12-04T13:14:27.964Z"
 }
