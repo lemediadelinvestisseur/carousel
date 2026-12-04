@@ -1,6 +1,77 @@
 {
   "posts": [
     {
+      "id": "f1e0d8a0d7",
+      "createdAt": "2026-12-04T06:14:39.008Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le créateur de contenu au repas de Noël : la famille lui demande quand il trouvera un vrai travail, puis lui demande des conseils gratuits.",
+      "text": "Créer un média, pour la famille, ça reste un hobby.\n\nTu peux expliquer que tu écris, que tu tournes, que tu montes, que tu gères des partenaires et que tu réponds aux messages le dimanche soir…\n\nRéponse : « Oui mais un vrai travail, avec des collègues ? »\n\nLe plus drôle ?\nLa même personne viendra te voir dix minutes plus tard pour savoir quoi faire de son Livret A.\n\nGratuitement, bien sûr.\n\nCréateurs, entrepreneurs : c'est quoi LA question qu'on vous pose chaque année au repas de Noël ?",
+      "image": "carousels/linkedin/2026-12-04/f1e0d8a0d7.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Hide the Pain Harold",
+        "image_query": null,
+        "caption": "Moi au repas de Noël quand on me demande pour la quatrième année si je vais enfin chercher un « vrai travail »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-04T06:14:39.847Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "5fe6b65fcb",
+      "createdAt": "2026-12-04T06:14:33.252Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le rush de fin décembre : tout le monde se souvient au dernier moment qu'un versement PER peut réduire ses impôts.",
+      "text": "Chaque année, c'est le même film.\n\nJanvier : « Cette année, je m'organise pour ma défisc. »\nJuin : rien.\nSeptembre : toujours rien.\nFin décembre : panique générale, il faut verser avant le 31 pour que ça compte sur l'année.\n\nLes virements partent entre la bûche et le champagne.\n\nPetit rappel quand même : la déduction, ce n'est pas un cadeau, c'est un report. L'impôt revient à la sortie. Et l'argent reste bloqué jusqu'à la retraite, sauf cas particuliers.\n\nToi, tu fais partie de la team « versement le 30 décembre à 23h » ? 😅",
+      "image": "carousels/linkedin/2026-12-04/5fe6b65fcb.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "crowd rushing into store doors opening sale",
+        "caption": "Les Français le 28 décembre quand ils se rappellent qu'un versement sur le PER peut faire baisser leurs impôts",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-04T06:14:39.008Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "0e2e5d6c9a",
+      "createdAt": "2026-12-04T06:14:22.643Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les « frais de notaire » démasqués : derrière le notaire, ce sont surtout des taxes qui se cachent.",
+      "text": "Les frais de notaire, c'est le plus gros malentendu de l'immobilier français.\n\nOn les appelle comme ça.\nOn râle contre le notaire.\nOn l'imagine partir aux Maldives avec nos 8 %.\n\nEn vrai, la grosse majorité de la somme part en droits de mutation. Ce sont des taxes pour le département, la commune et l'État.\n\nLe notaire, lui, touche sa part. Mais pour le reste, il sert surtout de percepteur.\n\nAvouons-le, « frais de notaire », ça passe quand même mieux que « taxe sur l'achat de ton logement ».\n\nTu le savais avant ton premier achat, ou tu l'as découvert le jour de la signature ?",
+      "image": "carousels/linkedin/2026-12-04/0e2e5d6c9a.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Scooby doo mask reveal",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Les « frais de notaire »",
+          "Voyons qui se cache dessous",
+          "Les droits de mutation",
+          "Je m'en doutais"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-04T06:14:33.252Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "545ebb8bcf",
       "createdAt": "2026-12-03T06:14:33.132Z",
       "origin": "auto",
@@ -1452,5 +1523,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-03T06:14:40.746Z"
+  "updatedAt": "2026-12-04T06:14:39.847Z"
 }
