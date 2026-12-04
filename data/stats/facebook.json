@@ -1,0 +1,44 @@
+{
+  "network": "facebook",
+  "updatedAt": "2026-12-04T06:02:06.048Z",
+  "accounts": {
+    "investisseur": {
+      "checkedAt": "2026-12-04T06:02:02.295Z",
+      "profile": {
+        "id": "1428714516991726",
+        "name": "Le média de l'investisseur",
+        "handle": null,
+        "url": "https://www.facebook.com/1428714516991726",
+        "avatar": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/896456853_1107574218571106_3129135791830345201_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=yFFEHgOntiEQ7kNvwGU9aQF&_nc_oc=Ado0GP7TC2EVcywgqXrIr2olOUnMjxpUutRfwSw1KSpaQe4tPLEY2qB27su1zxCGf2Y&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AJdBtusEAAAA&_nc_gid=SjrnyKLoQ3IHlxFTWoIunw&_nc_tpa=Q5bMBQK1djkJ7Lux7UdTHYwCYwTa3bywpYhDDdn6vKBIWdS5sFF_fYfHbD84VzjzuL12H-SZ0dhrMFo-4g&oh=00_AQWAXig9GlTtEwTwtT0PEmgMHC077p6nvkvf5y5dFyAiqQ&oe=6B1841CF",
+        "followers": 0
+      },
+      "daily": {
+        "2026-12-04": {
+          "followers": 0
+        }
+      },
+      "ok": false,
+      "pending": false,
+      "error": "Meta 400 OAuthException (code 10) : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+    },
+    "21m2": {
+      "checkedAt": "2026-12-04T06:02:04.355Z",
+      "profile": {
+        "id": "1430519546815801",
+        "name": "21m2",
+        "handle": null,
+        "url": "https://www.facebook.com/1430519546815801",
+        "avatar": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-1/896758690_122093434233553165_7034264318749164591_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=ip6uzibTmjgQ7kNvwG42wxh&_nc_oc=AdpU06YEHlehh2pdIF5H17GUE5OFCopEeAsoHq4JaAfvBCWCcTcqA7rZSXTDQ9ui_NM&_nc_zt=24&_nc_ht=scontent-dfw6-1.xx&edm=AJdBtusEAAAA&_nc_gid=v6M-3Hv05xYutt7pAKTFuQ&_nc_tpa=Q5bMBQLB3LWZERFnpH2NjsNwm8rUO6-T1uRQXkHs33vNG0RrZW7RMGclkk989sNhQ32TwO1rV343IST10g&oh=00_AQU7aMurlw6BcoJwT95jjfZfQuH_k0_avCmpN7Z9m9kBiA&oe=6B18441F",
+        "followers": 0
+      },
+      "daily": {
+        "2026-12-04": {
+          "followers": 0
+        }
+      },
+      "ok": false,
+      "pending": false,
+      "error": "Meta 400 OAuthException (code 10) : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+    }
+  }
+}

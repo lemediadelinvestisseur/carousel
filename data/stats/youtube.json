@@ -1,0 +1,19 @@
+{
+  "network": "youtube",
+  "updatedAt": "2026-12-04T06:01:57.906Z",
+  "accounts": {
+    "investisseur": {
+      "checkedAt": "2026-12-04T06:01:57.905Z",
+      "ok": false,
+      "pending": true,
+      "error": "Ajoute les secrets YOUTUBE_CLIENT_ID et YOUTUBE_CLIENT_SECRET (voir README), puis touche « Vérifier »"
+    },
+    "21m2": {
+      "checkedAt": "2026-12-04T06:01:57.906Z",
+      "ok": false,
+      "pending": true,
+      "error": "Ajoute les secrets YOUTUBE_CLIENT_ID et YOUTUBE_CLIENT_SECRET (voir README), puis touche « Vérifier »"
+    }
+  },
+  "oauth": null
+}
