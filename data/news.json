@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "775e366ed5",
+      "publishedAt": "2026-12-04T13:11:00.392Z",
+      "brand": "investisseur",
+      "status": "done",
+      "manual": true,
+      "title": "Google Actualités",
+      "summary": "Informations complètes et à jour, compilées par Google Actualités à partir de sources d'actualités du monde entier",
+      "link": "https://news.google.com/read/CBMi2gJBVV95cUxPbnh6MnYwVmVEV0QwdlgwZmUwaGJtT2YwTDRFMUtjT1hyOUVIaFJ6b2dVWFFNdG5ZSnB4LXh4T2lTd2xXREhLUm41M1hsREZMMEN0NTFJc2xULVVvM2tkRWpoWFlKUjV6eGpWQXBvNXA0UzA0Wjl1Mm1PV3E4VnZIRnVhcVBDa2tybnlRbmpnNXFxN3ZQdThIek93WWxfRG44UmRBeHlmVnE1SEpiQ2hqa1pyODZIWk5qX21ha3c1UUFjMmRneTBVbjRWTmpLRi1GeFc0ejM1YXZmR2RQYl9JRUhrTnVyNnY1NTh0UVk1SFhuWlQ0eWg5ekVzMy1aeG4zQmo3ZG5sbGdESjdnZXc3Tm1BQkJyWVBQc0VZaGxNdzVoOGs5bW9UNHJUM29OS3h4MERtLWZ2LUtmaXhwd2FVcGhpbVM0aGxSNktpZno4NFdTbnd1RzlvUmdn0gHfAkFVX3lxTE5hZlFZM25kN1ZMZ1lvVkRtamF0ODduekpZSjNfazVxZldVa1JGc1YtZ2F1UXRSRnUxLWZSWmFaYW84TDgyNmlDZjA5YXRwYkdFbndySU5Gc1JiODRSdUk2LVRtcVJWVWtHM09kemVrSlA2aE5zeDZNX2JOQ1doUG1kamxpLTJlaDFWc1VPd016RlVsNldqTG5oMTVERDhCSFFZNVpzVjZVNWNZODFJSjlHVHNsZEl0LV9QVzVTbXdaY2xsOG5VZXFSLUgwVWkzYUdqQmhwcjhaTld2clJycFc4ZUtraDZYVmNiY0hoQ29mUkJSY1J3RDB0QkVHYkZDODEyX0hPQ29yTUZIdXM5NzNaUk9mU2l4LTMtdWZnN3hURTF3V3JqcXRCdU5HOGp5eXF5dXdETklqaVdkdS05QlFWblFKNVZ1MmFaODk5N3dyUDVtM0VGVDlJVjNFTFBpUQ?hl=fr&gl=FR&ceid=FR%3Afr",
+      "source": "news.google.com",
+      "instructions": "Hook a utiliser : Emmanuel Macron relance le nucléaire \n\n+ expliquer ce qu’il va faire",
+      "pages": 3,
+      "category": null,
+      "generatedAt": "2026-12-04T13:13:33.254Z",
+      "carousel": {
+        "dir": "carousels/2026-12-04/investisseur-google-actualites-775e366ed5",
+        "files": [
+          "slide-01.jpg",
+          "slide-02.jpg",
+          "slide-03.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "carousel",
+        "slides": 3,
+        "category": "Économie",
+        "hooks": [
+          "Huit nouveaux réacteurs nucléaires seront annoncés mardi par Emmanuel Macron.",
+          "La France vise désormais 14 nouveaux réacteurs nucléaires, contre 6 jusqu'ici.",
+          "Emmanuel Macron mise sur le nucléaire pour gagner la course à l'IA."
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    },
+    {
       "id": "e246665f74",
       "publishedAt": "2026-12-04T13:10:02.832Z",
       "brand": "investisseur",
@@ -251,5 +286,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T13:12:26.469Z"
+  "updatedAt": "2026-12-04T13:13:38.576Z"
 }
