@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "e246665f74",
+      "publishedAt": "2026-12-04T13:10:02.832Z",
+      "brand": "investisseur",
+      "status": "done",
+      "manual": true,
+      "title": "La Banque de France est contre le relèvement du plafond du livret A",
+      "summary": "Le gouverneur de l'institution, Emmanuel Moulin, s'oppose au projet du gouvernement visant à relever le plafond du Livret A. Il redoute que cette mesure ne détourne l'épargne des Français du financement à long terme des entreprises",
+      "link": "https://www.20minutes.fr/economie/4267803-20261204-epargne-pourquoi-banque-france-approuve-relevement-taux-livret",
+      "source": "20minutes.fr",
+      "instructions": "Hook a utiliser : La Banque de France est contre l’augmentation du taux du livret A\n\nEt expliquer pourquoi en quelques mots",
+      "pages": 3,
+      "category": null,
+      "generatedAt": "2026-12-04T13:12:26.468Z",
+      "carousel": {
+        "dir": "carousels/2026-12-04/investisseur-la-banque-de-france-est-contre-le-releve-e246665f74",
+        "files": [
+          "slide-01.jpg",
+          "slide-02.jpg",
+          "slide-03.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "carousel",
+        "slides": 3,
+        "category": "Épargne",
+        "hooks": [
+          "La Banque de France freine la hausse du plafond du Livret A.",
+          "Le gouverneur de la Banque de France ne veut pas d'un Livret A à 30 000 €.",
+          "Ton Livret A à 30 000 € ne plaît pas à la Banque de France."
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    },
+    {
       "id": "ae010b5537",
       "publishedAt": "2026-12-02T06:18:28.115Z",
       "brand": "investisseur",
@@ -216,5 +251,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T16:36:16.950Z"
+  "updatedAt": "2026-12-04T13:12:26.469Z"
 }
