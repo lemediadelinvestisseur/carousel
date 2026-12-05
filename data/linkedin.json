@@ -1,6 +1,77 @@
 {
   "posts": [
     {
+      "id": "ff592803d6",
+      "createdAt": "2026-12-05T06:14:29.265Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le rallye du Père Noël : on guette la hausse de fin d'année dès le 1er décembre alors qu'elle n'arrive (si elle arrive) qu'à la toute fin du mois.",
+      "text": "On est le 5 décembre et je l'attends déjà.\n\nLe fameux rallye du Père Noël.\nCette petite hausse des marchés censée arriver en fin d'année.\n\nPetit détail que tout le monde oublie : quand on en parle, on vise en général les 5 dernières séances de décembre et les 2 premières de janvier.\n\nDonc ouvrir son appli de courtage tous les matins depuis le 1er décembre, c'est un peu comme guetter la cheminée début décembre.\n\nEt comme pour le Père Noël, certaines années il passe, d'autres non.\nPersonne ne l'a jamais signé par contrat.\n\nEn attendant, on fait comme les enfants sages : on ne touche à rien et on patiente.\n\nVous y croyez, vous, au rallye du Père Noël ? 🎅",
+      "image": "carousels/linkedin/2026-12-05/ff592803d6.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Moi qui guette le rallye du Père Noël sur mon portefeuille depuis le 1er décembre",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-05T06:14:30.125Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "3a7ae70927",
+      "createdAt": "2026-12-05T06:14:22.517Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La vie de créateur de contenu : l'algorithme récompense le meme fait en 3 minutes et ignore l'analyse travaillée pendant des heures.",
+      "text": "L'algorithme a un sens de l'humour très particulier.\n\nTu passes ta journée sur une analyse.\nLes chiffres sont vérifiés, les sources aussi.\nLes graphiques sont propres.\nTu relis trois fois.\n\nRésultat : ta mère, ton associé et un bot.\n\nLe lendemain, tu fais un meme entre deux cafés.\nIl part dans tous les sens.\n\nTous les créateurs de contenu connaissent ce moment de solitude.\n\nLa morale ? Aucune.\nOn continuera à faire les deux.\nParce que le meme fait venir les gens, et l'analyse les fait rester.\n\nEnfin, c'est ce qu'on se dit pour ne pas pleurer.\n\nCréateurs, c'est quoi votre pire écart entre l'effort fourni et les vues obtenues ?",
+      "image": "carousels/linkedin/2026-12-05/3a7ae70927.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Buff Doge vs. Cheems",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le meme fait en 3 minutes",
+          "300 000 vues",
+          "L'analyse sourcée de 6 heures",
+          "212 vues"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-05T06:14:29.264Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8c61d0de58",
+      "createdAt": "2026-12-05T06:14:13.737Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Offrir un ETF à un enfant pour Noël : le cadeau le plus rentable est aussi le plus décevant le 25 décembre.",
+      "text": "Le cadeau le plus rentable est aussi le plus décevant.\n\nLui voulait un Lego.\nToi, tu lui offres les intérêts composés.\n\nTu as même préparé ton petit discours :\n« Tu vois, si tu ne touches à rien pendant 30 ans… »\n\nIl a arrêté d'écouter à « Tu vois ».\n\nSur le papier, c'est le meilleur cadeau du sapin.\nDans la vraie vie, c'est le seul qui ne fait pas de bruit, ne brille pas et ne se monte pas.\n\nPeut-être qu'il te remerciera en 2056.\nEn attendant, c'est le cousin avec la console qui est le héros de la soirée.\n\nVous faites quoi, vous : le cadeau qui fait plaisir le 25 décembre, ou celui qui fait plaisir dans 30 ans ? 🎁",
+      "image": "carousels/linkedin/2026-12-05/8c61d0de58.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "disappointed child opening christmas present under tree",
+        "caption": "Quand tu offres une part d'ETF à ton neveu de 8 ans et que tu lui dis qu'il pourra en profiter dans 30 ans",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-05T06:14:22.517Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "f1e0d8a0d7",
       "createdAt": "2026-12-04T06:14:39.008Z",
       "origin": "auto",
@@ -1523,5 +1594,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-04T06:14:39.847Z"
+  "updatedAt": "2026-12-05T06:14:30.125Z"
 }
