@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "cd2c450759",
+      "createdAt": "2026-12-06T06:14:37.939Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les marchés baissent en décembre : l'investisseur se dit que c'est une opportunité… puis réalise qu'il a tout dépensé en cadeaux de Noël.",
+      "text": "Chaque investisseur connaît ce moment.\n\nLes marchés baissent.\nOn se rappelle la règle d'or : acheter quand tout le monde a peur.\nOn ouvre l'appli, plein de courage.\n\nPuis on ouvre le compte courant.\n\nEntre les cadeaux, le repas du 25 et le pull moche pour la soirée de l'entreprise, il reste de quoi acheter… une demi-part d'ETF.\n\nLe pire krach, c'est souvent celui de notre budget de décembre.\n\nVous gardez une réserve « soldes boursières » ou décembre vide tout à chaque fois ?",
+      "image": "carousels/linkedin/2026-12-06/cd2c450759.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Panik Kalm Panik",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Les marchés chutent en plein décembre",
+          "T'inquiète, c'est des soldes, tu vas renforcer",
+          "Ton cash est parti en cadeaux de Noël"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-06T06:14:41.734Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "721b7be1c3",
+      "createdAt": "2026-12-06T06:14:30.926Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le cauchemar du propriétaire bailleur : le locataire appelle le 24 décembre au soir parce que la chaudière a lâché.",
+      "text": "Une chaudière ne tombe jamais en panne en juin.\n\nElle attend.\nElle attend le premier grand froid, un jour férié, de préférence quand tout le monde est à table.\n\nEt là commence le vrai jeu de Noël du propriétaire : trouver un chauffagiste disponible le 24 au soir.\n\nSpoiler : il est lui aussi en train de manger de la bûche.\n\nOn parle souvent des loyers qui tombent tous les mois.\nOn parle moins des coups de fil qui tombent au pire moment.\n\nPropriétaires : c'était quoi votre pire appel de locataire ? 😅",
+      "image": "carousels/linkedin/2026-12-06/721b7be1c3.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "Home Alone Kevin McCallister screaming hands on face",
+        "caption": "Propriétaire bailleur, 24 décembre, 21h47. Le locataire : « Bonjour, désolé de vous déranger… la chaudière ne démarre plus »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-06T06:14:37.939Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "87c25a87eb",
+      "createdAt": "2026-12-06T06:14:19.366Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le crédit immobilier vu comme une « offre d'échange » : la banque repart avec 25 ans d'intérêts, l'acheteur avec un T2 et un peu d'angoisse.",
+      "text": "Le seul contrat que les Français signent en remerciant l'autre partie.\n\nOn passe trois mois à monter un dossier.\nOn fournit nos relevés, nos fiches de paie, presque notre groupe sanguin.\nOn accepte l'assurance emprunteur, la domiciliation des revenus, les frais de dossier.\n\nEt quand la banque dit oui, on lui envoie un message pour la remercier 🙏\n\nEn vrai, on a quand même un toit au bout.\nMais on oublie souvent qui fait la meilleure affaire sur 25 ans.\n\nVous, vous avez remercié votre banquier le jour de l'accord de prêt ?",
+      "image": "carousels/linkedin/2026-12-06/87c25a87eb.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Trade Offer",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Ta banquière, offre spéciale :",
+          "Je reçois : 25 ans d'intérêts et ton salaire domicilié",
+          "Tu reçois : un T2 et une boule au ventre"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-06T06:14:30.926Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "ff592803d6",
       "createdAt": "2026-12-05T06:14:29.265Z",
       "origin": "auto",
@@ -1594,5 +1668,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-05T06:14:30.125Z"
+  "updatedAt": "2026-12-06T06:14:41.734Z"
 }
