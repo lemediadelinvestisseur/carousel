@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "6b35e2f8aa",
+      "publishedAt": "2026-12-06T23:43:14.073Z",
+      "brand": "21m2",
+      "status": "done",
+      "manual": true,
+      "title": "\"Une menace très sérieuse\" pour cette particularité française: le patron du Crédit Agricole prévient que les \"crédits à taux fixes pourraient disparaître\" à cause d'une nouvelle réglementation bancaire",
+      "summary": "Olivier Gavalda, directeur général du Crédit Agricole et président de la Fédération bancaire française, s'inquiète d'une possible disparition des crédits à taux fixes, une spécificité hexagonale. En cause: une réforme attendue des règles prudentielles obligeant les banques à disposer de davantage de...",
+      "link": "https://www.bfmtv.com/economie/entreprises/assurance-banque/une-menace-tres-serieuse-pour-cette-particularite-francaise-le-patron-du-credit-agricole-previent-que-les-credits-a-taux-fixes-pourraient-disparaitre-a-cause-d-une-nouvelle-reglementation-bancaire_AD-202612060145.html",
+      "source": "bfmtv.com",
+      "instructions": "Mettre le book suivant : Les crédits immobiliers à taux variable : bientôt la norme en France ? \n\nchoisi une belle photo \n\net mettre tout ce texte en description : \n\nCe week-end, le patron du Crédit Agricole a lancé l'alerte : une réforme européenne (Bâle IV) pourrait obliger les banques à passer aux taux variables d'ici 2032.\n\nÀ taux fixe, c'est la banque qui porte le risque si les taux montent.\nÀ taux variable, c'est l'emprunteur (toi). \n\nPrenons un exemple concret :\n\nVous empruntez 250 000 € sur 25 ans à 3 %.\n\n👉 Mensualité : 1 186 € (hors assurance).\n\nDeux ans plus tard, les taux montent à 6 %.\n\n✅ À taux fixe : rien ne change. Vous payez 1 186 € jusqu'au bout.\n\n❌ À taux variable : votre mensualité passe à environ 1 580 €.\n\nÇa fait +394 € par mois. Près de 4 700 € par an. Pour le même logement.\n\nLe taux fixe est une exception française. Aux États-Unis comme dans une bonne partie de l'Europe, le taux variable est la norme.\n\nC'est une exception française dont on mesure finalement assez peu la valeur. Mais on pourrait bientôt la regretter.",
+      "pages": null,
+      "category": "Crédit",
+      "generatedAt": "2026-12-06T23:45:42.588Z",
+      "carousel": {
+        "dir": "carousels/2026-12-06/21m2-une-menace-tres-serieuse-pour-cette-part-6b35e2f8aa",
+        "files": [
+          "slide-01.jpg",
+          "carousel.pdf"
+        ],
+        "generator": "claude-opus-5-5",
+        "format": "single",
+        "slides": 1,
+        "category": "Crédit",
+        "hooks": [
+          "Le patron du Crédit Agricole prévient que le crédit à taux fixe est menacé.",
+          "Combien te coûterait un crédit à taux variable si les taux remontent ?",
+          "Le crédit à taux fixe pourrait coûter plus cher aux banques d'ici 2032."
+        ],
+        "coverPhoto": true
+      },
+      "error": null
+    },
+    {
       "id": "775e366ed5",
       "publishedAt": "2026-12-04T13:11:00.392Z",
       "brand": "investisseur",
@@ -316,5 +349,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T15:00:51.951Z"
+  "updatedAt": "2026-12-06T23:45:42.588Z"
 }
