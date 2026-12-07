@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-03T00:50:38.048Z",
+  "generatedAt": "2026-12-07T20:16:09.836Z",
   "period": {
     "from": "2025-12-04",
     "to": "2026-12-03"
   },
   "summary": {
-    "generatedAt": "2026-12-03T00:49:21.837Z",
+    "generatedAt": "2026-12-07T20:14:52.167Z",
     "followers": 1308,
     "last30": {
-      "days": 31,
-      "impressions": 932308,
-      "engagements": 1585,
-      "newFollowers": 287
+      "days": 27,
+      "impressions": 928923,
+      "engagements": 1549,
+      "newFollowers": 266
     },
     "last90": {
-      "days": 91,
-      "impressions": 940643,
-      "engagements": 1693,
-      "newFollowers": 335
+      "days": 87,
+      "impressions": 940312,
+      "engagements": 1687,
+      "newFollowers": 333
     },
     "posts": 67,
     "postsWithText": 67,
