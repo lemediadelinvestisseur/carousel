@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "bf2d9d970b",
+      "createdAt": "2026-12-07T06:14:28.169Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La file d'attente interminable pour visiter un petit studio en ville : chercher un logement, c'est devenu un casting.",
+      "text": "Chercher un appart en location, c'est devenu un casting.\n\nIl faut :\nun CDI,\ngagner 3 fois le loyer,\nun garant qui gagne 4 fois le loyer,\nles 3 dernières fiches de paie,\nl'avis d'imposition,\net si possible un petit mot sympa pour se démarquer.\n\nTout ça pour une visite de 6 minutes, entre la personne devant toi et les 30 derrière.\n\nEt après, on s'étonne que tout le monde rêve d'acheter.\n\nPour louer, il faut gagner 3 fois le loyer.\nPour acheter, il faut presque gagner 3 vies.\n\nC'était quoi votre pire expérience de recherche d'appartement ?",
+      "image": "carousels/linkedin/2026-12-07/bf2d9d970b.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "long queue of people waiting to visit apartment Paris stairwell",
+        "caption": "Visite d'un studio de 18 m², mardi 18h30. Le proprio : « Je vais prendre le temps d'étudier les dossiers. »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-07T06:14:39.672Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "0286d2ebc7",
+      "createdAt": "2026-12-07T06:14:27.235Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le bilan de fin d'année de l'investisseur qui compare la performance de son portefeuille au Livret A de sa mère.",
+      "text": "Décembre, c'est le mois des bilans.\n\nEt chaque année, c'est la même scène.\n\nL'investisseur a lu 40 livres.\nIl a regardé 300 vidéos.\nIl connaît les frais de son ETF à la deuxième décimale.\nIl a vécu des baisses, des rebonds, des nuits à regarder des graphiques.\n\nEt à Noël, sa mère lui annonce tranquillement que son Livret A, lui, « n'a jamais perdu d'argent ».\n\nOn sourit.\nOn hoche la tête.\nOn pense très fort aux 10 prochaines années.\n\nVous faites votre bilan annuel, vous ? Ou vous préférez ne pas regarder avant janvier ? 😅",
+      "image": "carousels/linkedin/2026-12-07/0286d2ebc7.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Hide the Pain Harold",
+        "image_query": null,
+        "caption": "Décembre, l'heure du bilan : comparer la perf de son portefeuille avec celle du Livret A de sa mère",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-07T06:14:28.169Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "20cdb26a22",
+      "createdAt": "2026-12-07T06:14:22.914Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Français qui achète sa résidence principale « pour investir » et le regard gêné quand on lui demande où est le rendement.",
+      "text": "« Ma résidence principale, c'est mon meilleur investissement. »\n\nOn l'a tous entendue au moins une fois. Parfois même dite nous-mêmes.\n\nAlors oui, on se constitue un patrimoine.\nOn arrête de payer un loyer.\nOn est chez soi.\n\nMais au milieu, il y a aussi les intérêts du crédit, les frais de notaire, la taxe foncière, la toiture à refaire et le week-end entier chez Leroy Merlin.\n\nUn bon investissement, peut-être.\nUn investissement qui ne rapporte jamais un euro tant qu'on ne vend pas, sûrement.\n\nLe vrai débat qui divise les repas de famille depuis 40 ans :\nta résidence principale, c'est un investissement ou juste un toit très cher ? 🏠",
+      "image": "carousels/linkedin/2026-12-07/20cdb26a22.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "J'ai acheté ma résidence principale",
+          "Comme investissement, hein ?",
+          "Comme investissement, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-07T06:14:27.235Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "cd2c450759",
       "createdAt": "2026-12-06T06:14:37.939Z",
       "origin": "auto",
@@ -1668,5 +1738,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-06T06:14:41.734Z"
+  "updatedAt": "2026-12-07T06:14:39.673Z"
 }
