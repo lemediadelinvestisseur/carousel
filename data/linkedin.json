@@ -1,6 +1,82 @@
 {
   "posts": [
     {
+      "id": "7f53b8dea6",
+      "createdAt": "2026-12-08T06:14:33.171Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le vrai plaisir de l'investisseur pendant les fêtes : passer le 26 décembre à mettre à jour son tableur de patrimoine.",
+      "text": "Il y a deux types de personnes le 26 décembre.\n\nCeux qui font la sieste devant un film.\n\nEt ceux qui ouvrent leur fichier Excel « Patrimoine_V14_FINAL_vraiment_final.xlsx ».\n\nUn onglet par placement.\nUn graphique que personne ne regarde à part soi.\nUne formule cassée depuis mars qu'on n'ose plus toucher.\n\nEt ce petit frisson au moment de taper le total de l'année.\n\nLa famille ne comprend pas.\nPour eux, c'est du travail.\nPour nous, c'est le vrai cadeau de Noël.\n\nToi, tu suis ton patrimoine comment : Excel, une appli, un carnet… ou tu préfères ne pas savoir ?",
+      "image": "carousels/linkedin/2026-12-08/7f53b8dea6.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "man in christmas sweater smiling happily at laptop spreadsheet",
+        "caption": "26 décembre : pendant que la famille digère la bûche, l'investisseur met à jour son tableur de patrimoine avec amour.",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-08T06:14:39.958Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "f276a2aa7c",
+      "createdAt": "2026-12-08T06:14:21.240Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Quand on parle de ses placements, on ne montre que la seule ligne qui monte en ignorant toutes celles qui coulent.",
+      "text": "Tout investisseur a un portefeuille.\nEt un portefeuille « présentable en soirée ».\n\nCe n'est pas le même.\n\nQuand quelqu'un demande « alors, la Bourse, ça donne quoi ? », on sort toujours la même ligne.\nCelle qui a pris 40 %.\nCelle qui prouve qu'on avait tout compris avant tout le monde.\n\nLes autres ?\nOn n'en parle pas.\nElles sont « en phase d'accumulation ».\nElles sont « pour le long terme ».\nElles sont surtout au fond de la piscine.\n\nEt les cryptos de 2021, elles, ont rejoint le stade squelette depuis un moment.\n\nC'est quoi la ligne de ton portefeuille que tu ne montres jamais à personne ? 👀",
+      "image": "carousels/linkedin/2026-12-08/f276a2aa7c.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Mother Ignoring Kid Drowning In A Pool",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Moi quand on parle placements",
+          "La seule action à +40 %",
+          "Les 5 autres à -30 %",
+          "Mes cryptos achetées en 2021"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-08T06:14:33.171Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "b2db6eae3a",
+      "createdAt": "2026-12-08T06:14:16.735Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'assemblée générale de copropriété : tout le monde veut repousser la décision, et celui qui propose de réparer tout de suite passe par la fenêtre.",
+      "text": "Une assemblée générale de copro, c'est 3 heures pour ne rien décider.\n\nLa fuite sur le toit ? On en parle depuis 2023.\n\nPremier devis : trop cher.\nDeuxième devis : on ne connaît pas l'artisan.\nTroisième devis : on attend le quatrième.\n\nEt pendant ce temps, le voisin du dernier étage a investi dans une collection de bassines.\n\nLe pire, c'est que tout le monde sait que plus on attend, plus ça coûte cher.\nMais personne ne veut sortir le chéquier en premier.\n\nCelui qui propose de réparer tout de suite ? Regardé comme un fou furieux.\n\nC'est quoi le sujet qui traîne depuis le plus longtemps dans ta copro ? 😅",
+      "image": "carousels/linkedin/2026-12-08/b2db6eae3a.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Boardroom Meeting Suggestion",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Comment on règle la fuite du toit ?",
+          "On demande un 3e devis",
+          "On revote à la prochaine AG",
+          "On répare maintenant ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-08T06:14:21.240Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "bf2d9d970b",
       "createdAt": "2026-12-07T06:14:28.169Z",
       "origin": "auto",
@@ -1738,5 +1814,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-07T06:14:39.673Z"
+  "updatedAt": "2026-12-08T06:14:39.958Z"
 }
