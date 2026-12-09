@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "a9b7420568",
+      "createdAt": "2026-12-09T06:14:21.350Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'entrepreneur pendant les fêtes : les salariés coupent tout jusqu'au 2 janvier, lui répond à ses mails pendant le réveillon.",
+      "text": "Les messages d'absence commencent à tomber.\n\n« Je suis en congés jusqu'au 2 janvier, je n'aurai pas accès à mes mails. »\n\nQuelle poésie.\n\nQuand on est entrepreneur ou créateur de contenu, le réveillon ressemble plutôt à ça :\nla dinde d'une main, le téléphone de l'autre.\nUn œil sur les stats, un autre sur la bûche.\nEt la phrase « deux minutes, je réponds juste à un truc » prononcée quatorze fois.\n\nPersonne ne nous oblige, c'est bien ça le pire.\n\nLe vrai luxe de l'entrepreneur, ce n'est pas la liberté. C'est réussir à poser son téléphone 24 heures 🎄\n\nVous arrivez à vraiment couper pendant les fêtes, vous ?",
+      "image": "carousels/linkedin/2026-12-09/a9b7420568.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "man working on laptop at christmas dinner table with family",
+        "caption": "Les salariés : « Je coupe tout jusqu'au 2 janvier. » L'entrepreneur, le soir du réveillon :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-09T06:14:28.652Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "2fa83d0ac4",
+      "createdAt": "2026-12-09T06:14:20.412Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'acheteur qui attend que les prix de l'immobilier baissent « encore un peu » et qui attend depuis des années.",
+      "text": "« J'achèterai quand les prix auront vraiment baissé. »\n\nOn a tous un pote qui dit ça.\nParfois, ce pote, c'est nous.\n\nLe problème, c'est qu'il y a toujours une bonne raison d'attendre encore :\nles taux vont baisser.\nPuis les prix vont baisser.\nPuis il y aura moins de concurrence.\nPuis ce sera le printemps, il y a plus d'annonces.\n\nEt pendant ce temps, le loyer tombe tous les mois. Lui, il n'attend pas.\n\nPersonne ne sait où sera le marché dans deux ans. Mais un truc est sûr : le squelette, lui, est toujours sur le banc.\n\nVous êtes plutôt team « j'attends » ou team « j'y vais quand mon projet est prêt » ?",
+      "image": "carousels/linkedin/2026-12-09/2fa83d0ac4.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Moi qui attends que les prix de l'immo baissent « encore un petit peu » avant d'acheter",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-09T06:14:21.350Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "110d0f2712",
+      "createdAt": "2026-12-09T06:14:11.296Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Bell Curve de l'investisseur : le débutant et le sage font la même chose, tandis que celui du milieu s'épuise avec des stratégies compliquées.",
+      "text": "Le parcours de beaucoup d'investisseurs tient en une courbe.\n\nAu début, on ouvre un PEA, on met un ETF World et on n'y touche plus.\n\nPuis on découvre YouTube.\nLes bougies japonaises. Les supports et les résistances. Les altcoins « sous-cotés ». Les options. Les newsletters payantes.\nOn passe ses soirées sur des graphiques.\n\nEt quelques années (et quelques frais) plus tard, on revient au point de départ.\nUn ETF World. Et on n'y touche plus.\n\nSauf que cette fois, on sait pourquoi 😅\n\nVous en êtes où sur la courbe ? Toujours au milieu, ou déjà revenus à droite ?",
+      "image": "carousels/linkedin/2026-12-09/110d0f2712.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Bell Curve",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Un ETF World et j'oublie",
+          "Stock picking, crypto, options, bougies japonaises",
+          "Un ETF World et j'oublie"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-09T06:14:20.412Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "7f53b8dea6",
       "createdAt": "2026-12-08T06:14:33.171Z",
       "origin": "auto",
@@ -1814,5 +1884,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-08T06:14:39.958Z"
+  "updatedAt": "2026-12-09T06:14:28.652Z"
 }
