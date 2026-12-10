@@ -1,6 +1,78 @@
 {
   "posts": [
     {
+      "id": "d60f84b662",
+      "createdAt": "2026-12-10T06:14:34.334Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La signature chez le notaire : on dort intérieurement pendant la lecture de l'acte, et on se réveille d'un coup au mot « clés ».",
+      "text": "La signature chez le notaire, c'est 2 heures d'émotion.\nDont 1h50 de sommeil intérieur.\n\nOn attend ce jour depuis des mois.\nPrêt accordé, diagnostics reçus, déménageurs réservés.\n\nEt puis la lecture commence.\nLes servitudes.\nLe règlement de copropriété.\nL'origine de propriété jusqu'en 1950.\n\nOn hoche la tête. On ne comprend pas tout. On paraphe là où on nous dit de parapher.\n\nEt soudain, le mot magique : « les clés ».\nRéveil instantané. 🔑\n\nVous aviez lu votre acte avant le rendez-vous, ou vous avez découvert son contenu en même temps que tout le monde ?",
+      "image": "carousels/linkedin/2026-12-10/d60f84b662.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Sleeping Shaq",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le notaire lit les 40 pages de l'acte de vente",
+          "« …et le vendeur vous remet les clés »"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-10T06:14:37.467Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "cda677b68f",
+      "createdAt": "2026-12-10T06:14:33.379Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le malaise de l'investisseur quand son conseiller bancaire lui demande s'il a des placements ailleurs, alors que tout est chez un courtier en ligne.",
+      "text": "Il y a une question qui met tous les investisseurs mal à l'aise.\n\nRendez-vous annuel à la banque.\nLe conseiller est sympa, le café est offert.\n\nPuis il glisse, tranquillement : « Vous avez d'autres placements ailleurs ? »\n\nEt là, on pense au PEA ouvert chez un courtier en ligne.\nÀ l'assurance vie sans frais d'entrée.\nAux ETF achetés tous les mois depuis l'appli.\n\nEt on répond : « Euh… un Livret A, je crois. »\n\nOn a l'impression de tromper sa banque.\nAlors qu'on cherche juste à payer moins de frais.\n\nVous dites la vérité à votre conseiller, ou vous faites le singe aussi ? 🙈",
+      "image": "carousels/linkedin/2026-12-10/cda677b68f.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Monkey Puppet",
+        "image_query": null,
+        "caption": "Le conseiller bancaire, l'air de rien : « Et vous avez d'autres placements ailleurs ? »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-10T06:14:34.333Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "9426923bb0",
+      "createdAt": "2026-12-10T06:14:29.357Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le tonton qui traite la Bourse de casino au repas de Noël, alors qu'il joue à l'Euromillions chaque semaine depuis 25 ans.",
+      "text": "Ce tonton, on l'a tous à table à Noël.\n\nChaque année, même scène.\n« La Bourse ? C'est un casino, tu vas tout perdre. »\n\nEt le même tonton, chaque vendredi, coche ses numéros fétiches à l'Euromillions. Depuis 1998.\n\nPetit rappel : au Loto, la maison gagne à tous les coups. C'est même le principe du jeu.\nUn ETF diversifié gardé 15 ans, ça n'a franchement rien à voir.\n\nMais bon, essayez d'expliquer ça entre la bûche et le café.\n\nC'est quoi LA phrase sur l'argent que vous êtes sûrs d'entendre au repas de Noël cette année ?",
+      "image": "carousels/linkedin/2026-12-10/9426923bb0.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Woman Yelling At Cat",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Tonton : « La Bourse, c'est un casino ! »",
+          "Aussi tonton : sa grille d'Euromillions chaque vendredi depuis 1998"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-10T06:14:33.379Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "a9b7420568",
       "createdAt": "2026-12-09T06:14:21.350Z",
       "origin": "auto",
@@ -1884,5 +1956,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-09T06:14:28.652Z"
+  "updatedAt": "2026-12-10T06:14:37.468Z"
 }
