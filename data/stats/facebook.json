@@ -1,15 +1,15 @@
 {
   "network": "facebook",
-  "updatedAt": "2026-12-09T19:03:01.682Z",
+  "updatedAt": "2026-12-10T20:58:09.734Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-09T19:02:58.412Z",
+      "checkedAt": "2026-12-10T20:58:04.196Z",
       "profile": {
         "id": "1428714516991726",
         "name": "Le média de l'investisseur",
         "handle": null,
         "url": "https://www.facebook.com/1428714516991726",
-        "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/896456853_1107574218571106_3129135791830345201_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=O1Vwgp4qPisQ7kNvwEqVE5l&_nc_oc=AdpK6TKl3xYVvgF2sKqyGTW57CqlIklg1kpu9NdQC1Ja5BmcXdH2doA03P6x76ELSQw&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&edm=AJdBtusEAAAA&_nc_gid=2OcBBbYOhP2lzIXaKRjTXw&_nc_tpa=Q5bMBQK2qqJl4MLCDTMfVGzCfS4AqlBZgtA06UudQWnJLvGFDoZdsQYGMaEkyHPxYJjOiCcV1joP_theMg&oh=00_AQU_o6G4HIEHEq1OkN2VNfubP41_dcyhJSfULHqV3BHlYw&oe=6B1F820F",
+        "avatar": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/896456853_1107574218571106_3129135791830345201_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XeJkNRTycuoQ7kNvwEC0iMW&_nc_oc=AdrB7WBKF3RtHAzEouJdedEkBbOfnjWadzPkNyjkntyCD_8HTKFBDYWlcuLQIslsmvA&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&edm=AJdBtusEAAAA&_nc_gid=7kAi6XgrbLg9ym2XbF_8_g&_nc_tpa=Q5bMBQLAdYhTB0OOhwvo0KExU9qLgTva0lbD1J1cR2FNAvt1HSgNs9H86v8MFUMWj1L-rZnYUfnRQ28cSA&oh=00_AQWrIY47sBKm4tIjUxNyCSZwBk-qknlyY7Mg9YjhZetJXg&oe=6B20D38F",
         "followers": 0
       },
       "daily": {
@@ -29,6 +29,9 @@
           "followers": 0
         },
         "2026-12-09": {
+          "followers": 0
+        },
+        "2026-12-10": {
           "followers": 0
         }
       },
@@ -37,13 +40,13 @@
       "error": "Meta 400 OAuthException (code 10) : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     },
     "21m2": {
-      "checkedAt": "2026-12-09T19:02:59.972Z",
+      "checkedAt": "2026-12-10T20:58:07.842Z",
       "profile": {
         "id": "1430519546815801",
         "name": "21m2",
         "handle": null,
         "url": "https://www.facebook.com/1430519546815801",
-        "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/896758690_122093434233553165_7034264318749164591_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=BUvG2rv3pv0Q7kNvwGzE_J0&_nc_oc=AdppY4p6RO28m_FZUw5LK87IqWMLR1PRHEYURYWEHtlGG8ssESVFariSwKKLt_9e4Qc&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AJdBtusEAAAA&_nc_gid=-dVUIZ4Po_yasaWpyV5ZOA&_nc_tpa=Q5bMBQJmXT1H_qrtTDZ5nqCzRPuAV9Y-rV4tiJRDEf8QUVGhOaYbEKl7ZH13Bn15y86l8S3TwFmbVBXrZQ&oh=00_AQUtnQvCQMikQwD3_9GzG-WxZ0AT9pvwte3x1qjfujKq0w&oe=6B1F845F",
+        "avatar": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/896758690_122093434233553165_7034264318749164591_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=G7zQbEaSQDUQ7kNvwHjZEZZ&_nc_oc=AdojMYxsTw42xfWFgzdlL2Cuh-kitjcPO7y8fHAggnrZDj3EF5IYD_5ia6oM-Lqx1QQ&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&edm=AJdBtusEAAAA&_nc_gid=vIOJC9S0JuJxahwOV2qV4g&_nc_tpa=Q5bMBQKd4Tbm09uZGqHO3-OcYfQqoEtSJHVbtX60ZZkuveIgTNkFuejJJaraCHsRzeE_z4wmHzb9Zpcj-A&oh=00_AQVZCipBTXA0fNRz4ErmQrK-tvFDwWYR0QwfptXX_PPPjQ&oe=6B20D5DF",
         "followers": 0
       },
       "daily": {
@@ -63,6 +66,9 @@
           "followers": 0
         },
         "2026-12-09": {
+          "followers": 0
+        },
+        "2026-12-10": {
           "followers": 0
         }
       },

@@ -1,16 +1,16 @@
 {
   "network": "instagram",
-  "updatedAt": "2026-12-09T19:02:58.411Z",
+  "updatedAt": "2026-12-10T20:58:04.196Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-09T19:02:56.106Z",
+      "checkedAt": "2026-12-10T20:58:01.622Z",
       "profile": {
         "id": "17841465432646235",
         "name": "Le média de l'investisseur",
         "handle": "@lemediadelinvestisseur",
         "url": "https://www.instagram.com/lemediadelinvestisseur/",
-        "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/885919758_17932010145181089_419069448805666818_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=kdBxsjocEiAQ7kNvwF8FxDG&_nc_oc=AdqO7SnUtw0fb5IPnOiWgJDqXdLTEwfwtqPzFnwrThIG-uHP-5PyWALj_dbigzILnRA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=VOt0gMAbZBfaPXVwwZ2sfw&oh=00_AQXTRrKB4c1A7qqr-2hMpdS43V911DylimPqfUwYlvBL6g&oe=6B1F6C91",
-        "followers": 19,
+        "avatar": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/885919758_17932010145181089_419069448805666818_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=i2YWKCho5QsQ7kNvwEO2HrS&_nc_oc=AdoMNjwIj6Nd5GYEPkDJHzIlyDG_NP2-Wk13EiTHlTiI0TLtAt_RWMIeb0Cw1aXwcdY&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=QEo57sfFjNUN19XH0l256A&oh=00_AQXAcIqLHFoBaviF0BCJeGoW1Zzm_kIBEs7Ge4TogM71kw&oe=6B20F651",
+        "followers": 20,
         "following": 27,
         "posts": 17
       },
@@ -19,13 +19,13 @@
       "error": "Instagram refuse les statistiques : regénère le jeton de la Page avec les autorisations read_insights et instagram_manage_insights (voir README) (Meta 400 OAuthException (code 10) : (#10) Application does not have permission for this action)"
     },
     "21m2": {
-      "checkedAt": "2026-12-09T19:02:57.111Z",
+      "checkedAt": "2026-12-10T20:58:03.022Z",
       "profile": {
         "id": "17841424085923173",
         "name": "21m2",
         "handle": "@immo.21m2",
         "url": "https://www.instagram.com/immo.21m2/",
-        "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/802857611_18114905539802865_1065701210711823147_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_Qqme4A45HUQ7kNvwE6QRhx&_nc_oc=AdqqaLM0SdMPbYc-DN737JIyWpzhenltSLeH7t6rM0-Y6BVxVL8PhGddJL0srq293io&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=9bADUQXwPnG8p3Y4oKaoIg&oh=00_AQX5AFnlLRtQ4wRVlh2e8zcUiEOdsElshTWX9oAYSOG_Nw&oe=6B1F67F2",
+        "avatar": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/802857611_18114905539802865_1065701210711823147_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_Qqme4A45HUQ7kNvwG5BXUJ&_nc_oc=AdqzXpHCZmQ-E4KTOyFIYd76tWLeUsysiNzLQXwtfgwEdZ0UcEHeEzzFUDWHhT8Dfb8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=Vy6pGYsn-HILv5imdEOJAw&oh=00_AQXUW9MaTqC5MnBqvYqQa6iYh6fPTLkC895gWpn7ighi0Q&oe=6B20F1B2",
         "followers": 21,
         "following": 50,
         "posts": 14
