@@ -1,6 +1,82 @@
 {
   "posts": [
     {
+      "id": "ce457f1c21",
+      "createdAt": "2026-12-11T06:14:44.223Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le copropriétaire qui attend désespérément une réponse du syndic à son mail sur une fuite dans la cage d'escalier.",
+      "text": "Il existe une unité de temps plus longue que l'éternité : le délai de réponse d'un syndic.\n\nJour 1 : mail poli, photos à l'appui.\nJour 15 : relance, toujours polie.\nJour 40 : relance, un peu moins polie.\nJour 90 : la fuite fait désormais partie du décor. Certains voisins lui ont donné un prénom.\n\nEt puis un jour, miracle, une réponse arrive.\n\n« Nous inscrivons le sujet à l'ordre du jour de la prochaine AG. »\n\nL'AG est dans 8 mois. 🙃\n\nCopropriétaires, c'est quoi votre record d'attente pour une réponse du syndic ?",
+      "image": "carousels/linkedin/2026-12-11/ce457f1c21.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Moi qui attends que le syndic réponde à mon mail sur la fuite dans la cage d'escalier",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-11T06:14:45.029Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "1aaeea80a0",
+      "createdAt": "2026-12-11T06:14:40.641Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le plan de l'entrepreneur qui quitte son CDI pour « travailler quand il veut », et qui réalise que ça veut dire tout le temps.",
+      "text": "Personne ne t'explique ce que veut vraiment dire « je travaille quand je veux ».\n\nSur le papier, c'est le rêve.\nPlus de badge, plus de N+1, plus de réunion du lundi.\n\nDans la vraie vie, « quand je veux », ça devient :\nLe dimanche soir.\nÀ 23h, parce qu'une idée est arrivée.\nPendant les vacances, « juste 5 minutes ».\n\nEt le patron le plus exigeant que tu auras jamais, c'est toi.\nLui, il ne pose jamais de RTT.\n\nAttention, je ne reviendrais en arrière pour rien au monde.\nMais j'aurais aimé qu'on me prévienne.\n\nEntrepreneurs, c'est quoi la phrase que vous disiez avant de vous lancer et qui vous fait bien rire aujourd'hui ?",
+      "image": "carousels/linkedin/2026-12-11/1aaeea80a0.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gru's Plan",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Je quitte mon CDI",
+          "Je deviens mon propre patron",
+          "Je travaille quand je veux",
+          "Je travaille quand je veux"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-11T06:14:44.223Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "f0be788384",
+      "createdAt": "2026-12-11T06:14:34.800Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'investisseur qui laisse dormir son argent sur le compte courant « en attendant le bon moment », présenté comme le niveau ultime de la sagesse financière.",
+      "text": "Le placement le plus populaire de France n'est pas celui qu'on croit.\n\nCe n'est ni le Livret A, ni l'assurance vie, ni les ETF.\n\nC'est le compte courant « en attendant ».\n\nEn attendant que les marchés baissent.\nEn attendant d'y voir plus clair.\nEn attendant d'avoir lu un dernier article.\nEn attendant 2027, puis 2028…\n\nPendant ce temps, l'argent attend aussi. Sagement. À 0 %.\nEt l'inflation, elle, n'attend personne.\n\nLe « bon moment » est une espèce rare : tout le monde en parle, personne ne l'a jamais vu en vrai.\n\nVous avez déjà laissé de l'argent dormir combien de temps « en attendant » ? 😅",
+      "image": "carousels/linkedin/2026-12-11/f0be788384.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Expanding Brain",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Mettre son argent sur un Livret A",
+          "Le placer sur une assurance vie",
+          "L'investir dans un ETF monde",
+          "Le laisser sur le compte courant en attendant « le bon moment »"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-11T06:14:40.641Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "d60f84b662",
       "createdAt": "2026-12-10T06:14:34.334Z",
       "origin": "auto",
@@ -1956,5 +2032,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-10T06:14:37.468Z"
+  "updatedAt": "2026-12-11T06:14:45.029Z"
 }
