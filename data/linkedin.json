@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "2b699a1f9d",
+      "createdAt": "2026-12-12T06:14:44.364Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le bailleur qui découvre l'écart entre la rentabilité brute annoncée et la rentabilité nette réelle.",
+      "text": "« 7 % de rentabilité », disait l'annonce.\n\nSpoiler : c'était la rentabilité brute.\n\nEnsuite on retire la taxe foncière.\nLes charges de copro non récupérables.\nL'assurance PNO.\nLe mois sans locataire.\nLe chauffe-eau qui lâche.\nEt les impôts sur ce qui reste.\n\nÀ la fin, on obtient un chiffre qui ressemble étrangement au taux du Livret A.\nMais avec les appels du locataire en bonus 📞\n\nL'immobilier locatif peut très bien marcher.\nMais la rentabilité brute, c'est un peu la photo de profil sur une appli de rencontre : la réalité est souvent différente.\n\nC'est quoi l'écart le plus violent que vous ayez vu entre brut et net ?",
+      "image": "carousels/linkedin/2026-12-12/2b699a1f9d.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "confused math lady meme Nazaré Tedesco equations",
+        "caption": "Le propriétaire bailleur qui essaie de calculer sa vraie rentabilité après taxe foncière, charges, travaux, vacance locative et impôts",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-12T06:14:56.327Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "ca5f9f4cd0",
+      "createdAt": "2026-12-12T06:14:37.069Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le dilemme éternel avec la prime de fin d'année : rembourser son crédit immo par anticipation ou investir en ETF.",
+      "text": "Le débat qui divise les investisseurs plus que l'ananas sur la pizza.\n\nD'un côté : rembourser son crédit immo par anticipation.\nZéro risque. Le plaisir de devoir moins à la banque.\n\nDe l'autre : placer l'argent en ETF, parce que « le crédit est à taux bas et les marchés font mieux sur le long terme ».\n\nSur le tableur, les marchés gagnent souvent.\nDans la tête, à 3h du matin, le crédit remboursé gagne parfois.\n\nEt pendant qu'on hésite depuis trois semaines, la prime dort tranquillement sur le compte courant.\n\nAlors, team remboursement ou team investissement ?",
+      "image": "carousels/linkedin/2026-12-12/ca5f9f4cd0.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Two Buttons",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Rembourser le crédit immo en avance",
+          "Tout mettre en ETF",
+          "L'investisseur avec sa prime de fin d'année"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-12T06:14:44.364Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "021da409ed",
+      "createdAt": "2026-12-12T06:14:31.663Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'état des lieux de sortie : le propriétaire dit que tout est nickel, mais la caution intégrale reste un mystère.",
+      "text": "L'état des lieux de sortie, c'est le seul moment où une rayure de 2 mm devient une affaire d'État.\n\nPendant la visite, tout va bien.\nLe propriétaire sourit.\nIl dit « ça va, c'est propre ».\n\nPuis le silence.\nPuis le mot « vétusté ».\nPuis le petit trou de cheville dans le mur du salon, celui du cadre accroché il y a 4 ans.\n\nCôté propriétaires, on a aussi nos histoires : la moquette « juste un peu usée » qui a changé de couleur.\n\nBref, le dépôt de garantie, c'est le seul placement dont on ne connaît jamais le rendement à l'avance 😅\n\nVous avez déjà récupéré 100 % de votre caution ?",
+      "image": "carousels/linkedin/2026-12-12/021da409ed.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le proprio a dit que tout était nickel",
+          "Donc tu récupères toute ta caution ?",
+          "Toute ta caution, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-12T06:14:37.069Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "ce457f1c21",
       "createdAt": "2026-12-11T06:14:44.223Z",
       "origin": "auto",
@@ -2032,5 +2106,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-11T06:14:45.029Z"
+  "updatedAt": "2026-12-12T06:14:56.327Z"
 }
