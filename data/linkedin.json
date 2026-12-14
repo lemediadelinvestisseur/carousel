@@ -1,6 +1,75 @@
 {
   "posts": [
     {
+      "id": "827f1943af",
+      "createdAt": "2026-12-14T06:14:54.299Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Monopoly de Noël, seul moment de l'année où l'on peut acheter la rue de la Paix sans apport ni banquier.",
+      "text": "Le Monopoly, c'est le dernier endroit en France où l'immobilier est accessible.\n\nPas de dossier de 40 pages.\nPas de « vous avez combien d'apport ? ».\nPas de taux d'endettement à 35 %.\nPas de notaire.\n\nTu tombes sur la case, tu payes, c'est à toi. Point.\n\nEt en plus, les loyers tombent tout seuls, sans état des lieux, sans chaudière en panne, sans DPE.\n\nSeul vrai point commun avec la réalité : au bout de deux heures, la famille ne se parle plus.\n\nCette année, tu joues stratège qui achète toutes les gares, ou investisseur Paris centre qui finit en faillite au troisième tour ? 🎲",
+      "image": "carousels/linkedin/2026-12-14/827f1943af.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "family playing Monopoly board game at Christmas",
+        "caption": "Noël, le seul moment de l'année où je peux acheter la rue de la Paix sans apport et sans passer devant un banquier",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-14T06:15:03.042Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "09d62d075b",
+      "createdAt": "2026-12-14T06:14:53.376Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le propriétaire d'un logement classé G qui jure que l'appartement se chauffe très bien, pendant que tout brûle autour (au sens propre de la facture).",
+      "text": "Mi-décembre, le vrai test du DPE commence.\n\nSur l'annonce : « charmant, plein de cachet, ambiance authentique ».\nEn vrai : simple vitrage, courant d'air sous la porte et un radiateur électrique des années 80 qui tourne H24.\n\nLe cachet, on le retrouve surtout sur la facture d'électricité.\n\nPour les bailleurs, le sujet n'a plus rien d'anecdotique : les logements classés G ne peuvent plus être mis en location, et le calendrier se resserre pour les F et E.\n\nRésultat, on a deux camps :\nCeux qui font les travaux.\nEt ceux qui expliquent qu'avec un bon plaid, la classe G, c'est presque du B.\n\nTu as déjà visité (ou habité) une vraie passoire thermique ? Raconte la pire.",
+      "image": "carousels/linkedin/2026-12-14/09d62d075b.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "This Is Fine",
+        "image_query": null,
+        "caption": "Le propriétaire d'un appart classé G qui m'assure que « ça se chauffe très bien avec un petit radiateur d'appoint »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-14T06:14:54.298Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "71ce64ae78",
+      "createdAt": "2026-12-14T06:14:46.038Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les Français ne bougent pas pour économiser des centaines d'euros de frais bancaires, mais traversent la ville pour un plein moins cher de quelques centimes.",
+      "text": "Le Français et les économies, c'est une histoire compliquée.\n\nPayer des frais de tenue de compte, une carte à 50 € par an et une assurance qu'on n'a jamais lue ?\nPas de souci, on a toujours fait comme ça.\n\nMais voir l'essence à 4 centimes de moins à l'autre bout de la ville ?\nLà, on prend la voiture. On fait le détour. On fait la queue.\nEt on repart fier comme si on venait de battre le marché.\n\nSur un plein, on gagne 2 €.\nSur un changement de banque, on peut gagner plusieurs centaines d'euros par an.\nMais changer de banque, ça a l'air d'un parcours du combattant. Le plein, c'est concret.\n\nToi, c'est quoi ton économie de bout de chandelle préférée ? 😅",
+      "image": "carousels/linkedin/2026-12-14/71ce64ae78.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Drake Hotline Bling",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Changer de banque pour économiser 200 € de frais par an",
+          "Faire 15 km pour un plein 4 centimes moins cher"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-14T06:14:53.376Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "ba90df1cd5",
       "createdAt": "2026-12-13T06:14:44.249Z",
       "origin": "auto",
@@ -2179,5 +2248,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-13T06:14:54.552Z"
+  "updatedAt": "2026-12-14T06:15:03.043Z"
 }
