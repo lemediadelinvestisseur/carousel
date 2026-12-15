@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "f7f9811723",
+      "createdAt": "2026-12-15T06:14:47.922Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'avis de taxe foncière : le propriétaire pense avoir tout prévu, puis découvre le montant.",
+      "text": "Chaque propriétaire connaît ce moment.\n\nL'enveloppe arrive. On respire. On s'était préparé, on avait même mis de côté.\n\nPuis on ouvre.\n\nEt on découvre que le montant de l'an dernier, c'était la version promo.\n\nLe bailleur fait alors un petit calcul : le loyer, lui, ne peut pas suivre au même rythme. La taxe, si.\n\nRésultat, la fameuse « rentabilité nette » perd encore quelques dixièmes, sans prévenir.\n\nOn appelle ça un impôt. Moi j'appelle ça un abonnement annuel au fait d'avoir des murs.\n\nQui prévoit une vraie ligne « taxe foncière » dans son budget dès janvier ?",
+      "image": "carousels/linkedin/2026-12-15/f7f9811723.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Panik Kalm Panik",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Avis de taxe foncière dans la boîte aux lettres",
+          "Pas grave, je l'avais provisionnée",
+          "Elle a encore augmenté plus vite que mon loyer"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-15T06:14:53.631Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "ee04ab9c8e",
+      "createdAt": "2026-12-15T06:14:44.066Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le nouveau propriétaire qui se sent supérieur au locataire alors qu'il a juste changé de créancier.",
+      "text": "Devenir propriétaire, c'est changer de statut social.\n\nPas forcément de compte en banque.\n\nLe locataire paie tous les mois quelqu'un qui possède son logement.\nLe propriétaire paie tous les mois quelqu'un qui possède… son logement aussi, pendant 25 ans.\n\nSauf que lui, en plus, il a la taxe foncière, les charges de copro et la chaudière à changer.\n\nMais attention : il est PROPRIÉTAIRE.\nIl le dit aux repas de famille. Il le dit au boulanger.\n\nBon, sur la durée, rembourser un capital ce n'est pas la même chose que payer un loyer, on est d'accord.\n\nMais le sentiment de supériorité arrive bien avant le patrimoine.\n\nVous êtes plutôt team loyer ou team mensualité ? 🏠",
+      "image": "carousels/linkedin/2026-12-15/ee04ab9c8e.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gus Fring we are not the same",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Tu paies un loyer à ton propriétaire",
+          "Je paie des intérêts à ma banque",
+          "Nous ne sommes pas les mêmes"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-15T06:14:47.921Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "0ee7eb72e5",
+      "createdAt": "2026-12-15T06:14:32.131Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les annonces immobilières décodées : « charmant studio idéal investisseur » cache souvent une douche dans la cuisine.",
+      "text": "Les agents immobiliers sont les meilleurs poètes de France.\n\nPetit lexique pour lire une annonce sans tomber de sa chaise :\n\nCharmant = petit\nOptimisé = très petit\nLumineux = pas de volets\nÀ rafraîchir = tout est à refaire\nProche transports = le métro passe sous le lit\nIdéal investisseur = personne ne voudrait y vivre\n\nEt la douche dans la cuisine, c'est pour « gagner du temps le matin ».\n\nLe pire, c'est que ça part en 48 heures.\n\nC'est quoi l'expression d'annonce immobilière qui vous fait le plus fuir ?",
+      "image": "carousels/linkedin/2026-12-15/0ee7eb72e5.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "tiny Paris studio apartment shower in the kitchen",
+        "caption": "« Charmant studio optimisé, idéal premier investissement, à saisir rapidement »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-15T06:14:44.066Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "827f1943af",
       "createdAt": "2026-12-14T06:14:54.299Z",
       "origin": "auto",
@@ -2248,5 +2322,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-14T06:15:03.043Z"
+  "updatedAt": "2026-12-15T06:14:53.631Z"
 }
