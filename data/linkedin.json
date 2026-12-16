@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "d2c0875bf0",
+      "createdAt": "2026-12-16T06:14:39.597Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le créateur de contenu qui passe des semaines sur une vidéo fouillée, battue en vues par un meme fait en cinq minutes.",
+      "text": "La vraie vie de créateur de contenu, personne n'en parle.\n\nTu épluches des rapports annuels.\nTu vérifies chaque chiffre trois fois.\nTu montes, tu remontes, tu refais la miniature.\n\nEt l'algorithme te répond : « Sympa. Par contre ton meme avec Harold, là, il cartonne. »\n\nCe post en est d'ailleurs la preuve vivante.\nJe le sais. Tu le sais. Harold le sait.\n\nLe pire, c'est qu'on continue quand même à faire les deux. Parce que le meme fait venir les gens, et la vidéo leur apprend vraiment quelque chose.\n\nTu préfères quoi sur LinkedIn : les analyses bien chiffrées ou les memes qui disent la vérité en une image ?",
+      "image": "carousels/linkedin/2026-12-16/d2c0875bf0.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Hide the Pain Harold",
+        "image_query": null,
+        "caption": "Quand ta vidéo de 3 semaines de recherche fait moins de vues que le meme fait en 5 minutes",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-16T06:14:40.537Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "b973c21245",
+      "createdAt": "2026-12-16T06:14:29.955Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le transfert de PEA d'une banque vers un courtier en ligne, une procédure qui avance à la vitesse d'un escargot.",
+      "text": "Il existe une unité de temps plus lente que l'éternité : le transfert de PEA.\n\nTu remplis le formulaire.\nTu l'envoies.\nTu attends.\nTu relances.\nOn te dit que « c'est en cours de traitement ».\n\nPendant ce temps, ton argent est quelque part entre deux banques, dans une sorte de purgatoire financier.\n\nOn vit à une époque où on peut acheter un ETF en 3 secondes depuis son canapé.\nMais pour déplacer ce même ETF d'un établissement à un autre, il faut visiblement un courrier, un tampon et beaucoup de patience.\n\nCombien de temps a duré ton record de transfert de PEA ou d'assurance vie ? ⏳",
+      "image": "carousels/linkedin/2026-12-16/b973c21245.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "snail crawling slowly close up",
+        "caption": "Mon transfert de PEA vers un courtier en ligne, 7 semaines après la demande :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-16T06:14:39.596Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "ecbb7bbcd8",
+      "createdAt": "2026-12-16T06:14:24.444Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "On ouvre une assurance vie dans sa banque en toute confiance, on laisse le conseiller choisir, et on découvre les frais des années plus tard.",
+      "text": "Le moment où on lit enfin les conditions générales de son contrat.\n\nFrais sur versement.\nFrais de gestion.\nFrais dans les fonds.\nEt parfois des frais d'arbitrage, pour le plaisir.\n\nPris un par un, ça semble minuscule. 0,85 % par-ci, 2 % par-là.\n\nMais sur 10 ou 20 ans, avec les intérêts composés qui jouent à l'envers, l'addition devient beaucoup moins minuscule.\n\nLe plus drôle, c'est la tête qu'on fait. Comme si on ne s'y attendait pas.\nAlors que le conseiller était très sympa et que le café était offert.\n\nTu as déjà regardé en détail les frais de ton assurance vie, ou tu préfères ne pas savoir ? 😅",
+      "image": "carousels/linkedin/2026-12-16/ecbb7bbcd8.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Surprised Pikachu",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "J'ouvre une assurance vie dans ma banque",
+          "Je laisse le conseiller choisir les fonds",
+          "Je découvre les frais 10 ans plus tard"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-16T06:14:29.954Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "f7f9811723",
       "createdAt": "2026-12-15T06:14:47.922Z",
       "origin": "auto",
@@ -2322,5 +2392,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-15T06:14:53.631Z"
+  "updatedAt": "2026-12-16T06:14:40.537Z"
 }
