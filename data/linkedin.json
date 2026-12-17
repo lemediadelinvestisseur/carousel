@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "056cab0a5f",
+      "createdAt": "2026-12-17T06:14:37.113Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'oncle investisseur qui offre des parts d'ETF à son neveu de 8 ans pour Noël au lieu d'une console.",
+      "text": "Il y a deux types d'oncles à Noël.\n\nCelui qui offre la console.\n\nEt celui qui offre des parts d'ETF, « parce que dans 50 ans, tu me remercieras ».\n\nSur le moment, le premier est un héros.\nLe second a droit à un regard très, très noir au pied du sapin.\n\nEt pourtant, entre une console dépassée dans 5 ans et quelques parts qui travaillent pendant des décennies, on sait qui gagne… à très long terme.\n\nLe compromis existe peut-être : une petite console ET une petite part. 🎁\n\nSincèrement, à 8 ans, tu aurais préféré quoi ?",
+      "image": "carousels/linkedin/2026-12-17/056cab0a5f.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "disappointed child opening christmas present",
+        "caption": "Quand tu offres des parts d'ETF à ton neveu de 8 ans parce que « dans 50 ans, il te remerciera »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-17T06:14:42.892Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "9ba032941a",
+      "createdAt": "2026-12-17T06:14:36.231Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le débutant qui attend désespérément le dividende de son ETF capitalisant.",
+      "text": "Un ETF capitalisant ne te versera jamais de dividende. Jamais.\n\nEt c'est fait exprès.\n\nLes dividendes sont réinvestis directement dans le fonds. Rien n'arrive sur ton compte, mais la valeur de ta part en profite.\n\nPas de virement, pas de petite notif sympa.\nMais sur un compte-titres, pas d'impôt à payer chaque année sur ces dividendes non plus.\n\nLe problème, c'est que personne ne l'explique aux débutants.\nAlors certains attendent.\nLongtemps. 💀\n\nToi, tu as mis combien de temps à comprendre la différence entre capitalisant et distribuant ?",
+      "image": "carousels/linkedin/2026-12-17/9ba032941a.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "L'investisseur débutant qui attend le versement du dividende de son ETF capitalisant",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-17T06:14:37.112Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "f18310d0c8",
+      "createdAt": "2026-12-17T06:14:31.908Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'investisseur locatif qui croit aux « revenus passifs » et découvre que c'est un deuxième job.",
+      "text": "Le mot « passif » est le plus gros mensonge de l'immobilier locatif.\n\nSur le papier : tu achètes, tu loues, tu encaisses.\n\nDans la vraie vie : le chauffe-eau lâche un dimanche soir. Le locataire donne son préavis en plein été. Le syndic vote un ravalement. Et tu passes ta soirée à comparer trois devis de plombier.\n\nPassif, oui. Comme un deuxième job à mi-temps, mais sans fiche de paie.\n\nAlors oui, on peut tout confier à une agence. Ça devient plus passif… et un peu moins rentable.\n\nPropriétaires bailleurs : c'est quoi l'appel le plus « passif » que vous ayez reçu ?",
+      "image": "carousels/linkedin/2026-12-17/f18310d0c8.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Je me lance dans l'investissement locatif",
+          "Pour avoir des revenus passifs, hein ?",
+          "Des revenus passifs, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-17T06:14:36.231Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "d2c0875bf0",
       "createdAt": "2026-12-16T06:14:39.597Z",
       "origin": "auto",
@@ -2392,5 +2462,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-16T06:14:40.537Z"
+  "updatedAt": "2026-12-17T06:14:42.892Z"
 }
