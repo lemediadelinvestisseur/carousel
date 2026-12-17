@@ -1,34 +1,34 @@
 {
   "network": "instagram",
-  "updatedAt": "2026-12-16T16:03:36.162Z",
+  "updatedAt": "2026-12-17T11:44:44.760Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-16T16:03:33.015Z",
+      "checkedAt": "2026-12-17T11:44:42.912Z",
       "profile": {
         "id": "17841465432646235",
         "name": "Le média de l'investisseur",
         "handle": "@lemediadelinvestisseur",
         "url": "https://www.instagram.com/lemediadelinvestisseur/",
-        "avatar": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/885919758_17932010145181089_419069448805666818_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=9Ne63Ro4DOIQ7kNvwEFXX7H&_nc_oc=AdqVCMs1uWVBvbd0YcUBF2A9_BF-c2DV-zDp5OmlJ3AiTJ0A7PmAECAXfpAl0T43P5g&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=TWETadQhz0lKPwy0TRuMNg&oh=00_AQWjK1dLnxNZN3e89KeN83eCsf94RFu9j4TMrTInQWA8Xg&oe=6B286ED1",
+        "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/885919758_17932010145181089_419069448805666818_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Mt2GHecDKhIQ7kNvwFamVYY&_nc_oc=AdrkZsj7ctp3TUc3TOiS_dKrqq1cEkV7qI-flBbfurDmfWTpNmOas7tesSwaNTo6ePU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=xTVQfRyce5CkB4UI_kAkzw&oh=00_AQWk9PVldijmebOQ0oBaN4-e66UfxgjS7ESKBvQBFR4X5w&oe=6B298811",
         "followers": 20,
         "following": 27,
-        "posts": 22
+        "posts": 23
       },
       "ok": false,
       "pending": false,
       "error": "Instagram refuse les statistiques : regénère le jeton de la Page avec les autorisations read_insights et instagram_manage_insights (voir README) (Meta 400 OAuthException (code 10) : (#10) Application does not have permission for this action)"
     },
     "21m2": {
-      "checkedAt": "2026-12-16T16:03:34.740Z",
+      "checkedAt": "2026-12-17T11:44:43.882Z",
       "profile": {
         "id": "17841424085923173",
         "name": "21m2",
         "handle": "@immo.21m2",
         "url": "https://www.instagram.com/immo.21m2/",
-        "avatar": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/802857611_18114905539802865_1065701210711823147_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=IXgMcyMJIDgQ7kNvwE88v5s&_nc_oc=AdpCkcE9D48d_cM0EblxyS3irEHXZ6mGptkpsP7aZbDBMmHzNZLwxE-gSb6K9bg8S0M&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=aLHia2dPjrjXYTyGyGYwXw&oh=00_AQXYK8rYGgQ8QPWwpHuwcdK3PgRPdfdM1tfCUhBhiykjIA&oe=6B28A272",
+        "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/802857611_18114905539802865_1065701210711823147_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=IXgMcyMJIDgQ7kNvwG8DaXz&_nc_oc=Adr8S3u1rOGRwK4BUiIqytI5kVNKmwygLIMnSxJKRaVDu_7nLdZHtDUwOyiU2Ad1oWQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=PTe_BUUTD9FiHm9Z8be_lA&oh=00_AQV8k9Rz1cYZAtc4SQprS_ViAZVRb8oyhKKpdJ4niWpx9Q&oe=6B298372",
         "followers": 21,
         "following": 49,
-        "posts": 17
+        "posts": 18
       },
       "ok": false,
       "pending": false,
