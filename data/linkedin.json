@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "08e8b49944",
+      "createdAt": "2026-12-18T06:14:38.042Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'investisseur qui jure investir sur 20 ans mais ouvre l'appli de son courtier toutes les heures.",
+      "text": "Sur LinkedIn, tout le monde investit « sur le long terme ».\n\nDans la vraie vie, on ouvre l'appli du courtier :\nau réveil,\ndans le métro,\npendant les réunions,\navant de dormir.\n\nPour un portefeuille qu'on ne compte pas toucher avant 15 ans.\n\nEt on ne fait rien de l'info, évidemment. On regarde, on sourit ou on soupire, on referme.\n\nLe pire, c'est que regarder plus souvent ne rend pas plus riche. Ça rend juste plus nerveux les jours rouges 📉\n\nCertains finissent même par supprimer l'appli de leur téléphone pour tenir le cap.\n\nVous la consultez combien de fois par jour, honnêtement ?",
+      "image": "carousels/linkedin/2026-12-18/08e8b49944.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "man staring intensely at smartphone screen close up worried",
+        "caption": "L'investisseur « long terme » avec un horizon à 20 ans, qui ouvre l'appli de son courtier pour la 14e fois de la journée",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-18T06:14:43.795Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "79ede061a3",
+      "createdAt": "2026-12-18T06:14:33.770Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'indépendant qui fait son meilleur mois, dépense comme s'il était riche, puis découvre la TVA et les cotisations.",
+      "text": "Le meilleur mois de ton entreprise peut devenir ton pire trimestre.\n\nLe scénario classique de l'indépendant :\nUn gros mois de chiffre d'affaires.\nOn se sent invincible.\nOn se verse un joli salaire, on s'offre le nouvel ordi « pour le business ».\n\nPuis arrivent la TVA à reverser, les cotisations, l'impôt.\nEt là, surprise totale. Alors que tout était parfaitement prévisible.\n\nLe chiffre d'affaires n'est pas ton argent. Une partie est juste en transit sur ton compte.\n\nBeaucoup finissent par ouvrir un compte à part pour mettre de côté un pourcentage de chaque facture, sans y toucher.\n\nEntrepreneurs, vous avez appris ça par anticipation ou par la douleur ?",
+      "image": "carousels/linkedin/2026-12-18/79ede061a3.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Surprised Pikachu",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Je fais mon meilleur mois de CA",
+          "Je me paie comme un ministre",
+          "La TVA et l'URSSAF arrivent"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-18T06:14:38.041Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "d61342b91a",
+      "createdAt": "2026-12-18T06:14:23.626Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le dossier de location en 2026 : le candidat donne toute sa vie administrative et reçoit une visite groupée de 7 minutes.",
+      "text": "Le marché locatif résumé en une image.\n\nPour un deux-pièces, on demande désormais :\nUn CDI hors période d'essai.\nTrois fiches de paie.\nDes revenus à trois fois le loyer.\nUn garant, si possible propriétaire.\nLe dernier avis d'imposition.\nEt parfois une lettre de motivation.\n\nEn échange ? Une visite groupée à 18h30, 7 minutes chrono, et un « on vous rappelle ».\n\nCôté propriétaire, je comprends la prudence : un impayé peut coûter très cher.\nMais côté candidat, on a l'impression de passer un entretien d'embauche pour avoir le droit de payer un loyer.\n\nC'est quoi le document le plus improbable qu'on vous a demandé pour louer ?",
+      "image": "carousels/linkedin/2026-12-18/d61342b91a.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Trade Offer",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Propriétaire d'un deux-pièces",
+          "Je reçois : CDI, 3 fiches de paie, garant, avis d'impo",
+          "Tu reçois : une visite groupée de 7 minutes"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-18T06:14:33.769Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "056cab0a5f",
       "createdAt": "2026-12-17T06:14:37.113Z",
       "origin": "auto",
@@ -2462,5 +2536,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-17T06:14:42.892Z"
+  "updatedAt": "2026-12-18T06:14:43.795Z"
 }
