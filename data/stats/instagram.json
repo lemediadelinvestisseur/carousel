@@ -1,9 +1,9 @@
 {
   "network": "instagram",
-  "updatedAt": "2026-12-17T11:44:44.760Z",
+  "updatedAt": "2026-12-18T11:26:05.831Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-17T11:44:42.912Z",
+      "checkedAt": "2026-12-18T11:26:05.091Z",
       "profile": {
         "id": "17841465432646235",
         "name": "Le média de l'investisseur",
@@ -16,10 +16,10 @@
       },
       "ok": false,
       "pending": false,
-      "error": "Instagram refuse les statistiques : regénère le jeton de la Page avec les autorisations read_insights et instagram_manage_insights (voir README) (Meta 400 OAuthException (code 10) : (#10) Application does not have permission for this action)"
+      "error": "Meta 400 OAuthException (code 190/460) : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     },
     "21m2": {
-      "checkedAt": "2026-12-17T11:44:43.882Z",
+      "checkedAt": "2026-12-18T11:26:05.664Z",
       "profile": {
         "id": "17841424085923173",
         "name": "21m2",
@@ -32,7 +32,7 @@
       },
       "ok": false,
       "pending": false,
-      "error": "Instagram refuse les statistiques : regénère le jeton de la Page avec les autorisations read_insights et instagram_manage_insights (voir README) (Meta 400 OAuthException (code 10) : (#10) Application does not have permission for this action)"
+      "error": "Meta 400 OAuthException (code 190/460) : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   }
 }

@@ -1,15 +1,15 @@
 {
   "network": "x",
-  "updatedAt": "2026-12-17T11:44:47.509Z",
+  "updatedAt": "2026-12-18T11:26:06.155Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-17T11:44:47.508Z",
+      "checkedAt": "2026-12-18T11:26:06.155Z",
       "ok": false,
       "pending": true,
       "error": "Ajoute le secret X_BEARER_TOKEN (voir README)"
     },
     "21m2": {
-      "checkedAt": "2026-12-17T11:44:47.508Z",
+      "checkedAt": "2026-12-18T11:26:06.155Z",
       "ok": false,
       "pending": true,
       "error": "Ajoute le secret X_BEARER_TOKEN (voir README)"

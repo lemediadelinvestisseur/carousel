@@ -1,9 +1,9 @@
 {
   "network": "facebook",
-  "updatedAt": "2026-12-17T11:44:47.507Z",
+  "updatedAt": "2026-12-18T11:26:06.155Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-17T11:44:44.760Z",
+      "checkedAt": "2026-12-18T11:26:05.832Z",
       "profile": {
         "id": "1428714516991726",
         "name": "Le média de l'investisseur",
@@ -55,10 +55,10 @@
       },
       "ok": false,
       "pending": false,
-      "error": "Meta 400 OAuthException (code 10) : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      "error": "Meta 400 OAuthException (code 190/460) : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     },
     "21m2": {
-      "checkedAt": "2026-12-17T11:44:46.225Z",
+      "checkedAt": "2026-12-18T11:26:05.994Z",
       "profile": {
         "id": "1430519546815801",
         "name": "21m2",
@@ -110,7 +110,7 @@
       },
       "ok": false,
       "pending": false,
-      "error": "Meta 400 OAuthException (code 10) : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      "error": "Meta 400 OAuthException (code 190/460) : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   }
 }
