@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "id": "22ad24f26e",
+      "createdAt": "2026-12-19T06:14:38.143Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le cousin qui a ouvert son PEA il y a trois semaines et qui se pose déjà en expert des marchés au réveillon.",
+      "text": "Il y en a un dans chaque famille cette année.\n\nIl y a un mois, il ne savait pas ce qu'était un ETF.\nIl y a trois semaines, il a ouvert son PEA.\nIl y a deux semaines, il a vu son premier +3 %.\n\nEt ce soir, au réveillon, il parle de « sa stratégie », de « la volatilité » et de « l'horizon long terme » avec le sérieux d'un gérant de fonds.\n\nLe plus drôle ?\nOn est tous passés par là.\n\nLes premières semaines en Bourse, on a l'impression d'avoir découvert un secret que personne ne connaît.\nPuis arrive la première vraie baisse, et l'humilité revient très vite.\n\nVous avez été ce cousin-là à vos débuts ? 😅",
+      "image": "carousels/linkedin/2026-12-19/22ad24f26e.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "Leonardo DiCaprio Wolf of Wall Street throwing money",
+        "caption": "Mon cousin qui a ouvert son PEA il y a 3 semaines quand mamie demande ce qu'elle doit faire de son Livret A",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-19T06:14:47.134Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8ae28964c4",
+      "createdAt": "2026-12-19T06:14:30.610Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le primo-accédant qui découvre que les « frais de notaire » sont en fait surtout des taxes pour l'État.",
+      "text": "Le notaire est sûrement le professionnel le plus injustement détesté de France.\n\nQuand on achète dans l'ancien, on parle de « frais de notaire » d'environ 7 à 8 % du prix.\nEt tout le monde imagine le notaire repartir en Porsche avec ce chèque.\n\nSauf qu'en réalité, environ 80 % de cette somme, ce sont des droits de mutation.\nDes taxes, qui partent au département, à la commune et à l'État.\n\nLe notaire, lui, sert surtout de collecteur.\nIl encaisse la somme, il la reverse, et il prend les regards noirs.\n\nOn devrait plutôt les appeler « frais de l'État avec un notaire au milieu ».\nMoins vendeur, mais plus honnête.\n\nVous le saviez avant votre premier achat, ou vous l'avez découvert le jour de la signature ?",
+      "image": "carousels/linkedin/2026-12-19/8ae28964c4.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Always Has Been",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Attends… les frais de notaire, c'est surtout des impôts ?",
+          "Always has been"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-19T06:14:38.143Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "0ec506756a",
+      "createdAt": "2026-12-19T06:14:26.598Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La panique du versement PER de dernière minute pour défiscaliser avant le 31 décembre.",
+      "text": "Chaque année, c'est la même course contre la montre.\n\nDe janvier à novembre, le PER n'existe pas.\nOn y pense vaguement, on se dit « je verrai en fin d'année ».\n\nEt puis arrive la dernière semaine de décembre.\nEntre la bûche et les restes de dinde, on se souvient soudain que pour réduire ses impôts de l'année, le versement doit être fait avant le 31.\n\nAlors on ouvre l'appli en panique.\nOn découvre les délais de traitement.\nOn découvre aussi que le 31 tombe juste après un week-end.\n\nEt on se promet que l'année prochaine, on versera tranquillement en septembre.\n\nOn le dit tous les ans.\n\nVous êtes plutôt versement régulier toute l'année ou sprint du 30 décembre ? ⏰",
+      "image": "carousels/linkedin/2026-12-19/0ec506756a.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Panik Kalm Panik",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "On est le 28 décembre et j'ai rien versé sur mon PER",
+          "Pas grave, il reste 3 jours",
+          "Le virement prend 3 jours ouvrés et il y a un week-end au milieu"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-19T06:14:30.610Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "08e8b49944",
       "createdAt": "2026-12-18T06:14:38.042Z",
       "origin": "auto",
@@ -2536,5 +2609,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-18T06:14:43.795Z"
+  "updatedAt": "2026-12-19T06:14:47.135Z"
 }
