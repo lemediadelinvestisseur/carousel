@@ -1,15 +1,15 @@
 {
   "network": "youtube",
-  "updatedAt": "2026-12-18T11:26:05.090Z",
+  "updatedAt": "2026-12-19T10:50:38.194Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-18T11:26:05.089Z",
+      "checkedAt": "2026-12-19T10:50:38.193Z",
       "ok": false,
       "pending": true,
       "error": "Ajoute les secrets YOUTUBE_CLIENT_ID et YOUTUBE_CLIENT_SECRET (voir README), puis touche « Vérifier »"
     },
     "21m2": {
-      "checkedAt": "2026-12-18T11:26:05.090Z",
+      "checkedAt": "2026-12-19T10:50:38.194Z",
       "ok": false,
       "pending": true,
       "error": "Ajoute les secrets YOUTUBE_CLIENT_ID et YOUTUBE_CLIENT_SECRET (voir README), puis touche « Vérifier »"
