@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "id": "893d47e600",
+      "createdAt": "2026-12-20T06:15:32.989Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'investisseur qui achète une action effondrée en mode Jean-Claude Dusse : sur un malentendu, ça peut marcher.",
+      "text": "Les Bronzés font du ski repassent à la télé. Et j'ai enfin trouvé le saint patron du stock-picking.\n\nL'action a perdu 80 %.\nL'entreprise brûle du cash.\nLe patron vient de démissionner.\n\nMais quelqu'un, quelque part, se dit :\n« À ce prix-là, c'est cadeau. »\n\nSpoiler : une action à -80 % peut encore perdre 80 %.\nC'est ce qu'on appelle rattraper un couteau qui tombe.\n\nParfois ça marche, et on en parle pendant 10 ans au réveillon.\nLe plus souvent, on n'en parle plus jamais.\n\nC'est quoi l'action « qui ne pouvait pas descendre plus bas » qui vous a donné tort ?",
+      "image": "carousels/linkedin/2026-12-20/893d47e600.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "Jean-Claude Dusse Michel Blanc Les Bronzés font du ski",
+        "caption": "L'investisseur qui achète une action à -80 % parce qu'elle « ne peut pas descendre plus bas »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-20T06:15:44.331Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "d64a95cfaf",
+      "createdAt": "2026-12-20T06:15:23.353Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Expliquer à la famille au réveillon que créer du contenu sur l'argent est un vrai métier.",
+      "text": "Dans 4 jours, la même conversation que chaque année.\n\n« Et toi, tu fais quoi en ce moment ? »\n« Je crée du contenu sur l'investissement et l'immobilier. »\n« Ah oui, sur YouTube… Mais c'est payé, ça ? »\n\nTu expliques les vidéos, les newsletters, les partenariats.\nTout le monde hoche la tête poliment.\n\nPuis la question tombe au moment du fromage :\n« Et sinon, tu cherches toujours un vrai boulot ? »\n\nMention spéciale à mamie, qui pense que je « travaille dans l'informatique ».\n\nPetit sondage pour les entrepreneurs, freelances et créateurs : quelle est la phrase qu'on va vous sortir au réveillon cette année ? 😅",
+      "image": "carousels/linkedin/2026-12-20/d64a95cfaf.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Je fais des vidéos sur l'argent et l'immo",
+          "Mais t'as un vrai travail à côté, hein ?",
+          "Un vrai travail, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-20T06:15:32.989Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8183f22f98",
+      "createdAt": "2026-12-20T06:15:17.987Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les Français adorent les soldes, sauf quand c'est la Bourse qui est en solde.",
+      "text": "Les soldes d'hiver arrivent dans quelques semaines. Et ça me fascine chaque année.\n\nUn pull à -30 % ? On pose une RTT, on se lève à 7h, on joue des coudes.\n\nLa Bourse à -30 % ? Là, c'est la panique.\n« C'est trop risqué. »\n« J'attends que ça se calme. »\n« Je rachèterai quand ça remontera. »\n\nBref, on veut acheter des actions… mais seulement quand elles sont chères.\n\nC'est sans doute le seul magasin du monde où les clients fuient dès qu'il y a une promo.\n\nToi, tu fais partie de ceux qui remplissent le panier quand ça baisse, ou de ceux qui ferment l'appli et attendent des jours meilleurs ?",
+      "image": "carousels/linkedin/2026-12-20/8183f22f98.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Drake Hotline Bling",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Acheter des actions 30 % moins chères",
+          "Faire 2 h de queue pour un pull à -30 %"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-20T06:15:23.353Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "22ad24f26e",
       "createdAt": "2026-12-19T06:14:38.143Z",
       "origin": "auto",
@@ -2609,5 +2682,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-19T06:14:47.135Z"
+  "updatedAt": "2026-12-20T06:15:44.332Z"
 }
