@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-15T02:47:59.336Z",
+  "generatedAt": "2026-12-21T16:17:35.398Z",
   "period": {
     "from": "2025-12-04",
     "to": "2026-12-03"
   },
   "summary": {
-    "generatedAt": "2026-12-15T02:46:37.328Z",
+    "generatedAt": "2026-12-21T16:16:11.225Z",
     "followers": 1308,
     "last30": {
-      "days": 19,
-      "impressions": 920629,
-      "engagements": 1456,
-      "newFollowers": 229
+      "days": 13,
+      "impressions": 916085,
+      "engagements": 1400,
+      "newFollowers": 204
     },
     "last90": {
-      "days": 79,
-      "impressions": 939882,
+      "days": 73,
+      "impressions": 939775,
       "engagements": 1683,
-      "newFollowers": 326
+      "newFollowers": 318
     },
     "posts": 67,
     "postsWithText": 67,
@@ -5134,8 +5134,64 @@
       }
     ]
   },
-  "analysis": null,
-  "analysisAt": null,
+  "analysis": {
+    "summary": "Compte de 1 308 abonnés dont la médiane est modeste (863 impressions, 13 engagements, 0,99 % de taux), mais qui vit de pics viraux très forts : 6 posts dépassent 47 000 impressions et 4 dépassent 145 000. La tendance est nettement à la hausse : 916 085 impressions sur les 30 derniers jours contre 939 775 sur 90 jours, soit presque toute la portée concentrée sur la fin novembre et le début décembre, avec 204 nouveaux abonnés sur 30 jours. Le compte fonctionne sur deux moteurs opposés. D'un côté, les décryptages d'actualité finance sur de grands noms (Anthropic, Buffett, LVMH, licornes, banques) apportent une portée énorme mais peu de réactions (0,06 à 0,22 %). De l'autre, les posts perso d'entrepreneur avec question finale font réagir (souvent 1,5 à 3,4 %) mais restent autour de 400 à 2 000 impressions. L'enquête sur les clubs d'investissement des jurés de QVEMA est le seul post qui cumule les deux : 148 453 impressions, 1 504 engagements et 1,01 % de taux.",
+    "what_works": [
+      "PORTÉE : l'actualité finance sur une star ou une grande marque, avec un angle tranché. Anthropic IPO « désillusion » : 363 906 impressions. Buffett et l'héritage : 272 984. Louis Vuitton « ce n'est pas un Arnault » : 197 264. Fonds d'Aschenbrenner à −65 % : 62 224. Licornes « 23 pas 40 » : 48 390. Banques traditionnelles : 47 525. Ces posts font 55 à 420 fois la médiane de 863.",
+      "Les posts viraux font gagner des abonnés malgré un taux faible : +27 abonnés pour Louis Vuitton, +21 pour Buffett, +8 pour Aschenbrenner. Les posts perso en apportent 0 à 2.",
+      "L'ENQUÊTE qui dénonce ce qu'on vend aux particuliers est le format le plus complet. Clubs d'investissement des jurés QVEMA : 148 453 impressions et 1,01 % de taux, soit 1 504 engagements (100 fois la médiane). Sa suite sur les coulisses de QVEMA : 4 141 impressions et 48 engagements (1,16 %).",
+      "L'histoire perso d'argent qui fait mal, avec un chiffre choc, élargit la portée. « Red flag ambulant », le refus bancaire : 8 863 impressions. « 99 % de mon patrimoine est en Bitcoin » : 6 908 impressions et 43 engagements. « Personne ne le voit… à côté d'un CDI » : 5 444 impressions et 52 engagements.",
+      "RÉACTION : les annonces et étapes perso font les meilleurs taux, mais sur une petite portée. Lancement de 21m2 : 4,48 %. « Passer à l'action » : 3,43 %. Conciergerie dans Ouest-France : 3,19 % et 57 engagements. Paris Creator Week depuis la Bretagne : 3,09 %. « 2025 ma meilleure année » : 2,93 %. Bilan SaaS « 71 inscrits, 4 payants » : 2,58 %. Tous restent entre 400 et 1 800 impressions.",
+      "La question finale aide à faire réagir. Les posts de janvier-février qui se terminent par « Question : … » tournent autour de 1,2 à 2,9 % de taux, au-dessus de la médiane de 0,99 %. Exemples : livres 2,67 %, recrutement 1,73 %, objectifs 2026 1,63 %, solitude 1,36 %.",
+      "Les mini-dialogues sur plusieurs années donnent une portée correcte sur des sujets pédagogiques. « 5 apéros. 2 potes » : 2 569 impressions, 3 fois la médiane. « 11 repas de Noël. 2 sœurs » : 1 792 impressions et 0,95 %.",
+      "Les posts longs (plus de 1 000 caractères) font mieux que les courts. Longs : 1 024 impressions et 1,2 % de taux médians (17 posts). Courts (moins de 400 caractères) : 736 impressions et 0,41 % (4 posts)."
+    ],
+    "what_to_avoid": [
+      "Reposter un sujet déjà traité quelques jours avant, sous un angle « récap » : ça s'effondre. Nvidia : 11 848 impressions au retour du PDG, puis 806 pour la chronologie sur 3 semaines. Licornes : 48 390 en avril, puis 1 337 en novembre. Anthropic avant l'IPO : 640 et 903, alors que la version « désillusion » après l'IPO a fait 363 906.",
+      "Les infos brèves sans prise de position ni angle humain. Duralex : 1 018 impressions et 0,29 %. LVMH, famille Arnault à 50 % : 510 et 0,39 %. Fondateurs d'Anthropic : 903 et 0,33 %. Marché immo et négociation : 232 et 0,43 %, publié 2 h avant le post viral sur Buffett.",
+      "Les posts « coulisses de ma chaîne YouTube » (stats, vues, revenus). Ils plafonnent autour de la médiane : 566, 612, 787, 825, 886, 1 303, 1 524 impressions. Même une perte de 100 000 € en Bitcoin racontée sous l'angle YouTube ne fait que 612 impressions et 0,16 %, contre 6 908 quand le sujet Bitcoin est raconté comme une leçon d'investissement.",
+      "Les simples posts de promo vidéo avec lien et peu de fond. F1 : 382 impressions. Formation QVEMA : 454. Rénovation : 316. Bilan immo 630 000 € : 474. Colocation avec hashtags : 376. Exception : quand le post contient déjà la révélation de l'enquête (Bourbon, refus bancaire).",
+      "Deux ou trois posts publiés le même soir, à quelques minutes d'écart, se cannibalisent. Le 8 février, 4 posts en 1 h : 2 294, 1 469, 486 et 863 impressions. Le 11 novembre : 1 337 et 544. Le 13 janvier : 851 et 404.",
+      "Ne pas juger un post viral sur son taux. À 0,13–0,22 %, les posts Anthropic, Buffett et LVMH sont pourtant ceux qui rapportent le plus d'engagements en valeur (360 à 467) et d'abonnés."
+    ],
+    "best_times": "Le moment de publication compte moins que le sujet : les pics viraux sont dus au contenu. Les deux plus gros posts publiés en journée l'ont été vers 13 h, le mercredi (Buffett, 272 984) et le dimanche (Bourbon, 148 453). Ce créneau de 13 h affiche une médiane de 148 453 impressions, mais sur seulement 3 posts. D'autres posts viraux sont partis tard le soir, entre 23 h et 1 h (Anthropic, Louis Vuitton, Aschenbrenner). Côté jours, samedi (1 518 impressions médianes, 8 posts), mercredi (1 337, 15 posts) et lundi (1 329, 6 posts) donnent la meilleure portée. Vendredi a le meilleur taux (1,93 %, 6 posts). Jeudi est le plus faible (615 impressions). Conseil : publier l'actualité chaude vers 12–14 h le jour même de l'info, et réserver le vendredi aux posts perso qui doivent faire réagir. Données faibles par créneau : à confirmer.",
+    "hook_patterns": [
+      "Le retournement après l'euphorie, avec une pique : « L'euphorie a duré 3 jours. La désillusion, elle, commence à peine. Courage à ceux qui ont acheté l'ATH. » (363 906 impressions)",
+      "Un fait surprenant sur un milliardaire ou une grande marque, en une phrase : « Warren Buffett ne laissera presque rien à ses enfants. » (272 984 impressions)",
+      "Une info people-business avec un twist en fin de phrase : « 🇫🇷 Louis Vuitton change de directeur général, et ce n'est pas un Arnault... » (197 264 impressions)",
+      "Le chiffre de chute brutal, avec un sujet incarné : « Son fonds d'investissement vient de perdre 65 % en un mois. » (62 224 impressions)",
+      "L'enquête nominative sur des personnalités : « J'ai enquêté sur les clubs d'investissement d'Anthony Bourbon, Eric Larchevêque, Jean-Pierre Nadir et Jonathan Anguelov. » (148 453 impressions, 1 504 engagements)",
+      "Le démenti chiffré d'une idée reçue : « Arrêtons de nous voiler la face. La France a 23 licornes. Pas 40. » (48 390 impressions)",
+      "La prédiction tranchée : « Les banques traditionnelles sont vouées à disparaître » (47 525 impressions)",
+      "La citation choc vécue : « « Vous êtes un red flag ambulant. » » (8 863 impressions)",
+      "L'aveu d'erreur avec un chiffre perso : « L'erreur que j'ai faite avec mes investissements : être all-in. » suivi de « 99 % de mon patrimoine est en Bitcoin » (6 908 impressions)"
+    ],
+    "writing_rules": [
+      "Commence par une seule phrase choc, de moins de 15 mots, qui contient soit un nom connu (Buffett, LVMH, Nvidia, Anthropic, une personnalité de la télé), soit un chiffre brutal (−65 %, 100 000 €, 23 pas 40). Va à la ligne juste après.",
+      "Pour aller chercher de la portée, traite une actualité finance ou business du jour sur une star ou une grande marque. Ne te contente pas de résumer : donne un angle inattendu (ce que personne n'a remarqué, l'ironie de la situation) et termine par ton avis personnel en une phrase tranchée (« Moi, je retiens une chose : … »).",
+      "Structure type d'un post d'actu : accroche, puis 2 à 3 lignes de contexte avec des chiffres précis, puis 2 à 4 puces (👉, 📍 ou →) avec les faits clés, puis ton avis, puis une phrase de chute ou une règle à retenir (ex : « Règle d'or : ne jamais acheter une IPO le premier jour »).",
+      "Vise entre 800 et 1 500 caractères. Évite les posts de moins de 400 caractères : ils ont le taux le plus bas (0,41 %).",
+      "Reste toi-même : un investisseur particulier qui parle cash, sans jargon, avec une pointe d'humour ou d'autodérision (ex : « Même si j'espère que je ne vais pas perdre 100 000 € tous les jours »). Explique tout terme technique en une demi-phrase.",
+      "Quand tu parles de ton argent (Bitcoin, crédits, appartements, revenus), présente-le comme une leçon d'investissement utile au lecteur. Ne le présente pas comme un bilan de ta chaîne YouTube ou de ta création de contenu.",
+      "Pour un post perso (étape, lancement, galère d'entrepreneur), termine par une question ouverte et précise, adressée à un profil de lecteur (« Si tu investis dans l'immobilier : … ? »). Si possible, propose des choix A/B/C.",
+      "Ne republie jamais un sujet déjà traité dans les 15 derniers jours, sauf s'il y a un vrai rebondissement à annoncer dans la première ligne.",
+      "Publie un seul post par jour, et jamais deux posts à moins de 4 heures d'écart.",
+      "Pour promouvoir une vidéo, donne la révélation principale de l'enquête dans le post lui-même (les chiffres clés, la conclusion), puis mets le lien. Ne fais jamais un simple teaser de 3 lignes suivi d'un lien.",
+      "Ajoute une image avec chaque post d'actualité : photo de la personne ou de la marque concernée, ou un visuel chiffré. Ne mets pas de hashtags.",
+      "Utilise le format dialogue sur plusieurs années (« Été 2021 / Julien : … / Moi : … ») pour expliquer un concept d'argent (attendre que les prix baissent, investir régulièrement). Termine par le calcul chiffré qui donne la leçon."
+    ],
+    "topics_to_test": [
+      "Les suites de l'IPO d'Anthropic et des autres grosses introductions en Bourse de l'IA : « 1 mois après, qui a gagné et qui a perdu ? », avec la règle « ne jamais acheter le premier jour ».",
+      "Héritage et fortune des milliardaires : ce que Bernard Arnault, Elon Musk ou les familles du CAC 40 prévoient pour leurs enfants (même ressort que Buffett).",
+      "Une nouvelle enquête nominative sur un produit vendu aux particuliers : formations de personnalités, SCPI, néobanques, crowdfunding type Duralex. Mettre les frais et le rendement réel dès le post.",
+      "Tes erreurs d'investisseur chiffrées, racontées comme une leçon : rééquilibrage après −100 000 € en Bitcoin, crédit à 4 %, refus bancaire n°2. Écarter l'angle « ma vidéo a fait X vues ».",
+      "La négociation immobilière (77 % des biens négociés) racontée avec un vrai cas vécu et une accroche choc. Le même sujet en version neutre n'a fait que 232 impressions.",
+      "Les dirigeants qui chutent ou reviennent (Nvidia, LVMH, fonds IA) : le format « portrait + chiffre de chute + ton avis » à publier le jour même de l'info."
+    ],
+    "confidence": "moyenne",
+    "model": "claude-opus-5-5"
+  },
+  "analysisAt": "2026-12-21T16:17:35.398Z",
   "examples": [
     {
       "text": "L'euphorie a duré 3 jours. La désillusion, elle, commence à peine. Courage à ceux qui ont acheté l'ATH.\n\nAnthropic a fait la plus grosse introduction en Bourse de l'histoire.\n\n📈 Prix d'introduction : 83 $\n🚀 Premier jour : ouverture à plus de 111 $ (+34 %)\n📉 4 séances plus tard : retour sous les 83 $\n\nJe suis sur les marchés depuis 2019 et j'ai rarement vu une IPO bien se passer pour ceux qui achètent dans l'euphorie.\n\nMême s'il faut avouer qu'Anthropic est arrivée sur le marché au pire moment..\n\nEt une fois de plus, ce sont les petits investisseurs qui sont entrés au plus haut, poussés par le FOMO, qui se retrouvent piégés.\n\nRègle d'or pour la prochaine fois : ne jamais acheter une IPO le premier jour.",
