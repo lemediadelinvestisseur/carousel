@@ -1,6 +1,81 @@
 {
   "posts": [
     {
+      "id": "f471c991a1",
+      "createdAt": "2026-12-21T06:14:44.564Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La résolution du Nouvel An de faire un budget, qui tient jusqu'à mi-janvier.",
+      "text": "Dans 10 jours, des millions de Français vont ouvrir un tableur.\n\nLe 1er janvier, c'est l'euphorie.\nOnglets par catégorie. Couleurs. Formules. On se sent déjà rentier.\n\nLe 5 janvier, on oublie de noter un café.\nLe 9, on « regroupera tout ce week-end ».\nLe 15, le fichier « Budget_2027_FINAL_v3.xlsx » rejoint ceux de 2025 et 2026.\n\nLe problème, c'est rarement la motivation.\nC'est de vouloir tout suivre à l'euro près.\n\nCeux qui tiennent sur la durée ont souvent un système ultra simple, voire automatique.\n\nVous, votre budget de l'an dernier a tenu jusqu'à quand ?",
+      "image": "carousels/linkedin/2026-12-21/f471c991a1.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gru's Plan",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Janvier : je fais un budget",
+          "Je note chaque dépense dans Excel",
+          "15 janvier : tableur abandonné",
+          "15 janvier : tableur abandonné"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-21T06:14:47.636Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "5dde7bba80",
+      "createdAt": "2026-12-21T06:14:33.939Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'appli de la banque traditionnelle, aussi moderne qu'un Minitel dès qu'on veut relever son plafond de virement.",
+      "text": "On est fin 2026, et certaines banques vivent encore en 1987.\n\nTu veux virer de l'argent vers ton courtier ?\nPlafond atteint.\n\nTu veux le relever ?\n« Contactez votre conseiller. »\n\nLe conseiller ?\nEn congé jusqu'au 5 janvier.\n\nL'agence ?\nOuverte le mardi et le jeudi, de 9h à 12h, sauf pendant les vacances.\n\nPendant ce temps, on peut commander un canapé à 2h du matin en trois clics.\n\nC'est quoi la démarche bancaire la plus absurde que vous ayez vécue ?",
+      "image": "carousels/linkedin/2026-12-21/5dde7bba80.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "Minitel France Telecom vintage terminal",
+        "caption": "L'appli de la banque traditionnelle quand tu veux relever ton plafond de virement",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-21T06:14:44.564Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "e58d73ab1d",
+      "createdAt": "2026-12-21T06:14:24.062Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La courbe de Gauss de l'investisseur : le débutant et l'expert font la même chose (ETF Monde chaque mois), seul celui du milieu s'épuise avec options, altcoins et analyse technique.",
+      "text": "Il faut parfois des années pour revenir au point de départ.\n\nAu début, on ne sait rien. Alors on fait simple : un ETF Monde, un peu chaque mois, et on oublie.\n\nPuis on découvre YouTube.\nLes figures en tête d'épaule. Les options. Le token qui va faire x100. Les 12 newsletters à lire avant le café.\n\nEt après quelques années à tout essayer, beaucoup finissent par revenir… au même ETF Monde, un peu chaque mois.\n\nLa seule différence entre le débutant et le vétéran ?\nLe vétéran sait pourquoi il fait simple.\n\nVous êtes à quel endroit de la courbe, en ce moment ? 😅",
+      "image": "carousels/linkedin/2026-12-21/e58d73ab1d.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Bell Curve",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "ETF Monde tous les mois",
+          "Analyse technique, options, altcoins, 12 newsletters",
+          "ETF Monde tous les mois"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-21T06:14:33.939Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "893d47e600",
       "createdAt": "2026-12-20T06:15:32.989Z",
       "origin": "auto",
@@ -2682,5 +2757,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-20T06:15:44.332Z"
+  "updatedAt": "2026-12-21T06:14:47.636Z"
 }
