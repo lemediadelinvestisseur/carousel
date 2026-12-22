@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "c3d02ef5fb",
+      "createdAt": "2026-12-22T06:15:08.425Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La revente des cadeaux de Noël sur Vinted vue comme un marché financier : offre qui explose, vendeurs paniqués, prix qui chutent.",
+      "text": "Dans 3 jours, des milliers de pulls de Noël vont changer de propriétaire.\n\nLe 25 au soir, Vinted et Leboncoin deviennent la bourse d'échange la plus animée de France.\n\nEt ce marché a ses propres règles :\n\n📍 l'offre explose d'un coup (parfums, pulls, coffrets de bougies)\n📍 les vendeurs sont pressés\n📍 les prix baissent très vite\n\nBref, une introduction en Bourse ratée, version cadeau.\n\nLes vendeurs malins attendent janvier, quand l'offre se calme. Les autres bradent le pull de tata à 8 € le soir même, entre la bûche et le fromage.\n\nMoi, je retiens une chose : même pour un pull moche, vendre dans la panique, c'est rarement une bonne affaire.\n\nQuestion sérieuse : tu revends tes cadeaux…\nA) le 25 au soir\nB) en janvier, au calme\nC) jamais, par respect pour tata 🎄",
+      "image": "carousels/linkedin/2026-12-22/c3d02ef5fb.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "man wearing ugly christmas sweater forced fake smile",
+        "caption": "Moi qui remercie tata pour le pull de Noël alors que l'annonce Vinted est déjà en brouillon",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-22T06:15:14.366Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "c069c8c0ad",
+      "createdAt": "2026-12-22T06:15:07.563Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le pote qui attend le krach depuis des années pour commencer à investir, raconté en dialogue sur plusieurs Noëls avec le calcul de ce que l'attente lui a coûté.",
+      "text": "« J'attends que ça baisse. » La phrase la plus chère de la Bourse.\n\nNoël 2019\nJulien : J'investirai quand ça baissera.\nMoi : Et si ça ne baisse pas ?\n\nNoël 2022\nJulien : Là ça baisse, mais ça va baisser encore plus. J'attends.\n\nNoël 2026\nJulien : Bon, là c'est trop haut. J'attends le krach.\n\nLe calcul, avec une hypothèse de 7 % par an (purement illustrative) :\n\n→ 200 € investis chaque mois depuis début 2020 = 16 800 € versés\n→ valeur estimée aujourd'hui : environ 21 600 €\n→ Julien, lui, a toujours ses 16 800 € sur son compte courant. Moins l'inflation.\n\nLe krach finira peut-être par arriver. Mais il faudrait qu'il soit énorme pour effacer 7 ans d'avance.\n\nRègle à retenir : le temps passé sur le marché bat presque toujours le timing du marché.\n\nToi, tu as un Julien dans ta famille… ou c'est toi le Julien ?",
+      "image": "carousels/linkedin/2026-12-22/c069c8c0ad.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Moi qui attends le fameux krach pour enfin commencer à investir",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-22T06:15:08.425Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "e109a06e99",
+      "createdAt": "2026-12-22T06:14:56.924Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le bilan de fin d'année : on a quitté son ETF Monde pour faire du stock picking, et on accuse les marchés quand le résultat n'est pas là.",
+      "text": "Le bilan annuel du portefeuille, c'est le moment le plus honnête de l'année.\n\nOu le plus douloureux.\n\nChaque fin décembre, beaucoup d'investisseurs font le même calcul :\n\n👉 ce que leur portefeuille a réellement fait\n👉 ce qu'un simple ETF Monde (un fonds qui achète d'un coup des centaines de grandes entreprises du monde entier) aurait fait sans eux\n\nEt très souvent, l'ETF gagne. Sans analyse, sans nuits blanches, sans « pépite » dénichée sur un forum à 1h du matin.\n\nLe plus drôle ? On ne se dit jamais « j'ai mal choisi ».\nOn dit « le marché était irrationnel cette année ».\n\nMoi, je retiens une chose : battre le marché, c'est un sport. Le suivre, c'est une stratégie.\n\nQuestion pour ceux qui font leur bilan cette semaine :\nA) j'ai battu l'ETF Monde\nB) j'ai fait à peu près pareil\nC) je préfère ne pas regarder 🙈",
+      "image": "carousels/linkedin/2026-12-22/e109a06e99.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Bike Fall",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Moi en janvier : un ETF Monde, rien à faire",
+          "Moi en mars : « je vais choisir mes actions moi-même »",
+          "Moi en décembre : « année compliquée sur les marchés »"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-22T06:15:07.563Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "f471c991a1",
       "createdAt": "2026-12-21T06:14:44.564Z",
       "origin": "auto",
@@ -2757,5 +2827,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-21T06:14:47.636Z"
+  "updatedAt": "2026-12-22T06:15:14.367Z"
 }
