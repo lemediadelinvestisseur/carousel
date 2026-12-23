@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "673f2c9b72",
+      "createdAt": "2026-12-23T06:15:00.615Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le rendez-vous crédit immo où le banquier épluche les relevés et transforme chaque commande Uber Eats en red flag.",
+      "text": "« Je vois 4 commandes Uber Eats en mars. » Bienvenue dans un rendez-vous crédit immo.\n\nTu arrives avec ton CDI, ton apport et ton plus beau sourire.\n\nLui arrive avec tes 3 derniers relevés de compte. Et un surligneur.\n\nCe qu'il regarde vraiment :\n→ ton taux d'endettement, plafonné à 35 % de tes revenus\n→ ton « reste à vivre », ce qu'il te reste une fois les mensualités payées\n→ les découverts, même de 20 € pendant 2 jours\n→ les paris sportifs et virements vers des plateformes crypto\n\nLe burger du vendredi soir ne va pas faire capoter ton dossier. Mais on a tous ressenti ce petit moment de honte quand il fait défiler les lignes en silence.\n\nRègle d'or : 3 mois avant de demander un crédit, ton compte doit ressembler à celui d'un moine.\n\nSi tu as déjà fait un crédit immo : le banquier a tiqué sur quoi ?\nA) un découvert\nB) les livraisons de repas\nC) un virement crypto",
+      "image": "carousels/linkedin/2026-12-23/673f2c9b72.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Is This A Pigeon",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le banquier",
+          "Une commande Uber Eats à 14 €",
+          "Est-ce une gestion à risque ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-23T06:15:06.827Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8822968bfa",
+      "createdAt": "2026-12-23T06:14:51.753Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les SCPI vendues comme « la pierre sans les soucis », jusqu'au moment où on veut revendre ses parts.",
+      "text": "« La pierre-papier, c'est sans risque. » Demande aux porteurs de SCPI depuis 2023.\n\nUne SCPI, c'est une société qui achète des bureaux ou des commerces et te reverse une partie des loyers. Sur le papier : de l'immobilier sans locataire qui appelle le dimanche.\n\nSauf que :\n→ les frais d'entrée tournent souvent autour de 10 %, perdus dès le premier jour\n→ avec la hausse des taux, plusieurs SCPI ont baissé le prix de leurs parts, parfois de 20 à 40 %\n→ pour revendre, il faut un acheteur… et des milliards d'euros de parts ont attendu en file d'attente\n\nMoi, je retiens une chose : un placement « sans souci » cache souvent un souci que personne ne t'a expliqué à la signature.\n\nSi tu as des SCPI : ton conseiller t'avait parlé de la revente avant que tu signes ?",
+      "image": "carousels/linkedin/2026-12-23/8822968bfa.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "J'ai mis mon épargne en SCPI, zéro souci",
+          "Et tu peux revendre quand tu veux, hein ?",
+          "…Hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-23T06:15:00.615Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8d67c2a7ee",
+      "createdAt": "2026-12-23T06:14:43.380Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Père Noël vu comme le seul vrai adepte du FIRE : une nuit de travail par an, zéro loyer, propriétaire de son usine.",
+      "text": "Le Père Noël bosse 1 nuit par an. Et dès le 26, il est en vacances.\n\nC'est le rêve du mouvement FIRE (devenir indépendant financièrement pour arrêter de travailler tôt).\n\nSauf que lui a triché :\n→ pas de loyer, il est logé au pôle Nord\n→ pas de crédit, il est propriétaire de son usine\n→ un traîneau qui roule sans carburant\n\nPour nous, c'est un peu plus long. La fameuse règle des 4 % dit qu'il faut mettre de côté environ 25 fois ses dépenses annuelles.\n\nPour vivre avec 2 000 € par mois : 24 000 € × 25 = 600 000 €.\n\nMoi, je retiens une chose : le FIRE, c'est d'abord une histoire de dépenses, pas de revenus. Le Père Noël l'a compris avant tout le monde 🎅\n\nQuestion : ton objectif, c'est plutôt…\nA) arrêter de bosser à 45 ans\nB) juste pouvoir dire non à un job qui te plaît pas\nC) bosser une nuit par an, comme lui ?",
+      "image": "carousels/linkedin/2026-12-23/8d67c2a7ee.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "Santa Claus relaxing on a beach with sunglasses and cocktail",
+        "caption": "Le Père Noël le 26 décembre : une nuit de boulot par an, zéro loyer, propriétaire de son usine. Le vrai FIRE.",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-23T06:14:51.753Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "c3d02ef5fb",
       "createdAt": "2026-12-22T06:15:08.425Z",
       "origin": "auto",
@@ -2827,5 +2901,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-22T06:15:14.367Z"
+  "updatedAt": "2026-12-23T06:15:06.828Z"
 }
