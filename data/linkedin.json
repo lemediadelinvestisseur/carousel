@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "f4034b5117",
+      "createdAt": "2026-12-24T06:14:46.523Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le propriétaire qui loue en forfait « charges comprises » et découvre son locataire version Clark Griswold en décembre.",
+      "text": "25 000 ampoules. Et c'est le propriétaire qui paie l'électricité.\n\nClark Griswold, le père du film Le sapin a les boules, a un fan club secret : les locataires en forfait de charges.\n\nLe principe est simple : le locataire paie un montant fixe chaque mois, qu'il consomme peu ou beaucoup. Sur le papier, c'est pratique pour tout le monde.\n\n→ En juin, le proprio est ravi\n→ En décembre, le compteur Linky fait des heures sup\n→ En janvier, le proprio relit son bail avec une attention nouvelle\n\nEt non, on ne peut pas réclamer un supplément parce qu'un renne lumineux est apparu sur le balcon. Un forfait, c'est un forfait.\n\nMoi, je retiens une chose : en location, tout ce que tu n'as pas chiffré dans le bail finira par te coûter quelque chose.\n\nSi tu loues en meublé ou en coloc, tu fais comment ?\nA. Charges au réel\nB. Forfait\nC. Forfait, et je prie chaque décembre 🎄",
+      "image": "carousels/linkedin/2026-12-24/f4034b5117.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "National Lampoon's Christmas Vacation Griswold house covered in Christmas lights",
+        "caption": "Mon locataire en coloc « toutes charges comprises » quand arrive le mois de décembre",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-24T06:14:55.507Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "5c497b8dcb",
+      "createdAt": "2026-12-24T06:14:38.086Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La donation de 100 000 € sans impôt présentée comme une offre de Noël irrésistible faite à ses parents.",
+      "text": "100 000 €. C'est ce qu'un parent peut donner à chaque enfant sans payer un centime d'impôt.\n\nEt beaucoup de familles le découvrent bien trop tard.\n\nEn France, chaque parent a droit à un abattement (une part exonérée de droits) de 100 000 € par enfant, qui se recharge tous les 15 ans.\n\n📍 Deux parents, un enfant : jusqu'à 200 000 € sans droits de donation\n📍 Le compteur repart à zéro tous les 15 ans\n📍 Au-delà, les droits démarrent à 5 % puis grimpent vite\n\nBon, ce n'est pas une lettre au Père Noël. Il faut déjà avoir les 100 000 €. Et des parents d'accord pour signer.\n\nMais c'est fou le nombre de familles qui ne parlent de transmission qu'au moment de la succession, alors que le temps était justement leur meilleur allié.\n\nRègle d'or : en transmission, plus on s'y prend tôt, plus le compteur a le temps de se recharger.\n\nQuestion : dans ta famille, l'argent au réveillon, c'est :\nA. Un sujet normal\nB. Plus tabou que la politique\nC. On en parlera « plus tard »",
+      "image": "carousels/linkedin/2026-12-24/5c497b8dcb.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Trade Offer",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Offre de Noël à mes parents",
+          "Je reçois : 100 000 € sans impôt",
+          "Vous recevez : un appel chaque dimanche"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-24T06:14:46.523Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "03d0d87f55",
+      "createdAt": "2026-12-24T06:14:36.997Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le billet de 20 € de Mamie à Noël, jamais revalorisé depuis 20 ans : la leçon d'inflation la plus tendre de France.",
+      "text": "Mamie donne 20 € à Noël. Le même montant depuis 2005.\n\nSauf qu'entre-temps, les prix ont pris environ 35 % en France.\n\n👉 20 € de 2005, c'est à peu près 27 € aujourd'hui\n👉 Le billet de cette année vaut donc environ 15 € de 2005\n👉 Mamie nous a fait une baisse de salaire, en toute discrétion\n\nÉvidemment, personne n'ira réclamer une revalorisation entre la dinde et la bûche. On dira merci. On fera un bisou.\n\nMais c'est la leçon la plus simple sur l'inflation : un montant qui ne bouge pas, c'est un montant qui fond. Pour l'enveloppe de Mamie comme pour l'argent qui dort sur un compte courant.\n\nMoi, je retiens une chose : l'inflation ne fait jamais de bruit, mais elle n'oublie personne.\n\nQuestion : chez toi, l'enveloppe de Noël a suivi l'inflation ?\nA. Oui, Mamie est indexée\nB. Toujours le même billet\nC. Remplacée par une carte cadeau 🎁",
+      "image": "carousels/linkedin/2026-12-24/03d0d87f55.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Moi, depuis 2005, à attendre que Mamie indexe le billet de 20 € de Noël sur l'inflation",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-24T06:14:38.085Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "673f2c9b72",
       "createdAt": "2026-12-23T06:15:00.615Z",
       "origin": "auto",
@@ -2901,5 +2971,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-23T06:15:06.828Z"
+  "updatedAt": "2026-12-24T06:14:55.507Z"
 }
