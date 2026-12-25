@@ -1,6 +1,77 @@
 {
   "posts": [
     {
+      "id": "66c19a1278",
+      "createdAt": "2026-12-25T06:18:06.520Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le tonton qui annonce l'explosion de la bulle Bitcoin au dessert, face à quelqu'un qui a 99 % de son patrimoine dedans : la leçon de l'all-in.",
+      "text": "99 % de mon patrimoine est en Bitcoin. Et tonton vient de dire « bulle ».\n\nLe dessert, c'est toujours le moment des grandes prédictions.\nChaque année, quelqu'un annonce la fin du Bitcoin entre la bûche et le café.\n\nLe pire ? Sur un point, je ne peux pas totalement lui donner tort : être all-in sur un seul actif, c'est une erreur. La mienne.\n\nCe que ça m'a appris :\n→ quand tout est sur un seul actif, chaque repas de famille devient un stress test\n→ un actif qui peut faire +100 % peut aussi faire -70 %, et on vit les deux\n→ diversifier, ce n'est pas forcément gagner plus, c'est dormir mieux (et digérer la dinde)\n\nMoi, je retiens une chose : on peut croire à fond à un actif sans tout miser dessus.\n\nQuestion pour ceux qui ont de la crypto : au réveillon, tu A) défends, B) changes de sujet, C) fais la tête du singe ? 🙈",
+      "image": "carousels/linkedin/2026-12-25/66c19a1278.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Monkey Puppet",
+        "image_query": null,
+        "caption": "Quand tonton annonce au dessert que « le Bitcoin, c'est une bulle qui va exploser » et que 99 % de ton patrimoine est dedans",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-25T06:18:07.524Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8c109688a0",
+      "createdAt": "2026-12-25T06:18:00.858Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le repas de Noël en doudoune dans un logement classé G, prétexte pour rappeler le calendrier d'interdiction de location des passoires thermiques.",
+      "text": "14 °C dans le salon le soir du réveillon.\n\nLe repas de Noël dans un logement classé G a un charme particulier.\nOn garde l'écharpe pour la dinde. Les enfants ouvrent leurs cadeaux en doudoune. Le radiateur grille-pain tourne à fond, et le compteur aussi.\n\nPetit rappel pour ceux qui achètent pour louer :\n📍 Classé G : interdit pour les nouveaux baux depuis 2025\n📍 Classé F : même sort prévu en 2028\n📍 Classé E : en 2034\n\nLe DPE, c'est la note énergétique de A à G affichée sur chaque annonce.\nEt c'est devenu le vrai prix caché d'un bien. Une « affaire » classée G, c'est souvent un chantier d'isolation qui attend son chèque.\n\nMoi, je retiens une chose : en immobilier, une passoire pas chère reste rarement pas chère très longtemps.\n\nSi tu investis dans l'immobilier : A) tu fuis les F et G, B) tu les cherches pour négocier, C) tu découvres le sujet maintenant ?",
+      "image": "carousels/linkedin/2026-12-25/8c109688a0.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "family christmas dinner wearing winter coats and scarves indoors cold house",
+        "caption": "Noël chez le cousin qui a acheté un « appartement plein de charme » classé G",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-25T06:18:06.519Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "8843e4c34e",
+      "createdAt": "2026-12-25T06:17:54.609Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le plan du budget cadeaux de Noël qui explose à cause des promos du Black Friday : une réduction n'est pas une économie.",
+      "text": "Budget cadeaux : 300 €. Total réel : on ne dira pas.\n\nChaque année, c'est le même plan.\n\nEn novembre, on se promet d'être raisonnable.\nAu Black Friday, on se dit qu'acheter en avance, c'est malin.\nPuis les -40 % nous font perdre toute notion de calcul.\n\nRésultat le 25 décembre :\n👉 3 cadeaux « au cas où » pour des gens qu'on ne verra peut-être pas\n👉 un cadeau pour soi, « parce que c'était vraiment une bonne affaire »\n👉 un compte en banque qui attend janvier avec angoisse\n\nLe piège est simple : une réduction n'est une économie que si on avait déjà prévu d'acheter le produit.\nSinon, c'est juste une dépense avec une étiquette rouge.\n\nMoi, je retiens une chose : le meilleur rendement de décembre, c'est l'achat qu'on n'a pas fait.\n\nQuestion : cette année, ton budget cadeaux a fini A) pile dans les clous, B) à +50 %, C) on ne regarde pas le compte avant janvier ?",
+      "image": "carousels/linkedin/2026-12-25/8843e4c34e.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gru's Plan",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Budget cadeaux : 300 € max",
+          "Tout acheter au Black Friday",
+          "Économiser 40 % sur chaque cadeau",
+          "Avoir acheté 3 fois plus de cadeaux"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-25T06:18:00.857Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "f4034b5117",
       "createdAt": "2026-12-24T06:14:46.523Z",
       "origin": "auto",
@@ -2971,5 +3042,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-24T06:14:55.507Z"
+  "updatedAt": "2026-12-25T06:18:07.525Z"
 }
