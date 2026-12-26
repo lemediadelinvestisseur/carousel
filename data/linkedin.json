@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "id": "52aa3d413d",
+      "createdAt": "2026-12-26T06:14:49.920Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'investisseur qui achète un appartement ancien « à rafraîchir », prend le devis le moins cher sans marge, et fait semblant d'être surpris quand la facture explose.",
+      "text": "Le devis dit 30 000 €. Le chantier, lui, n'a jamais lu le devis.\n\nC'est le grand classique de l'immobilier ancien.\nOn achète « avec quelques travaux à prévoir ».\nOn prend le devis le moins cher, évidemment.\nEt on ne garde aucune marge dans le plan de financement.\n\nPuis on ouvre les murs :\n→ L'électricité date d'une autre époque\n→ Le plancher n'est pas droit, les murs non plus\n→ L'artisan disparaît trois semaines « pour un autre chantier »\n\nRésultat : facture qui gonfle, crédit trop juste, et premiers loyers qui arrivent des mois plus tard que prévu.\n\nCe que font presque tous les investisseurs expérimentés : garder 15 à 20 % de marge sur le budget travaux, et ne jamais caler le planning au jour près.\n\nRègle d'or : dans l'ancien, le devis est une estimation, pas une promesse.\n\nQuestion pour ceux qui ont déjà rénové : ton dépassement, c'était\nA. Moins de 10 %\nB. Entre 10 et 30 %\nC. Je préfère ne pas en parler",
+      "image": "carousels/linkedin/2026-12-26/52aa3d413d.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Surprised Pikachu",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "J'achète un appart ancien « à rafraîchir »",
+          "Je prends le devis le moins cher, zéro marge",
+          "Facture finale : +40 % et 4 mois de retard"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-26T06:14:55.074Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "775e65bc31",
+      "createdAt": "2026-12-26T06:14:44.178Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La semaine entre Noël et le Nouvel An, les salariés profitent de leurs congés payés pendant que l'entrepreneur découvre que le concept existe.",
+      "text": "5 semaines de congés payés par an. Pour un entrepreneur, c'est de la science-fiction.\n\nCette semaine entre Noël et le Nouvel An, c'est le grand écart.\nD'un côté, les salariés en mode plaid, chocolats et message d'absence.\nDe l'autre, l'entrepreneur qui « fait une pause »… avec l'ordi sur les genoux.\n\nParce qu'à son compte :\n→ Pas de travail = pas de chiffre d'affaires\n→ Les vacances, c'est toi qui te les paies\n→ Et même en off, le cerveau continue de tourner sur le projet\n\nAttention, je ne me plains pas. On a choisi cette vie, avec la liberté qui va avec.\nMais le jour où tu calcules ton vrai taux horaire en comptant les vacances non payées, tu rigoles un peu moins. 😅\n\nQuestion pour les indépendants : cette semaine, tu es plutôt\nA. Vraiment off\nB. Off « mais je jette un œil aux mails »\nC. Plus productif que jamais, parce que tout le monde est parti",
+      "image": "carousels/linkedin/2026-12-26/775e65bc31.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "You Guys are Getting Paid",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Les salariés qui parlent de leurs congés payés",
+          "Entrepreneur : vous êtes payés en vacances ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-26T06:14:49.920Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "61a0d2162c",
+      "createdAt": "2026-12-26T06:14:35.239Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Fin décembre, les grandes banques publient leurs prévisions boursières pour 2027 comme des voyantes, alors que personne ne se souvient de celles de l'an dernier.",
+      "text": "Goldman Sachs, JP Morgan, BNP : fin décembre, tout le monde sort sa boule de cristal.\n\nC'est la saison des prévisions 2027.\nObjectif du CAC 40, du S&P 500, du Bitcoin… au point près.\n\nCe que personne ne rappelle :\n→ Les prévisions de l'an dernier, on les a déjà toutes oubliées\n→ Presque personne n'avait vu venir les grosses chutes (2008, le Covid, 2022)\n→ Et quand la prévision se plante, on en publie une nouvelle en juin\n\nLe pire, c'est qu'on les lit quand même. Moi le premier.\n\nMoi, je retiens une chose : personne ne sait ce que fera la Bourse l'an prochain. Ni les banques, ni ton beau-frère, ni moi.\n\nLa seule méthode qui ne dépend d'aucune prévision, c'est d'investir régulièrement, sans chercher le bon moment.\n\nQuestion : tu lis encore les prévisions de fin d'année ?\nA. Oui, pour rigoler\nB. Oui, et j'y crois un peu\nC. Jamais",
+      "image": "carousels/linkedin/2026-12-26/61a0d2162c.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "fortune teller crystal ball close up",
+        "caption": "Les grandes banques en train de calculer où sera le CAC 40 le 31 décembre 2027",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-26T06:14:44.178Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "66c19a1278",
       "createdAt": "2026-12-25T06:18:06.520Z",
       "origin": "auto",
@@ -3042,5 +3115,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-25T06:18:07.525Z"
+  "updatedAt": "2026-12-26T06:14:55.074Z"
 }
