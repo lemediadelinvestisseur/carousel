@@ -1,9 +1,9 @@
 {
   "network": "facebook",
-  "updatedAt": "2026-12-25T12:20:15.430Z",
+  "updatedAt": "2026-12-26T11:45:19.585Z",
   "accounts": {
     "investisseur": {
-      "checkedAt": "2026-12-25T12:20:15.178Z",
+      "checkedAt": "2026-12-26T11:45:19.461Z",
       "profile": {
         "id": "1428714516991726",
         "name": "Le média de l'investisseur",
@@ -58,7 +58,7 @@
       "error": "Meta 400 OAuthException (code 190/460) : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     },
     "21m2": {
-      "checkedAt": "2026-12-25T12:20:15.309Z",
+      "checkedAt": "2026-12-26T11:45:19.523Z",
       "profile": {
         "id": "1430519546815801",
         "name": "21m2",
