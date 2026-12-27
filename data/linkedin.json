@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "a7a98227e1",
+      "createdAt": "2026-12-27T06:15:02.477Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Comprendre les frais de son assurance vie, aussi simple que monter un meuble IKEA sans la notice.",
+      "text": "Ton assurance vie peut te coûter plus cher que ton abonnement Netflix.\n\nLe problème, ce n'est pas qu'il y ait des frais. C'est qu'ils sont empilés sur 4 étages.\n\n👉 Frais sur versement : jusqu'à 3 à 5 % prélevés à chaque dépôt sur certains contrats de banque\n👉 Frais de gestion du contrat : souvent 0,5 à 1 % par an\n👉 Frais des fonds eux-mêmes : parfois 1,5 à 2 % par an, invisibles car déduits de la performance\n👉 Frais d'arbitrage quand tu changes de support\n\nSur 20 ans, l'écart entre un contrat chargé et un contrat à frais réduits peut se compter en milliers, voire dizaines de milliers d'euros.\n\nMoi, je retiens une chose : un contrat qui n'affiche pas clairement ses frais totaux n'est pas compliqué par hasard.\n\nQuestion : tu connais le total exact des frais de ton contrat, ou tu préfères ne pas savoir ? 🙈",
+      "image": "carousels/linkedin/2026-12-27/a7a98227e1.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "confused man reading IKEA assembly instructions surrounded by furniture parts",
+        "caption": "Quand tu essaies de comprendre combien te coûte vraiment ton assurance vie",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-27T06:15:09.575Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "a66d5c3618",
+      "createdAt": "2026-12-27T06:15:01.503Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le primo-accédant qui croit que le compromis est la ligne d'arrivée et découvre les 3 mois d'attente avant l'acte chez le notaire.",
+      "text": "3 mois. C'est le délai « normal » entre le compromis et la signature chez le notaire.\n\nQuand on achète pour la première fois, on croit que le compromis, c'est la ligne d'arrivée.\nEn réalité, c'est l'entrée d'une longue salle d'attente.\n\n📍 10 jours de rétractation pour l'acheteur\n📍 Jusqu'à 2 mois pour que la mairie décide si elle préempte (rachète le bien à ta place)\n📍 Plusieurs semaines pour obtenir l'offre de prêt, puis 10 jours de réflexion obligatoires avant de l'accepter\n📍 Les documents de copropriété et d'urbanisme qui arrivent au compte-gouttes\n\nEt pendant ce temps, tu fais déjà des plans de cuisine sur Pinterest.\n\nRègle d'or : ne pose jamais ton préavis de location avant d'avoir une date de signature ferme.\n\nSi tu as déjà acheté, ton délai compromis-acte, c'était :\nA. Moins de 3 mois\nB. Pile 3 mois\nC. Plus, et le notaire me tutoie désormais",
+      "image": "carousels/linkedin/2026-12-27/a66d5c3618.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Moi qui attends que le notaire me donne enfin une date de signature pour l'acte de vente",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-27T06:15:02.477Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "11338165ad",
+      "createdAt": "2026-12-27T06:14:51.490Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le débat acheter ou louer qui enflamme chaque repas de famille, et la vérité moins tranchée que les deux camps.",
+      "text": "Acheter ou louer : le débat qui plombe un repas de famille en 30 secondes.\n\nD'un côté, tonton : « Un loyer, c'est de l'argent jeté par la fenêtre. »\nDe l'autre, le cousin : « Un crédit sur 25 ans, c'est une prison avec cuisine équipée. »\n\nLa vérité est moins sexy :\n\n👉 Un propriétaire aussi « jette » de l'argent : intérêts du crédit, frais de notaire, taxe foncière, travaux.\n👉 Un locataire ne s'enrichit que s'il investit vraiment la différence. Tous les mois. Sans la dépenser.\n👉 Et tout dépend de la ville, du prix au m² et du temps qu'on garde le logement.\n\nMoi, je retiens une chose : acheter sa résidence principale, c'est d'abord un choix de vie. Le calcul vient après.\n\nQuestion pour toi :\nA. Propriétaire et fier de l'être\nB. Locataire qui investit à côté\nC. Locataire qui investira « l'année prochaine »",
+      "image": "carousels/linkedin/2026-12-27/11338165ad.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Two Buttons",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "« Un loyer, c'est de l'argent jeté »",
+          "« Un crédit, c'est 25 ans de prison »",
+          "Moi au repas de famille"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-27T06:15:01.503Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "52aa3d413d",
       "createdAt": "2026-12-26T06:14:49.920Z",
       "origin": "auto",
@@ -3115,5 +3185,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-26T06:14:55.074Z"
+  "updatedAt": "2026-12-27T06:15:09.575Z"
 }
