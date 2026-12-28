@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "2198e33523",
+      "createdAt": "2026-12-28T06:14:55.409Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le LMNP présenté comme « zéro impôt » par l'investisseur, jusqu'à ce qu'on lui rappelle que les amortissements sont réintégrés dans la plus-value à la revente depuis 2025.",
+      "text": "Le LMNP, « zéro impôt ». Jusqu'au jour où tu revends.\n\nLe LMNP, c'est la location meublée pour les particuliers.\nSon super-pouvoir : l'amortissement, qui permet de déduire chaque année une partie du prix du bien comme une charge.\nRésultat : souvent zéro impôt sur les loyers pendant des années.\n\nSauf que depuis la loi de finances 2025 :\n→ Les amortissements déduits sont réintégrés dans le calcul de la plus-value à la revente\n→ Exemple simplifié : acheté 200 000 €, revendu 220 000 €, 60 000 € amortis\n→ Plus-value imposable : 80 000 € au lieu de 20 000 € (avant abattements pour durée de détention)\n\nLe LMNP n'est pas devenu nul pour autant.\nMais « zéro impôt » voulait surtout dire « impôt plus tard ».\n\nMoi, je retiens une chose : en immobilier, on fait toujours le calcul jusqu'à la revente, pas juste jusqu'au premier loyer.\n\nSi tu es en LMNP : tu comptes\nA) garder le bien plus de 22 ans\nB) revendre quand même\nC) découvrir le sujet en lisant ce post ?",
+      "image": "carousels/linkedin/2026-12-28/2198e33523.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le LMNP, c'est zéro impôt sur mes loyers",
+          "Et zéro impôt à la revente aussi, hein ?",
+          "Et zéro impôt à la revente aussi, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-28T06:15:02.630Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "211cd593a9",
+      "createdAt": "2026-12-28T06:14:46.615Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "L'assemblée générale de copropriété : des heures à débattre de la haie et des poubelles, quelques minutes pour voter un ravalement à six chiffres.",
+      "text": "3 heures d'AG de copro. 2 h 50 sur les poubelles.\n\nSi tu es propriétaire en appartement, tu connais ce rituel.\nLe débat sur la couleur des boîtes aux lettres dure une éternité.\nPuis le gros vote travaux passe pendant que tout le monde regarde sa montre.\n\nSauf que c'est là que ton patrimoine se joue :\n📍 Le ravalement, la toiture, l'isolation se votent en AG\n📍 Tu paies selon tes tantièmes, c'est-à-dire ta part de l'immeuble\n📍 Depuis 2025, toutes les copros de plus de 15 ans doivent avoir un plan pluriannuel de travaux\n\nMoi, je retiens une chose : avant d'acheter un appart, je lirais les 3 derniers procès-verbaux d'AG avant même de regarder la cuisine.\nC'est là qu'on découvre les travaux qui arrivent… et le voisin qui bloque tout depuis 2014.\n\nQuestion pour les propriétaires : le sujet qui a le plus duré à ta dernière AG, c'était\nA) les poubelles\nB) le parking à vélos\nC) la haie ?",
+      "image": "carousels/linkedin/2026-12-28/211cd593a9.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "bored exhausted people sleeping in long meeting room",
+        "caption": "L'AG de copro : 2 h 30 sur la taille de la haie, 4 minutes pour voter 180 000 € de ravalement.",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-28T06:14:55.409Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "2b60e794b9",
+      "createdAt": "2026-12-28T06:14:42.860Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le rendez-vous bilan de janvier chez le conseiller bancaire, vu comme une offre d'échange où la banque garde les frais et le client repart avec un stylo.",
+      "text": "2 % de frais par an, ça a l'air de rien.\n\nDébut janvier, c'est la saison des « rendez-vous bilan » à la banque.\nCafé, sourire, et une jolie brochure avec le fonds maison « adapté à ton profil ».\n\nLe calcul qu'on ne te montre jamais, pour 10 000 € placés pendant 20 ans :\n👉 À 6 % par an : environ 32 000 €\n👉 Même placement avec 2 % de frais par an : environ 21 900 €\n👉 Différence : plus de 10 000 € partis en frais\n\nLe conseiller n'est pas méchant. Il a des objectifs commerciaux, comme tout le monde.\nMais ce n'est pas vraiment ton conseiller. C'est le vendeur des produits de sa banque.\n\nMoi, je retiens une chose : avant de signer quoi que ce soit, demande les frais totaux, en pourcentage par an. Par écrit.\n\nQuestion : ton dernier rendez-vous à la banque, c'était plutôt\nA) un fonds maison\nB) une assurance emprunteur maison\nC) une carte premium « offerte » la première année ?",
+      "image": "carousels/linkedin/2026-12-28/2b60e794b9.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Trade Offer",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Ton conseiller bancaire en janvier",
+          "Je reçois : ton épargne + 2 % de frais par an",
+          "Tu reçois : un fonds maison et un stylo"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-28T06:14:46.615Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "a7a98227e1",
       "createdAt": "2026-12-27T06:15:02.477Z",
       "origin": "auto",
@@ -3185,5 +3259,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-27T06:15:09.575Z"
+  "updatedAt": "2026-12-28T06:15:02.630Z"
 }
