@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "b471c15403",
+      "createdAt": "2026-12-29T06:14:49.677Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le locataire qui attend son dépôt de garantie pendant que le propriétaire « attend le devis du peintre », avec ce que dit vraiment la loi.",
+      "text": "1 mois. C'est le délai légal pour rendre un dépôt de garantie quand l'état des lieux est nickel.\n\nPas « quand j'aurai le temps ». Pas « après les fêtes ».\n\nFin décembre, beaucoup de déménagements, et beaucoup de locataires qui guettent leur compte en banque.\n\nCe que dit la loi :\n→ 1 mois si l'état des lieux de sortie est conforme à celui d'entrée\n→ 2 mois s'il y a des différences, avec un justificatif pour chaque retenue\n→ en cas de retard : une pénalité de 10 % du loyer mensuel hors charges par mois commencé\n\nEt l'usure normale (un parquet un peu patiné après 6 ans) ne se facture pas.\n\nCôté propriétaire, je comprends : on veut vérifier, chiffrer, éviter les mauvaises surprises. Mais garder l'argent de quelqu'un sans raison peut vite coûter plus cher que le devis du peintre.\n\nMoi, je retiens une chose : un état des lieux précis, avec photos, évite la plupart des disputes.\n\nSi tu as déjà été locataire : ton record d'attente pour récupérer ta caution, c'est combien ? 😅",
+      "image": "carousels/linkedin/2026-12-29/b471c15403.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le locataire qui attend son dépôt de garantie",
+          "Le proprio : « le peintre doit encore passer »"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-29T06:14:56.272Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "1e61e1ef21",
+      "createdAt": "2026-12-29T06:14:39.762Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La location courte durée vendue comme un « revenu passif », alors qu'entre le ménage, les voyageurs et la fiscalité durcie, c'est un vrai job.",
+      "text": "« Revenu passif » est sans doute le mensonge le plus rentable de l'immobilier.\n\nSur Instagram, la location courte durée, c'est un appart déco et des virements qui tombent.\n\nDans la vraie vie :\n→ le ménage entre deux voyageurs, parfois le dimanche à 22 h\n→ le message « le wifi ne marche pas » à 1 h du matin\n→ les draps, les clés, les avis 4 étoiles qui piquent\n\nEt depuis la loi Le Meur, la fiscalité s'est durcie : en micro-BIC, l'abattement pour un meublé de tourisme non classé est passé de 50 % à 30 %, plafonné à 15 000 € de recettes.\n\nÇa peut rester rentable. Mais ce n'est pas passif : soit tu y passes ton temps, soit tu paies une conciergerie, souvent autour de 20 % des revenus.\n\nMoi, je retiens une chose : un revenu passif, c'est surtout un revenu dont quelqu'un d'autre fait le travail.\n\nSi tu fais de la courte durée : tu es plutôt A. je gère tout moi-même, B. conciergerie, ou C. retour à la location classique ?",
+      "image": "carousels/linkedin/2026-12-29/1e61e1ef21.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "exhausted person cleaning bathroom late at night rubber gloves",
+        "caption": "Moi après avoir lancé une location courte durée pour toucher des « revenus passifs »",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-29T06:14:49.677Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "21ef77c01f",
+      "createdAt": "2026-12-29T06:14:32.647Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La résolution 2027 d'investir sur le long terme en DCA, qui se transforme en vente panique à la première baisse de la Bourse.",
+      "text": "La meilleure résolution 2027, c'est celle qu'on tient encore en mars.\n\nChaque janvier, des milliers de Français ouvrent un PEA (le compte pour investir en actions avec une fiscalité douce après 5 ans).\n\nLe plan est parfait :\n→ un ETF Monde\n→ un virement automatique chaque mois (le fameux DCA)\n→ on ne regarde pas\n\nPuis arrive la première vraie baisse. −10 %, −15 %. Les gros titres virent au rouge.\n\nEt le plan « long terme » devient « je reviendrai quand ça ira mieux ».\n\nLe problème : vendre en baisse, c'est transformer une perte sur le papier en perte bien réelle. Et souvent rater le rebond, qui arrive sans prévenir.\n\nMoi, je retiens une chose : le DCA ne sert à rien si on coupe le virement au premier orage.\n\nRègle d'or : décide maintenant ce que tu feras à −20 %. Pas le jour J.\n\nQuestion : si ton portefeuille perd 20 % en 2027, tu fais quoi ?\nA. Je continue\nB. J'en remets\nC. Je supprime l'appli",
+      "image": "carousels/linkedin/2026-12-29/21ef77c01f.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Gru's Plan",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Janvier : j'ouvre un PEA",
+          "Je fais du DCA chaque mois",
+          "La Bourse chute de 15 %",
+          "Je vends tout pour « limiter la casse »"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-29T06:14:39.762Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "2198e33523",
       "createdAt": "2026-12-28T06:14:55.409Z",
       "origin": "auto",
@@ -3259,5 +3333,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-28T06:15:02.630Z"
+  "updatedAt": "2026-12-29T06:14:56.272Z"
 }
