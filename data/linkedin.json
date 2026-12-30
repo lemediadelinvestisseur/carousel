@@ -1,6 +1,81 @@
 {
   "posts": [
     {
+      "id": "37e8d5bc25",
+      "createdAt": "2026-12-30T06:15:18.669Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Ouvrir un PEA avec 10 € avant même d'avoir de quoi investir, juste pour lancer le compteur des 5 ans d'avantage fiscal.",
+      "text": "5 ans. C'est le temps que beaucoup d'investisseurs perdent sans le savoir.\n\nLe PEA (plan d'épargne en actions) a une règle toute bête : l'avantage fiscal démarre à la date du premier versement. Pas à la date où tu commences vraiment à investir.\n\nCe que ça change concrètement :\n\n→ Après 5 ans, tes gains sont exonérés d'impôt sur le revenu, seuls les prélèvements sociaux restent dus\n→ Tu peux ensuite retirer une partie sans fermer le plan et continuer à verser\n→ Avant 5 ans, un retrait entraîne en général la clôture du plan\n→ Les versements sont plafonnés à 150 000 €\n\nDonc celui qui ouvre son PEA avec 10 € aujourd'hui et l'oublie dans un coin aura un plan « mature » en 2031. Celui qui attend « d'avoir de l'argent de côté » repart de zéro le jour où il se décide.\n\nCe n'est pas un conseil, juste la règle du jeu. Moi, je retiens une chose : en Bourse, le temps compte deux fois. Une fois pour les intérêts composés, une fois pour la fiscalité.\n\nQuestion : ton PEA, tu l'as ouvert à quel âge ? Et tu regrettes de ne pas l'avoir fait plus tôt ?",
+      "image": "carousels/linkedin/2026-12-30/37e8d5bc25.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Roll Safe Think About It",
+        "image_query": null,
+        "caption": "Ouvrir un PEA avec 10 € alors que t'as pas encore un centime à investir",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-30T06:15:19.665Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "a40591a369",
+      "createdAt": "2026-12-30T06:15:09.171Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les « frais de notaire » démasqués façon Scooby-Doo : l'essentiel part en taxes, le notaire n'en garde qu'une petite partie.",
+      "text": "Sur 19 000 € de « frais de notaire », le notaire garde environ 2 400 €.\n\nPrenons un appartement ancien à 250 000 €. On te demande en gros 19 000 € de frais en plus du prix.\n\nEt tout le monde regarde le notaire de travers, comme s'il partait aux Maldives avec.\n\nCe qui se cache vraiment derrière :\n\n📍 Les droits de mutation : jusqu'à 6,32 % du prix dans la plupart des départements depuis 2025, soit environ 15 800 €\n📍 La rémunération du notaire (ses émoluments, fixés par un barème) : environ 2 400 € hors taxes\n📍 La TVA sur cette rémunération, les débours et quelques frais administratifs pour le reste\n\nBref, environ 80 % de la somme part au département et à l'État.\n\nMoi, je retiens une chose : on devrait arrêter de dire « frais de notaire » et dire « taxe d'entrée dans la propriété ». Ce serait moins joli, mais beaucoup plus honnête.\n\nSi tu as déjà acheté : tu savais que ton notaire touchait si peu de ce chèque, ou tu le découvres aujourd'hui ?",
+      "image": "carousels/linkedin/2026-12-30/a40591a369.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Scooby doo mask reveal",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Les « frais de notaire »",
+          "Voyons qui se cache dessous",
+          "Les impôts",
+          "Le notaire garde environ 1 %"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-30T06:15:18.669Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "177dda483d",
+      "createdAt": "2026-12-30T06:15:05.306Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le sprint du 30 décembre pour verser sur son PER et baisser ses impôts, alors que l'argent doit être arrivé avant le 31 et que les virements prennent plusieurs jours.",
+      "text": "Il te reste 2 jours pour baisser tes impôts 2026. En théorie.\n\nChaque fin décembre, c'est le même sprint. On se souvient d'un coup que les versements sur un PER (plan d'épargne retraite) sont déductibles du revenu imposable de l'année.\n\nLes détails que personne ne lit :\n\n👉 L'argent doit être arrivé chez l'assureur avant le 31, pas juste parti de ton compte\n👉 Beaucoup d'établissements demandent les fonds plusieurs jours avant\n👉 L'argent reste bloqué jusqu'à la retraite, sauf cas précis comme l'achat de ta résidence principale\n👉 À la sortie, l'impôt revient frapper à la porte\n\nMoi, je retiens une chose : le PER est un outil, pas un réflexe de panique entre la bûche et le champagne.\n\nIl devient surtout intéressant quand ta tranche d'imposition aujourd'hui est plus haute que celle que tu auras à la retraite.\n\nQuestion : ton PER, c'est plutôt\nA) versé tranquillement dans l'année\nB) versé le 30 décembre en sueur\nC) c'est quoi un PER ?",
+      "image": "carousels/linkedin/2026-12-30/177dda483d.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Panik Kalm Panik",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "30 décembre : rien versé sur ton PER",
+          "Pas grave, il reste 2 jours",
+          "Ton virement met 3 jours ouvrés"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2026-12-30T06:15:09.170Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "b471c15403",
       "createdAt": "2026-12-29T06:14:49.677Z",
       "origin": "auto",
@@ -3333,5 +3408,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-29T06:14:56.272Z"
+  "updatedAt": "2026-12-30T06:15:19.665Z"
 }
