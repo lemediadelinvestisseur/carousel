@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "67de8e816c",
+      "createdAt": "2027-01-01T06:14:41.284Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Dry January version investisseur : 31 jours sans regarder le cours du Bitcoin, une résolution qui tient environ trois minutes.",
+      "text": "Le Bitcoin ne ferme jamais. Même pas à minuit le 1er janvier.\n\nCette année, je propose un Dry January pour investisseurs : 31 jours sans ouvrir son appli de courtage ni son wallet (le portefeuille où on garde ses cryptos).\n\nPourquoi ? Parce que regarder son portefeuille 40 fois par jour ne change rien au cours. Ça change juste ton humeur.\n\nCe que ça apporte :\n📍 Moins de décisions impulsives à 2h du matin\n📍 Moins de stress pour des variations qui ne veulent rien dire sur un mois\n📍 Plus de temps pour vivre ta vie\n\nAvec la quasi-totalité de mon patrimoine en Bitcoin, je peux te le confirmer : la volatilité, ça se regarde mieux de loin.\n\nMon avis : un placement long terme qu'on surveille à la minute, ce n'est plus du long terme. C'est un jeu à gratter.\n\nQuestion : tu tiendrais combien de temps ?\nA. Tout le mois\nB. Une semaine, grand maximum\nC. J'ai déjà vérifié en lisant ce post",
+      "image": "carousels/linkedin/2027-01-01/67de8e816c.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "man in bed at night staring at smartphone face lit by screen dark room",
+        "caption": "Résolution 2027 : ne pas regarder le cours du Bitcoin de tout le mois de janvier. Le 1er janvier, 00h03 :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2027-01-01T06:14:48.650Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "ec3b251388",
+      "createdAt": "2027-01-01T06:14:40.302Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La paie de décembre versée avant Noël transforme janvier en mois interminable : l'attente du prochain salaire, et comment éviter le piège.",
+      "text": "Janvier dure 31 jours. Pour ton compte en banque, il en dure 45.\n\nChaque année, même piège : la paie de décembre arrive avant Noël. On se sent riche. Cadeaux, réveillon, cotillons…\n\nEt le 2 janvier, on réalise que la prochaine paie tombe fin janvier. Soit 5 à 6 semaines à tenir avec un seul salaire.\n\nCe qui aide vraiment :\n→ Considérer la paie de décembre comme celle de janvier\n→ Avoir une épargne de précaution (quelques mois de dépenses mis de côté)\n→ Programmer ses virements d'épargne le jour de la paie, pas « s'il reste quelque chose »\n\nLe vrai problème, ce n'est pas le mois de janvier. C'est qu'on l'oublie à chaque fois en décembre.\n\nQuestion : ton compte est dans quel état ce 1er janvier ?\nA. Serein\nB. Je ne regarde pas, je préfère garder l'espoir\nC. Je compte déjà les jours jusqu'au 31",
+      "image": "carousels/linkedin/2027-01-01/ec3b251388.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Waiting Skeleton",
+        "image_query": null,
+        "caption": "Salaire de décembre versé avant Noël. Moi, en attendant la paie de janvier :",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2027-01-01T06:14:41.284Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "914abc6162",
+      "createdAt": "2027-01-01T06:14:31.895Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Les intérêts du Livret A tombent le 31 décembre : on ouvre l'appli le 1er janvier plein d'espoir, et on découvre la règle des quinzaines.",
+      "text": "Les intérêts de ton Livret A sont tombés hier soir. Ne t'emballe pas.\n\nIls sont calculés par quinzaine et versés une seule fois par an, le 31 décembre.\n\nExemple avec 10 000 € placés toute l'année à 1,5 % : 150 €. Sans impôt, certes. Mais pas de quoi réserver les Maldives.\n\nCe que peu de gens savent :\n👉 Un versement ne rapporte qu'à partir du 1er ou du 16 qui suit\n👉 Un retrait arrête de rapporter dès le début de la quinzaine en cours\n👉 Verser le 2 et retirer le 14 du mois suivant, c'est presque un mois d'intérêts perdus\n\nMoi, je retiens une chose : le Livret A, c'est parfait pour l'épargne de précaution. Pour devenir riche, un peu moins.\n\nQuestion : tu as regardé le montant de tes intérêts ce matin ?\nA. Oui, et j'ai rigolé\nB. Oui, et j'ai pleuré\nC. Je ne savais même pas qu'il y en avait",
+      "image": "carousels/linkedin/2027-01-01/914abc6162.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Les intérêts de mon Livret A sont tombés !",
+          "Ça va payer le resto ce soir ?",
+          "Ça va payer le resto, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2027-01-01T06:14:40.302Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "3999876844",
       "createdAt": "2026-12-31T06:15:03.225Z",
       "origin": "auto",
@@ -3483,5 +3553,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2026-12-31T06:15:14.006Z"
+  "updatedAt": "2027-01-01T06:14:48.650Z"
 }
