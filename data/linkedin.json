@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "714a0b0f95",
+      "createdAt": "2027-01-02T06:15:00.647Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le dossier de location de 40 pages exigé en janvier, alors qu'une bonne partie des pièces demandées aux candidats sont interdites par la loi.",
+      "text": "Un 19 m² à louer. 45 candidats dans l'escalier.\n\nJanvier, c'est la reprise des recherches d'appart. Et le retour des dossiers de location de 40 pages.\n\nSauf qu'une bonne partie des pièces demandées sont tout simplement interdites. Un décret de 2015 fixe la liste.\n→ Interdit : relevés de compte, attestation de bonne tenue de compte, carte Vitale, photo d'identité (hors celle de la pièce d'identité), casier judiciaire, chèque de réservation\n→ Autorisé : pièce d'identité, justificatif de domicile, contrat de travail, derniers bulletins de salaire, dernier avis d'imposition\n→ Pas de garant ? La garantie Visale d'Action Logement est gratuite\n\nCôté propriétaire, je comprends la peur de l'impayé.\nMais fouiller les relevés bancaires du candidat, c'est non.\n\nMoi, je retiens une chose : un bon dossier, c'est un dossier complet. Pas une mise à nu.\n\nSi tu as cherché une location ces dernières années : quelle est la pièce la plus absurde qu'on t'a demandée ?",
+      "image": "carousels/linkedin/2027-01-02/714a0b0f95.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "caption",
+        "template": "Hide the Pain Harold",
+        "image_query": null,
+        "caption": "Moi qui envoie bulletins de salaire, avis d'imposition, garant, CDI, relevés de compte et lettre de motivation pour un 19 m²",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2027-01-02T06:15:01.511Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "ec728b800a",
+      "createdAt": "2027-01-02T06:14:50.275Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "La galette des rois de l'Épiphanie comme leçon de Bourse : chercher la part avec la fève, c'est du stock picking ; acheter toute la galette, c'est un ETF.",
+      "text": "Demain, des millions de Français vont faire du stock picking sans le savoir.\n\nDimanche, c'est l'Épiphanie. Et autour de la galette, tout le monde joue au même jeu : deviner quelle part cache la fève.\n\nC'est exactement la Bourse.\n📍 Beaucoup de frangipane, très peu de parts gagnantes\n📍 Selon une étude célèbre de Hendrik Bessembinder, environ 4 % des actions américaines ont créé toute la richesse nette de la Bourse US depuis 1926\n📍 Un ETF World, c'est la galette entière : environ 1 400 entreprises achetées d'un coup (un ETF, c'est un panier d'actions)\n\nAvec la galette entière, tu es sûr d'avoir la fève.\nTu es aussi sûr d'avoir les parts un peu sèches. C'est le deal.\n\nRègle de galette : quand tu ne sais pas où est la fève, arrête de jouer aux devinettes.\n\nChez toi, qui trouve toujours la fève ?\nA) le plus jeune, bizarrement\nB) celui qui coupe\nC) jamais toi 👑",
+      "image": "carousels/linkedin/2027-01-02/ec728b800a.jpg",
+      "meme": {
+        "image_source": "photo",
+        "format": "caption",
+        "template": null,
+        "image_query": "galette des rois française coupée en parts avec fève et couronne",
+        "caption": "Stock picking : deviner quelle part cache la fève. ETF : acheter toute la galette.",
+        "labels": []
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2027-01-02T06:15:00.646Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
+      "id": "41875d74bb",
+      "createdAt": "2027-01-02T06:14:44.556Z",
+      "origin": "auto",
+      "idea": null,
+      "status": "ready",
+      "angle": "Le Bitcoin fête ses 18 ans le 3 janvier : il est majeur, mais pas du tout prêt à se calmer. En plus, il a été créé contre les banques et il finit vendu par BlackRock.",
+      "text": "Demain, le Bitcoin fête ses 18 ans. Il devient majeur.\n\n3 janvier 2009 : Satoshi Nakamoto mine le tout premier bloc.\nAvec un message caché dedans : un titre du Times sur un nouveau sauvetage des banques.\n\nLe bilan de l'adolescence :\n👉 21 millions d'unités maximum, pas une de plus\n👉 Plusieurs chutes de plus de 75 % depuis un plus haut\n👉 Et depuis 2024, des ETF Bitcoin vendus par BlackRock, le plus gros gestionnaire d'actifs du monde\n\nL'ironie est parfaite : créé pour se passer des banques, il finit dans leurs catalogues.\n\nAvec 99 % de mon patrimoine dessus, moi aussi j'attends qu'il se calme. Spoiler : la majorité ne rend pas raisonnable.\n\nMoi, je retiens une chose : avec le Bitcoin, la vraie question n'est pas « jusqu'où ça peut monter ». C'est « quelle baisse je peux encaisser sans tout vendre ».\n\nSi tu as du Bitcoin, tu l'as acheté :\nA) avant 2020\nB) en pleine euphorie\nC) jamais, et tu regrettes un peu ?",
+      "image": "carousels/linkedin/2027-01-02/41875d74bb.jpg",
+      "meme": {
+        "image_source": "template",
+        "format": "labels",
+        "template": "Anakin Padme 4 Panel",
+        "image_query": null,
+        "caption": null,
+        "labels": [
+          "Le Bitcoin a 18 ans, il est majeur",
+          "Donc il va enfin se calmer ?",
+          "Il va se calmer, hein ?"
+        ]
+      },
+      "generator": "claude-opus-5-5",
+      "generatedAt": "2027-01-02T06:14:50.274Z",
+      "error": null,
+      "errorAt": null
+    },
+    {
       "id": "67de8e816c",
       "createdAt": "2027-01-01T06:14:41.284Z",
       "origin": "auto",
@@ -3553,5 +3623,5 @@
       "errorAt": null
     }
   ],
-  "updatedAt": "2027-01-01T06:14:48.650Z"
+  "updatedAt": "2027-01-02T06:15:01.512Z"
 }
